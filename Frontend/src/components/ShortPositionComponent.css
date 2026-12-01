@@ -1,0 +1,183 @@
+/* ==========================================
+   📊 Uniform Table Styling
+   ========================================== */
+.uniform-table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  table-layout: fixed !important;
+}
+
+.uniform-table th,
+.uniform-table td {
+  border: 1px solid #cbd5e1 !important;
+  padding: 6px 4px !important;
+  font-size: 10.5px !important;
+  word-break: break-word !important;
+  overflow-wrap: break-word !important;
+  white-space: normal !important;
+  vertical-align: middle !important;
+}
+
+/* টেবিল হেডার বোল্ড */
+.uniform-table th {
+  background-color: #f1f5f9 !important;
+  text-transform: uppercase;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  text-align: center;
+  font-size: 9.5px !important;
+  line-height: 1.2 !important;
+  padding: 7px 3px !important;
+}
+
+/* কলাম উইডথ ও অ্যালাইনমেন্ট */
+.col-sl { width: 3% !important; text-align: center; }
+.col-importer { width: 8.5% !important; text-align: center; }
+.col-job { width: 4.5% !important; text-align: center; }
+.col-ctype { width: 6.5% !important; text-align: center; }
+.col-bl { width: 7.5% !important; text-align: center; }
+.col-lc { width: 6% !important; text-align: center; }
+.col-item { width: 10% !important; text-align: center !important; }
+.col-rot { width: 5.5% !important; text-align: center; white-space: nowrap !important; }
+.col-cno { width: 7.5% !important; text-align: center; white-space: nowrap !important; }
+.col-landing { width: 6.5% !important; text-align: center; }
+.col-from { width: 5% !important; text-align: center; }
+.col-asdt { width: 6.5% !important; text-align: center; }
+.col-duty { width: 6% !important; text-align: center; }
+.col-deliv { width: 6% !important; text-align: center; }
+.col-remark { width: 8.5% !important; text-align: center; }
+
+/* নরমাল টেবিলের অ্যাকশন বাটন */
+.col-action {
+  width: 85px !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+.col-action .action-flex {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px !important;
+}
+
+/* Delivery Completed টেবিলের অ্যাকশন কলাম ও বাটন সাইজ */
+.col-action-completed {
+  width: 60px !important;
+  text-align: center !important;
+  padding: 2px !important;
+}
+
+.action-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 2px !important;
+  justify-items: center !important;
+  align-items: center !important;
+}
+
+/* Delivery Completed Records Styling */
+#sectionCompleted table td {
+  padding: 6px 3px !important;
+  vertical-align: middle !important;
+}
+
+#sectionCompleted tbody tr:hover {
+  background-color: #f8fafc !important;
+}
+
+#sectionCompleted .action-grid button,
+#sectionCompleted .action-grid span {
+  width: 22px !important;
+  height: 22px !important;
+  font-size: 9px !important;
+  border-radius: 4px !important;
+}
+
+/* ==========================================
+   📱 মোবাইল রেসপনসিভ ও ব্যাকগ্রাউন্ড ওভারফ্লো
+   ========================================== */
+.table-responsive-container {
+  width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media screen and (max-width: 1024px) {
+  .uniform-table {
+    min-width: 1000px !important;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .uniform-table th,
+  .uniform-table td {
+    font-size: 10px !important;
+    padding: 4px 2px !important;
+  }
+}
+
+/* ==========================================
+   🖨️ প্রিন্ট ও পিডিএফ অপ্টিমাইজেশন
+   ========================================== */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 4mm;
+  }
+
+  html,
+  body,
+  .short-position-wrapper {
+    background: white !important;
+    color: black !important;
+    font-size: 9px !important;
+  }
+
+  .print-header {
+    display: block !important;
+    text-align: center !important;
+    margin-bottom: 10px !important;
+  }
+
+  .print-header h2 {
+    font-size: 14pt !important;
+    font-weight: bold !important;
+    color: #1e293b !important;
+  }
+
+  .print-header p {
+    font-size: 9pt !important;
+    color: #475569 !important;
+  }
+
+  header:not(.print-header),
+  .no-print,
+  button,
+  input,
+  .col-action,
+  .col-action-completed {
+    display: none !important;
+  }
+
+  main {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  .uniform-table th,
+  .uniform-table td {
+    padding: 3px 2px !important;
+    font-size: 7.5px !important;
+    border: 1px solid #000000 !important;
+  }
+
+  .uniform-table th {
+    background-color: #f1f5f9 !important;
+    font-weight: 700 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

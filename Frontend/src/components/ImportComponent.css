@@ -1,0 +1,161 @@
+/* বড় লেখা থাকলে যেন সাবলীলভাবে ভেঙে নিচে আসে */
+.cell-wrap {
+  white-space: normal !important;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+/* টেবিলের বর্ডার এবং সেল গ্রিড */
+#dataTable th,
+#dataTable td {
+  border: 1px solid #c3c8cf;
+}
+
+/* পারফেক্ট পিডিএফ এবং প্রিন্ট লেআউট */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 5mm 6mm;
+  }
+
+  body,
+  .import-page-wrapper {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 7.5pt !important;
+    font-family: 'Inter', sans-serif !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  header,
+  .no-print,
+  button,
+  nav,
+  #importModal,
+  #poModal {
+    display: none !important;
+  }
+
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+  }
+
+  .print-header {
+    display: block !important;
+    text-align: center;
+    margin-bottom: 6px;
+    padding-bottom: 4px;
+    border-bottom: 1.5px solid #000000;
+  }
+
+  .print-header h2 {
+    font-size: 12pt !important;
+    font-weight: 700 !important;
+    color: #000000 !important;
+    margin: 0;
+  }
+
+  .print-header p {
+    font-size: 7.5pt !important;
+    color: #1e293b !important;
+    margin-top: 2px;
+  }
+
+  .bg-white,
+  .shadow-sm,
+  .rounded-2xl,
+  .overflow-hidden,
+  .overflow-x-auto {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    table-layout: auto !important;
+  }
+
+  th,
+  td {
+    border: 0.75px solid #475569 !important;
+    padding: 3px 4px !important;
+    font-size: 6.8pt !important;
+    line-height: 1.2 !important;
+    word-wrap: break-word !important;
+    color: #000000 !important;
+    font-weight: 600 !important;
+    vertical-align: middle !important;
+  }
+
+  th {
+    background-color: #f1f5f9 !important;
+    color: #000000 !important;
+    font-weight: 700 !important;
+    text-align: center;
+  }
+
+  /* প্রিন্টে LCL লাল এবং Bulk বেগুনি রঙ ধরে রাখার জন্য */
+  #dataTable td.container-lcl {
+    color: #dc2626 !important;
+    font-weight: 700 !important;
+  }
+
+  #dataTable td.container-bulk {
+    color: #7e22ce !important;
+    font-weight: 700 !important;
+  }
+
+  /* BILL DATE কলামের ভেতরের বক্স/ব্যাজ প্রিন্টে পরিষ্কার টেক্সট করার জন্য */
+  #dataTable td:nth-child(12) span {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    font-size: 6.8pt !important;
+    display: inline !important;
+  }
+
+  /* Billed তারিখের রঙ গাঢ় সবুজ এবং Pending এর রঙ গাঢ় কমলা রাখা */
+  #dataTable td:nth-child(12) span.text-emerald-800,
+  #dataTable td:nth-child(12) span.text-emerald-700 {
+    color: #047857 !important;
+    font-weight: 700 !important;
+  }
+
+  #dataTable td:nth-child(12) span.text-amber-700,
+  #dataTable td:nth-child(12) span.text-amber-600 {
+    color: #b45309 !important;
+    font-weight: 700 !important;
+  }
+
+  #dataTable td:nth-child(3),
+  #dataTable th:nth-child(3) {
+    white-space: nowrap !important;
+    word-break: keep-all !important;
+  }
+
+  /* ১৩টি কলামের (Actions বাদে) প্রিন্ট উইডথ */
+  th:nth-child(1), td:nth-child(1) { width: 3% !important; text-align: center; }
+  th:nth-child(2), td:nth-child(2) { width: 11% !important; text-align: center; }
+  th:nth-child(3), td:nth-child(3) { width: 6% !important; text-align: center; }
+  th:nth-child(4), td:nth-child(4) { width: 8% !important; text-align: center; }
+  th:nth-child(5), td:nth-child(5) { width: 7% !important; text-align: center; }
+  th:nth-child(6), td:nth-child(6) { width: 8% !important; text-align: center; }
+  th:nth-child(7), td:nth-child(7) { width: 14% !important; text-align: center; }
+  th:nth-child(8), td:nth-child(8) { width: 6.5% !important; text-align: center; }
+  th:nth-child(9), td:nth-child(9) { width: 6.5% !important; text-align: center; }
+  th:nth-child(10), td:nth-child(10) { width: 6.5% !important; text-align: center; }
+  th:nth-child(11), td:nth-child(11) { width: 6.5% !important; text-align: center; }
+  th:nth-child(12), td:nth-child(12) { width: 6.5% !important; text-align: center; }
+  th:nth-child(13), td:nth-child(13) { width: 10.5% !important; text-align: left; }
+}
