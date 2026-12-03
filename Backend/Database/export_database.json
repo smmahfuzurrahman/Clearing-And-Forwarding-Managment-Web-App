@@ -1,5 +1,77 @@
 [
   {
+    "importerName": "COTTON HARVEST  LTD",
+    "jobNo": "2026/412",
+    "scLcNo": "8325/6018825",
+    "goods": "MENS SHORTSLEEVE T-SHIRT",
+    "deliveryDate": "2026-11-27",
+    "billDate": "2026-12-03",
+    "remark": ""
+  },
+  {
+    "importerName": "COTTON HARVEST  LTD",
+    "jobNo": "2026/411",
+    "scLcNo": "I55138387",
+    "goods": "MENS COTTON REGULAR FIT T-SHIRT",
+    "deliveryDate": "2026-11-27",
+    "billDate": "2026-12-03",
+    "remark": ""
+  },
+  {
+    "importerName": "COTTON HARVEST  LTD",
+    "jobNo": "2026/410",
+    "scLcNo": "228LCA2600014",
+    "goods": "MENS & LADIES T-SHIRT",
+    "deliveryDate": "2026-11-26",
+    "billDate": "2026-12-03",
+    "remark": ""
+  },
+  {
+    "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
+    "jobNo": "2026/413",
+    "scLcNo": "411011487164",
+    "goods": "MENS & LADIES LEATHER SHOES",
+    "deliveryDate": "2026-11-28",
+    "billDate": "",
+    "remark": "MINTU RV-30.11.2026"
+  },
+  {
+    "importerName": "HOUSE OF CAPS",
+    "jobNo": "2026/414",
+    "scLcNo": "HOC-001/2026",
+    "goods": "VARIOUS CAPS",
+    "deliveryDate": "2026-11-29",
+    "billDate": "",
+    "remark": "MINTU RV-30.11.2026"
+  },
+  {
+    "importerName": "DHAKA TRADING",
+    "jobNo": "409/2026",
+    "scLcNo": "DT-001/2026",
+    "goods": "CUSTOM HAT",
+    "deliveryDate": "2026-11-25",
+    "billDate": "",
+    "remark": "MINTU RV-30.11.2026"
+  },
+  {
+    "importerName": "HOUSE OF CAPS",
+    "jobNo": "2026/406",
+    "scLcNo": "HOC-001/2026",
+    "goods": "CAPS",
+    "deliveryDate": "2026-11-18",
+    "billDate": "2026-11-25",
+    "remark": "BILL OK"
+  },
+  {
+    "importerName": "HOUSE OF CAPS",
+    "jobNo": "2026/409",
+    "scLcNo": "DT-001/2026",
+    "goods": "CUSTOM HAT",
+    "deliveryDate": "",
+    "billDate": "",
+    "remark": "Assessment Pending Dt-25.11.2026"
+  },
+  {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
     "jobNo": "2026/408",
     "scLcNo": "CFL/SOK/251/2026",
@@ -14,8 +86,8 @@
     "scLcNo": "BIAIA400932950",
     "goods": "BOYA T-SHIRT",
     "deliveryDate": "2026-11-17",
-    "billDate": "",
-    "remark": "PENDING BILL .MINTU R/V DOC-18.11.2026"
+    "billDate": "2026-12-03",
+    "remark": ""
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -23,8 +95,8 @@
     "scLcNo": "8325/6018825",
     "goods": "MENS SHORT",
     "deliveryDate": "2026-11-16",
-    "billDate": "",
-    "remark": "PENDING BILL .MINTU R/V DOC-18.11.2026"
+    "billDate": "2026-12-03",
+    "remark": ""
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -41,8 +113,8 @@
     "scLcNo": "BIAIAA400946550",
     "goods": "MENS T-SHIRT",
     "deliveryDate": "2026-11-17",
-    "billDate": "",
-    "remark": "PENDING BILL .MINTU R/V DOC-18.11.2026"
+    "billDate": "2026-12-03",
+    "remark": ""
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -95,8 +167,8 @@
     "scLcNo": "HOC-001/2026",
     "goods": "VERIOUS CAPS",
     "deliveryDate": "2026-12-11",
-    "billDate": "",
-    "remark": "Pending Bill... Mr. Mintu R/V DT-14.11.26"
+    "billDate": "2026-11-25",
+    "remark": "BILL OK"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -221,8 +293,8 @@
     "scLcNo": "HOC-001/2026",
     "goods": "VERIOUS CAPS",
     "deliveryDate": "2026-11-04",
-    "billDate": "",
-    "remark": "Panding Bill - Mr.Mintu (Manager)"
+    "billDate": "2026-11-25",
+    "remark": "BILL OK"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
