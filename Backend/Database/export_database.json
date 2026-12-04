@@ -5,8 +5,12 @@
     "scLcNo": "8325/6018825",
     "goods": "MENS SHORTSLEEVE T-SHIRT",
     "deliveryDate": "2026-11-27",
-    "billDate": "2026-12-03",
-    "remark": ""
+    "billDate": "2026-12-04",
+    "remark": "Documents: Bill Completed",
+    "id": "493cd4a5-f644-4d32-b3e4-91bf2279b0fa",
+    "version": 8,
+    "updatedAt": "2026-12-04T17:40:45.334Z",
+    "beCNo": "1256"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -15,7 +19,11 @@
     "goods": "MENS COTTON REGULAR FIT T-SHIRT",
     "deliveryDate": "2026-11-27",
     "billDate": "2026-12-03",
-    "remark": ""
+    "remark": "Documents: Bill Completed",
+    "id": "7887bd02-ec19-421a-8e24-c5b980a2e5b5",
+    "version": 5,
+    "updatedAt": "2026-12-04T17:47:09.027Z",
+    "beCNo": ""
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -24,7 +32,11 @@
     "goods": "MENS & LADIES T-SHIRT",
     "deliveryDate": "2026-11-26",
     "billDate": "2026-12-03",
-    "remark": ""
+    "remark": "Documents: Bill Completed",
+    "id": "b05b0656-8ff2-464c-8538-5c25c7ab04b8",
+    "version": 2,
+    "updatedAt": "2026-12-04T12:48:28.148Z",
+    "beCNo": ""
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -33,7 +45,11 @@
     "goods": "MENS & LADIES LEATHER SHOES",
     "deliveryDate": "2026-11-28",
     "billDate": "",
-    "remark": "MINTU RV-30.11.2026"
+    "remark": "Documents: Bill Completed",
+    "id": "d521ab64-c56e-453a-967b-cea9a530c1c6",
+    "version": 3,
+    "updatedAt": "2026-12-04T12:54:09.766Z",
+    "beCNo": ""
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -41,8 +57,12 @@
     "scLcNo": "HOC-001/2026",
     "goods": "VARIOUS CAPS",
     "deliveryDate": "2026-11-29",
-    "billDate": "",
-    "remark": "MINTU RV-30.11.2026"
+    "billDate": "2026-12-04",
+    "remark": "Documents: Bill Completed",
+    "id": "dc143ca1-6d74-4a6d-b812-e128f6de8c0a",
+    "version": 3,
+    "updatedAt": "2026-12-04T12:54:48.432Z",
+    "beCNo": ""
   },
   {
     "importerName": "DHAKA TRADING",
@@ -50,8 +70,12 @@
     "scLcNo": "DT-001/2026",
     "goods": "CUSTOM HAT",
     "deliveryDate": "2026-11-25",
-    "billDate": "",
-    "remark": "MINTU RV-30.11.2026"
+    "billDate": "2026-12-04",
+    "remark": "Documents: Bill Completed",
+    "id": "a2b8c7df-fab9-4830-8715-edef1ce884e0",
+    "version": 3,
+    "updatedAt": "2026-12-04T12:48:56.544Z",
+    "beCNo": ""
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -60,7 +84,10 @@
     "goods": "CAPS",
     "deliveryDate": "2026-11-18",
     "billDate": "2026-11-25",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "58a29913-f271-463f-852f-05468764cbf6",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -69,7 +96,10 @@
     "goods": "CUSTOM HAT",
     "deliveryDate": "",
     "billDate": "",
-    "remark": "Assessment Pending Dt-25.11.2026"
+    "remark": "Assessment Pending Dt-25.11.2026",
+    "id": "07866d5f-e3fd-44d3-ba99-1cc5d3864826",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -78,7 +108,10 @@
     "goods": "LADIES SHOES",
     "deliveryDate": "2026-11-20",
     "billDate": "",
-    "remark": "MINTU RV-24.11.2026"
+    "remark": "MINTU RV-24.11.2026",
+    "id": "3243a1ed-3127-4dc4-9e5a-303148df98fa",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -87,7 +120,10 @@
     "goods": "BOYA T-SHIRT",
     "deliveryDate": "2026-11-17",
     "billDate": "2026-12-03",
-    "remark": ""
+    "remark": "",
+    "id": "7179bf26-5b61-4f59-8016-fae50f9f2ed2",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -96,7 +132,10 @@
     "goods": "MENS SHORT",
     "deliveryDate": "2026-11-16",
     "billDate": "2026-12-03",
-    "remark": ""
+    "remark": "",
+    "id": "7e45d70a-2652-4805-bb48-6f81952902a1",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -105,7 +144,10 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-11-17",
     "billDate": "2026-11-21",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "060408e2-0585-4945-9241-dcbff64d7cc7",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -114,7 +156,10 @@
     "goods": "MENS T-SHIRT",
     "deliveryDate": "2026-11-17",
     "billDate": "2026-12-03",
-    "remark": ""
+    "remark": "",
+    "id": "14caadb9-dee3-4d83-a91f-1bde8a5bae7e",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -123,7 +168,10 @@
     "goods": "MENS LEATHER",
     "deliveryDate": "2026-11-18",
     "billDate": "2026-11-21",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "a50c2e97-6b93-4254-819c-87d56cc96f24",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -132,7 +180,10 @@
     "goods": "MENS LEATHER ANKLE BOOT",
     "deliveryDate": "2026-11-18",
     "billDate": "2026-11-21",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "cb9be351-136c-4b5b-86b2-b04b10d321dd",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -141,7 +192,10 @@
     "goods": "LADIES 100% COTTON",
     "deliveryDate": "2026-11-12",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "8d4bd64f-5742-4a86-a1dd-2c19058dcde7",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -150,7 +204,10 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-11-11",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "0219f03a-c229-4b8d-a220-ee0ba579ed04",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -159,7 +216,10 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-12-11",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "13e81ba1-e0e8-409e-8b31-cddf4a2c6124",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -168,7 +228,10 @@
     "goods": "VERIOUS CAPS",
     "deliveryDate": "2026-12-11",
     "billDate": "2026-11-25",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "9807c776-37d0-4878-ba13-d37058de06d0",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -177,7 +240,10 @@
     "goods": "MENS & LADIES T-SHIRT",
     "deliveryDate": "2026-12-11",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "606397a8-a5d7-426a-983f-3aa07d625730",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -186,7 +252,10 @@
     "goods": "MENS SHORTSLEEVES T-SHIRT",
     "deliveryDate": "2026-11-12",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "72a858f0-df27-4c30-83c4-b925cb9e16a8",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -195,7 +264,10 @@
     "goods": "MENS LEATHER",
     "deliveryDate": "2026-11-14",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "5d4b8c0f-2e33-409d-bf30-b9a0c49d8205",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "ZABER & ZUBAIR PABRIES LTD",
@@ -204,7 +276,10 @@
     "goods": "97 % US COTTON",
     "deliveryDate": "2026-09-20",
     "billDate": "2026-11-09",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "c7e12695-49ef-424a-a062-9843e9a36630",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "ZABER & ZUBAIR PABRIES LTD",
@@ -213,7 +288,10 @@
     "goods": "97 % US COTTON",
     "deliveryDate": "2026-09-28",
     "billDate": "2026-11-09",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "b3f6da88-9992-44cf-a453-4aa862c84e82",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "ZABER & ZUBAIR PABRIES LTD",
@@ -222,7 +300,10 @@
     "goods": "97 % US COTTON",
     "deliveryDate": "2026-09-24",
     "billDate": "2026-11-09",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "93022543-df02-4c32-b6aa-125ffdf5fc35",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -231,7 +312,10 @@
     "goods": "MENS 100 % COTTON",
     "deliveryDate": "2026-11-07",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "f8bd0a09-a99f-4617-afa2-918c55fe556f",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -240,7 +324,10 @@
     "goods": "MENS KNITTED T-SHIRT",
     "deliveryDate": "2026-10-06",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "861fc3ea-086e-47c7-9e57-44a57f4f7514",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -249,7 +336,10 @@
     "goods": "MENS PANTS",
     "deliveryDate": "2026-10-28",
     "billDate": "2026-11-11",
-    "remark": "Bill ok"
+    "remark": "Bill ok",
+    "id": "8dfc9adf-c59b-446e-b9df-97b4c925fb89",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -258,7 +348,10 @@
     "goods": "GIRLS HOODIE",
     "deliveryDate": "2026-10-19",
     "billDate": "2026-11-11",
-    "remark": "Bill ok"
+    "remark": "Bill ok",
+    "id": "f7e2f8e5-e416-4004-a016-a1d2d9387d83",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -267,7 +360,10 @@
     "goods": "LADIES",
     "deliveryDate": "2026-10-19",
     "billDate": "2026-11-11",
-    "remark": "Bill Ok"
+    "remark": "Bill Ok",
+    "id": "d9990564-e18e-4d51-be18-c2ccaa56e90b",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -276,7 +372,10 @@
     "goods": "MENS &LADIES T-SHIRT",
     "deliveryDate": "2026-11-02",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "08d44d0e-6259-4a04-b12f-e210c4c3e934",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -285,7 +384,10 @@
     "goods": "MENS RETRO SHORT",
     "deliveryDate": "2026-11-02",
     "billDate": "2026-11-15",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "0d2453ad-7f92-4871-881e-eb59e3a300f1",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -294,7 +396,10 @@
     "goods": "VERIOUS CAPS",
     "deliveryDate": "2026-11-04",
     "billDate": "2026-11-25",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "0f4de040-1170-44ef-9e9c-ed3c0b1fa479",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -303,7 +408,10 @@
     "goods": "T-SHIRT",
     "deliveryDate": "2026-11-05",
     "billDate": "2026-11-11",
-    "remark": "Bill ok"
+    "remark": "Bill ok",
+    "id": "22c79ea0-5911-4d51-b5b6-6f9ff453b568",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -312,7 +420,10 @@
     "goods": "MENS UNDERWARE SHORTSLEEVE T-SHIRT",
     "deliveryDate": "2026-11-06",
     "billDate": "2026-11-11",
-    "remark": "Bill ok"
+    "remark": "Bill ok",
+    "id": "09d97578-aa11-40c9-b7f3-767fb0a30e66",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -321,7 +432,10 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-10-17",
     "billDate": "2026-11-04",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "26156953-8ba7-420a-950d-ddd965d05ad0",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "AFIL FOOTWEAR INDUSTRIES LTD",
@@ -330,7 +444,10 @@
     "goods": "SCHOO; SHOE",
     "deliveryDate": "2026-10-25",
     "billDate": "2026-10-29",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "12fa4f3c-9530-45f8-914c-b83ca4e23f80",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -339,7 +456,10 @@
     "goods": "VARIOUS CAPS",
     "deliveryDate": "2026-10-07",
     "billDate": "2026-10-29",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "254df196-117b-453a-a046-a3abe6d6a763",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -348,7 +468,10 @@
     "goods": "VARIOUS CAPS",
     "deliveryDate": "2026-10-21",
     "billDate": "2026-10-29",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "b22b1180-7a63-46ed-a61f-2c14b38d0ed3",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "DHAKA TRADING",
@@ -357,7 +480,10 @@
     "goods": "CAPS",
     "deliveryDate": "2026-10-19",
     "billDate": "2026-10-29",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "15339fc5-c9e5-4c3e-ac5c-b37019731560",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -366,7 +492,10 @@
     "goods": "LADIES 98% COTTON",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "d1d40da8-97dc-4c6d-9159-90ea1a79e082",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -375,7 +504,10 @@
     "goods": "BOYS 100 % COTTON KNITTED T-SHIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "77b9782b-ce66-4b52-b904-932cec18607b",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -384,7 +516,10 @@
     "goods": "MENS T-SHIRT",
     "deliveryDate": "2026-10-21",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "0737a473-2a77-496a-a91c-a7d5afbe2533",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -393,7 +528,10 @@
     "goods": "MENS KNITTED T-SHIRT",
     "deliveryDate": "2026-10-08",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "a8eb5b9b-bdd6-4d2e-88b8-005db79d7bad",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -402,7 +540,10 @@
     "goods": "LADIES & MENS T-SHIRT",
     "deliveryDate": "2026-10-10",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "51a202d4-dc4f-453f-a041-b5d1018473eb",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -411,7 +552,10 @@
     "goods": "LADIES SKIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "e19aa4d6-125c-4483-8990-dfc82f0aa962",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -420,7 +564,10 @@
     "goods": "LADIES T-SHIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "951c937e-e1d0-462c-ab22-b296f6025093",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -429,6 +576,9 @@
     "goods": "BOYS T-SHIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "b037347a-d751-488b-aa5d-21d60fd4f663",
+    "version": 1,
+    "updatedAt": "2026-12-04T12:46:37.697Z"
   }
 ]

@@ -11,10 +11,10 @@
     "mushokDate": "",
     "shippingDocRecDt": "",
     "billDate": "2026-12-03",
-    "remark": "Documents: Port",
+    "remark": "Documents: Bill Completed",
     "id": "e103976f-45b5-4d7a-90ef-281a57ad1dff",
-    "version": 2,
-    "updatedAt": "2026-12-03T17:16:09.228Z"
+    "version": 3,
+    "updatedAt": "2026-12-04T17:41:29.258Z"
   },
   {
     "importerName": "House Of Caps",
@@ -130,10 +130,10 @@
     "mushokDate": "",
     "shippingDocRecDt": "",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK DT-01.12.2026",
+    "remark": "Documents: Bill Completed",
     "id": "e592d16f-9890-44a4-9ebd-25ab50a72e1b",
-    "version": 1,
-    "updatedAt": "2026-12-03T15:44:31.018Z"
+    "version": 2,
+    "updatedAt": "2026-12-04T12:49:40.425Z"
   },
   {
     "importerName": "Akij Plastics Limited",
