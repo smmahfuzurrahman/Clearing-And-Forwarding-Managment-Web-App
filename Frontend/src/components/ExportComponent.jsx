@@ -15,8 +15,9 @@ const TABS = [
 
 const STAT_CARDS = [
   { key: "totalBills", label: "Total Export Bills", icon: "fa-file-lines", color: "text-slate-900", bg: "bg-indigo-100 text-indigo-700" },
-  { key: "billedCount", label: "Billed Completed", icon: "fa-circle-check", color: "text-emerald-700", bg: "bg-emerald-100 text-emerald-700" },
-  { key: "pendingCount", label: "Bills Pending", icon: "fa-clock", color: "text-amber-700", bg: "bg-amber-100 text-amber-700" },
+  { key: "exportDocPendingCount", label: "Export Doc. Pending", icon: "fa-file-export", color: "text-sky-700", bg: "bg-sky-100 text-sky-700" },
+  { key: "billsPendingCount", label: "Bills Pending", icon: "fa-clock", color: "text-amber-700", bg: "bg-amber-100 text-amber-700" },
+  { key: "billedCompletedCount", label: "Billed Completed", icon: "fa-circle-check", color: "text-emerald-700", bg: "bg-emerald-100 text-emerald-700" },
 ];
 
 const emptyForm = {
@@ -26,6 +27,7 @@ const emptyForm = {
   scLcNo: "",
   goods: "",
   deliveryDate: "",
+  exportDocRecDt: "",
   billDate: "",
   docSelect: "Export",
   remarkExtraText: "",
@@ -51,14 +53,8 @@ function parseRemark(remarkText) {
   return { docSelect: matchedDoc, remarkExtraText: extraText };
 }
 
-function isRemarkBillCompleted(item) {
-  return String(item?.remark || "").toLowerCase().includes("bill completed");
-}
-
-function isRemarkBillPending(item) {
-  const remark = String(item?.remark || "").toLowerCase();
-  if (isRemarkBillCompleted(item)) return false;
-  return remark.includes("export") || remark.includes("billing");
+function getRemarkDocType(item) {
+  return parseRemark(item?.remark).docSelect;
 }
 
 function toForm(item) {
@@ -70,6 +66,7 @@ function toForm(item) {
     scLcNo: item.scLcNo || item.lcNo || item.scNo || "",
     goods: item.goods || "",
     deliveryDate: item.deliveryDate || "",
+    exportDocRecDt: item.exportDocRecDt || "",
     billDate: item.billDate || "",
     ...parseRemark(item.remark),
   };
@@ -83,6 +80,7 @@ function toPayload(form) {
     scLcNo: (form.scLcNo || "").trim(),
     goods: (form.goods || "").trim(),
     deliveryDate: form.deliveryDate || "",
+    exportDocRecDt: form.exportDocRecDt || "",
     billDate: form.billDate || "",
     remark: buildRemark(form.docSelect, form.remarkExtraText),
   };
@@ -185,26 +183,31 @@ export default function ExportComponent() {
   }, [bills, monthFilter]);
 
   const stats = useMemo(() => {
-    let pendingCount = 0;
-    let billedCount = 0;
+    let exportDocPendingCount = 0;
+    let billsPendingCount = 0;
+    let billedCompletedCount = 0;
 
     for (const item of monthBills) {
-      if (isRemarkBillPending(item)) pendingCount++;
-      if (isRemarkBillCompleted(item)) billedCount++;
+      const docType = getRemarkDocType(item);
+      if (docType === "Export") exportDocPendingCount++;
+      else if (docType === "Billing") billsPendingCount++;
+      else if (docType === "Bill Completed") billedCompletedCount++;
     }
 
     return {
       totalBills: monthBills.length,
-      pendingCount,
-      billedCount,
+      exportDocPendingCount,
+      billsPendingCount,
+      billedCompletedCount,
     };
   }, [monthBills]);
 
   const filteredBills = useMemo(() => {
     const q = search.toLowerCase().trim();
     return monthBills.filter((item) => {
-      if (tab === "pending" && !isRemarkBillPending(item)) return false;
-      if (tab === "billed" && !isRemarkBillCompleted(item)) return false;
+      const docType = getRemarkDocType(item);
+      if (tab === "pending" && docType === "Bill Completed") return false;
+      if (tab === "billed" && docType !== "Bill Completed") return false;
       if (!q) return true;
 
       const beC = item.beCNo || item.cNo || "";
@@ -370,7 +373,7 @@ export default function ExportComponent() {
 
       <main className="flex-1 max-w-[98%] w-full mx-auto px-2 sm:px-4 py-6 flex flex-col space-y-4">
         {/* Stats */}
-        <div className="bg-white rounded-2xl shadow-sm border border-slate-200/70 p-3 sm:p-4 grid grid-cols-1 sm:grid-cols-3 gap-3 no-print">
+        <div className="bg-white rounded-2xl shadow-sm border border-slate-200/70 p-3 sm:p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 no-print">
           {STAT_CARDS.map((card) => (
             <div key={card.key} className="flex items-center justify-between p-3 bg-slate-100 rounded-xl border border-slate-200/70">
               <div>
@@ -507,6 +510,7 @@ export default function ExportComponent() {
                   <th className="py-3 px-3 border border-slate-200 min-w-[140px] text-center">SC / LC NO</th>
                   <th className="py-3 px-3 border border-slate-200 min-w-[170px]">Goods</th>
                   <th className="py-3 px-2 border border-slate-200 w-28 text-center">DELIVERY DATE</th>
+                  <th className="py-3 px-2 border border-slate-200 w-32 text-center">EXPORT DOC. REC. DT</th>
                   <th className="py-3 px-2 border border-slate-200 w-28 text-center">BILL DATE</th>
                   <th className="py-3 px-3 border border-slate-200 min-w-[160px]">REMARK</th>
                   <th className="py-3 px-2 border border-slate-200 text-center no-print w-20">ACTIONS</th>
@@ -528,6 +532,7 @@ export default function ExportComponent() {
                       <td className="py-3 px-3 border border-slate-200 text-center font-semibold whitespace-nowrap">{scLc}</td>
                       <td className="py-3 px-3 border border-slate-200 text-xs">{item.goods || ""}</td>
                       <td className="py-3 px-2 border border-slate-200 text-center text-xs font-semibold whitespace-nowrap">{formatDate(item.deliveryDate)}</td>
+                      <td className="py-3 px-2 border border-slate-200 text-center text-xs font-semibold whitespace-nowrap">{formatDate(item.exportDocRecDt)}</td>
                       <td className="py-3 px-2 border border-slate-200 text-center whitespace-nowrap">
                         {hasBillDate ? (
                           <span className="bg-emerald-100 text-emerald-800 text-xs px-2.5 py-1 rounded-md font-bold">
@@ -617,10 +622,14 @@ export default function ExportComponent() {
                 <input type="text" value={form.goods} onChange={(e) => setForm({ ...form, goods: e.target.value })} className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm" />
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50 p-3.5 rounded-xl border border-slate-200/70">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-50 p-3.5 rounded-xl border border-slate-200/70">
                 <div>
                   <label className="block text-xs font-semibold text-slate-600 uppercase mb-1">DELIVERY DATE</label>
                   <input type="date" value={form.deliveryDate} onChange={(e) => setForm({ ...form, deliveryDate: e.target.value })} className="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-sm" />
+                </div>
+                <div>
+                  <label className="block text-xs font-semibold text-sky-700 uppercase mb-1">Export Doc. Rec. Dt</label>
+                  <input type="date" value={form.exportDocRecDt} onChange={(e) => setForm({ ...form, exportDocRecDt: e.target.value })} className="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl text-sm" />
                 </div>
                 <div>
                   <label className="block text-xs font-semibold text-emerald-700 uppercase mb-1">BILL DATE</label>

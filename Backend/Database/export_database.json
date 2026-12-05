@@ -1,16 +1,31 @@
 [
   {
     "importerName": "COTTON HARVEST  LTD",
+    "jobNo": "23",
+    "beCNo": "232323",
+    "scLcNo": "23232",
+    "goods": "2323",
+    "deliveryDate": "2026-12-05",
+    "exportDocRecDt": "2026-12-05",
+    "billDate": "",
+    "remark": "Documents: Bill Completed",
+    "id": "ca2f11dc-c3db-49f4-8007-b7de3d037f24",
+    "version": 3,
+    "updatedAt": "2026-12-05T16:51:51.551Z"
+  },
+  {
+    "importerName": "COTTON HARVEST  LTD",
     "jobNo": "2026/412",
     "scLcNo": "8325/6018825",
     "goods": "MENS SHORTSLEEVE T-SHIRT",
     "deliveryDate": "2026-11-27",
     "billDate": "2026-12-04",
-    "remark": "Documents: Bill Completed",
+    "remark": "Documents: Billing - dfdfdf",
     "id": "493cd4a5-f644-4d32-b3e4-91bf2279b0fa",
-    "version": 8,
-    "updatedAt": "2026-12-04T17:40:45.334Z",
-    "beCNo": "1256"
+    "version": 12,
+    "updatedAt": "2026-12-05T17:23:03.204Z",
+    "beCNo": "1256",
+    "exportDocRecDt": "2026-12-05"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -84,10 +99,12 @@
     "goods": "CAPS",
     "deliveryDate": "2026-11-18",
     "billDate": "2026-11-25",
-    "remark": "BILL OK",
+    "remark": "Documents: Export - K",
     "id": "58a29913-f271-463f-852f-05468764cbf6",
-    "version": 1,
-    "updatedAt": "2026-12-04T12:46:37.697Z"
+    "version": 2,
+    "updatedAt": "2026-12-05T16:50:00.047Z",
+    "beCNo": "",
+    "exportDocRecDt": ""
   },
   {
     "importerName": "HOUSE OF CAPS",
