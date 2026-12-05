@@ -8,10 +8,10 @@
     "deliveryDate": "2026-12-05",
     "exportDocRecDt": "2026-12-05",
     "billDate": "",
-    "remark": "Documents: Bill Completed",
+    "remark": "Documents: Billing",
     "id": "ca2f11dc-c3db-49f4-8007-b7de3d037f24",
-    "version": 3,
-    "updatedAt": "2026-12-05T16:51:51.551Z"
+    "version": 5,
+    "updatedAt": "2026-12-05T17:41:32.726Z"
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -20,10 +20,10 @@
     "goods": "MENS SHORTSLEEVE T-SHIRT",
     "deliveryDate": "2026-11-27",
     "billDate": "2026-12-04",
-    "remark": "Documents: Billing - dfdfdf",
+    "remark": "Documents: Bill Completed",
     "id": "493cd4a5-f644-4d32-b3e4-91bf2279b0fa",
-    "version": 12,
-    "updatedAt": "2026-12-05T17:23:03.204Z",
+    "version": 15,
+    "updatedAt": "2026-12-05T17:56:10.491Z",
     "beCNo": "1256",
     "exportDocRecDt": "2026-12-05"
   },
@@ -59,12 +59,13 @@
     "scLcNo": "411011487164",
     "goods": "MENS & LADIES LEATHER SHOES",
     "deliveryDate": "2026-11-28",
-    "billDate": "",
+    "billDate": "2026-12-03",
     "remark": "Documents: Bill Completed",
     "id": "d521ab64-c56e-453a-967b-cea9a530c1c6",
-    "version": 3,
-    "updatedAt": "2026-12-04T12:54:09.766Z",
-    "beCNo": ""
+    "version": 4,
+    "updatedAt": "2026-12-05T17:55:45.034Z",
+    "beCNo": "",
+    "exportDocRecDt": ""
   },
   {
     "importerName": "HOUSE OF CAPS",
@@ -99,10 +100,10 @@
     "goods": "CAPS",
     "deliveryDate": "2026-11-18",
     "billDate": "2026-11-25",
-    "remark": "Documents: Export - K",
+    "remark": "Documents: Bill Completed",
     "id": "58a29913-f271-463f-852f-05468764cbf6",
-    "version": 2,
-    "updatedAt": "2026-12-05T16:50:00.047Z",
+    "version": 3,
+    "updatedAt": "2026-12-05T17:56:14.919Z",
     "beCNo": "",
     "exportDocRecDt": ""
   },
@@ -113,10 +114,12 @@
     "goods": "CUSTOM HAT",
     "deliveryDate": "",
     "billDate": "",
-    "remark": "Assessment Pending Dt-25.11.2026",
+    "remark": "Documents: Export - Pending Dt-25.11.2026",
     "id": "07866d5f-e3fd-44d3-ba99-1cc5d3864826",
-    "version": 1,
-    "updatedAt": "2026-12-04T12:46:37.697Z"
+    "version": 4,
+    "updatedAt": "2026-12-05T17:56:34.695Z",
+    "beCNo": "",
+    "exportDocRecDt": ""
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -125,10 +128,12 @@
     "goods": "LADIES SHOES",
     "deliveryDate": "2026-11-20",
     "billDate": "",
-    "remark": "MINTU RV-24.11.2026",
+    "remark": "Documents: Export - RV-24.11.2026",
     "id": "3243a1ed-3127-4dc4-9e5a-303148df98fa",
-    "version": 1,
-    "updatedAt": "2026-12-04T12:46:37.697Z"
+    "version": 2,
+    "updatedAt": "2026-12-05T17:56:02.288Z",
+    "beCNo": "",
+    "exportDocRecDt": ""
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -137,10 +142,12 @@
     "goods": "BOYA T-SHIRT",
     "deliveryDate": "2026-11-17",
     "billDate": "2026-12-03",
-    "remark": "",
+    "remark": "Documents: Bill Completed",
     "id": "7179bf26-5b61-4f59-8016-fae50f9f2ed2",
-    "version": 1,
-    "updatedAt": "2026-12-04T12:46:37.697Z"
+    "version": 2,
+    "updatedAt": "2026-12-05T17:56:44.164Z",
+    "beCNo": "",
+    "exportDocRecDt": ""
   },
   {
     "importerName": "COTTON HARVEST  LTD",
@@ -149,10 +156,12 @@
     "goods": "MENS SHORT",
     "deliveryDate": "2026-11-16",
     "billDate": "2026-12-03",
-    "remark": "",
+    "remark": "Documents: Bill Completed",
     "id": "7e45d70a-2652-4805-bb48-6f81952902a1",
-    "version": 1,
-    "updatedAt": "2026-12-04T12:46:37.697Z"
+    "version": 2,
+    "updatedAt": "2026-12-05T17:56:48.615Z",
+    "beCNo": "",
+    "exportDocRecDt": ""
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -161,7 +170,7 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-11-17",
     "billDate": "2026-11-21",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "060408e2-0585-4945-9241-dcbff64d7cc7",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -173,10 +182,12 @@
     "goods": "MENS T-SHIRT",
     "deliveryDate": "2026-11-17",
     "billDate": "2026-12-03",
-    "remark": "",
+    "remark": "Documents: Bill Completed",
     "id": "14caadb9-dee3-4d83-a91f-1bde8a5bae7e",
-    "version": 1,
-    "updatedAt": "2026-12-04T12:46:37.697Z"
+    "version": 2,
+    "updatedAt": "2026-12-05T17:56:52.230Z",
+    "beCNo": "",
+    "exportDocRecDt": ""
   },
   {
     "importerName": "CRAFTSMAN FOOTWEAR AND ACCESSSORIES LTD",
@@ -185,7 +196,7 @@
     "goods": "MENS LEATHER",
     "deliveryDate": "2026-11-18",
     "billDate": "2026-11-21",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "a50c2e97-6b93-4254-819c-87d56cc96f24",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -197,7 +208,7 @@
     "goods": "MENS LEATHER ANKLE BOOT",
     "deliveryDate": "2026-11-18",
     "billDate": "2026-11-21",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "cb9be351-136c-4b5b-86b2-b04b10d321dd",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -209,7 +220,7 @@
     "goods": "LADIES 100% COTTON",
     "deliveryDate": "2026-11-12",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "8d4bd64f-5742-4a86-a1dd-2c19058dcde7",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -221,7 +232,7 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-11-11",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "0219f03a-c229-4b8d-a220-ee0ba579ed04",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -233,7 +244,7 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-12-11",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "13e81ba1-e0e8-409e-8b31-cddf4a2c6124",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -245,7 +256,7 @@
     "goods": "VERIOUS CAPS",
     "deliveryDate": "2026-12-11",
     "billDate": "2026-11-25",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "9807c776-37d0-4878-ba13-d37058de06d0",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -257,7 +268,7 @@
     "goods": "MENS & LADIES T-SHIRT",
     "deliveryDate": "2026-12-11",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "606397a8-a5d7-426a-983f-3aa07d625730",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -269,7 +280,7 @@
     "goods": "MENS SHORTSLEEVES T-SHIRT",
     "deliveryDate": "2026-11-12",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "72a858f0-df27-4c30-83c4-b925cb9e16a8",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -281,7 +292,7 @@
     "goods": "MENS LEATHER",
     "deliveryDate": "2026-11-14",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "5d4b8c0f-2e33-409d-bf30-b9a0c49d8205",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -293,7 +304,7 @@
     "goods": "97 % US COTTON",
     "deliveryDate": "2026-09-20",
     "billDate": "2026-11-09",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "c7e12695-49ef-424a-a062-9843e9a36630",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -305,7 +316,7 @@
     "goods": "97 % US COTTON",
     "deliveryDate": "2026-09-28",
     "billDate": "2026-11-09",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "b3f6da88-9992-44cf-a453-4aa862c84e82",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -317,7 +328,7 @@
     "goods": "97 % US COTTON",
     "deliveryDate": "2026-09-24",
     "billDate": "2026-11-09",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "93022543-df02-4c32-b6aa-125ffdf5fc35",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -329,7 +340,7 @@
     "goods": "MENS 100 % COTTON",
     "deliveryDate": "2026-11-07",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "f8bd0a09-a99f-4617-afa2-918c55fe556f",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -341,7 +352,7 @@
     "goods": "MENS KNITTED T-SHIRT",
     "deliveryDate": "2026-10-06",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "861fc3ea-086e-47c7-9e57-44a57f4f7514",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -353,7 +364,7 @@
     "goods": "MENS PANTS",
     "deliveryDate": "2026-10-28",
     "billDate": "2026-11-11",
-    "remark": "Bill ok",
+    "remark": "Documents: Bill Completed",
     "id": "8dfc9adf-c59b-446e-b9df-97b4c925fb89",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -365,7 +376,7 @@
     "goods": "GIRLS HOODIE",
     "deliveryDate": "2026-10-19",
     "billDate": "2026-11-11",
-    "remark": "Bill ok",
+    "remark": "Documents: Bill Completed",
     "id": "f7e2f8e5-e416-4004-a016-a1d2d9387d83",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -377,7 +388,7 @@
     "goods": "LADIES",
     "deliveryDate": "2026-10-19",
     "billDate": "2026-11-11",
-    "remark": "Bill Ok",
+    "remark": "Documents: Bill Completed",
     "id": "d9990564-e18e-4d51-be18-c2ccaa56e90b",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -389,7 +400,7 @@
     "goods": "MENS &LADIES T-SHIRT",
     "deliveryDate": "2026-11-02",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "08d44d0e-6259-4a04-b12f-e210c4c3e934",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -401,7 +412,7 @@
     "goods": "MENS RETRO SHORT",
     "deliveryDate": "2026-11-02",
     "billDate": "2026-11-15",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "0d2453ad-7f92-4871-881e-eb59e3a300f1",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -413,7 +424,7 @@
     "goods": "VERIOUS CAPS",
     "deliveryDate": "2026-11-04",
     "billDate": "2026-11-25",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "0f4de040-1170-44ef-9e9c-ed3c0b1fa479",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -425,7 +436,7 @@
     "goods": "T-SHIRT",
     "deliveryDate": "2026-11-05",
     "billDate": "2026-11-11",
-    "remark": "Bill ok",
+    "remark": "Documents: Bill Completed",
     "id": "22c79ea0-5911-4d51-b5b6-6f9ff453b568",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -437,7 +448,7 @@
     "goods": "MENS UNDERWARE SHORTSLEEVE T-SHIRT",
     "deliveryDate": "2026-11-06",
     "billDate": "2026-11-11",
-    "remark": "Bill ok",
+    "remark": "Documents: Bill Completed",
     "id": "09d97578-aa11-40c9-b7f3-767fb0a30e66",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -449,7 +460,7 @@
     "goods": "MENS LEATHER SHOES",
     "deliveryDate": "2026-10-17",
     "billDate": "2026-11-04",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "26156953-8ba7-420a-950d-ddd965d05ad0",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -461,7 +472,7 @@
     "goods": "SCHOO; SHOE",
     "deliveryDate": "2026-10-25",
     "billDate": "2026-10-29",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "12fa4f3c-9530-45f8-914c-b83ca4e23f80",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -473,7 +484,7 @@
     "goods": "VARIOUS CAPS",
     "deliveryDate": "2026-10-07",
     "billDate": "2026-10-29",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "254df196-117b-453a-a046-a3abe6d6a763",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -485,7 +496,7 @@
     "goods": "VARIOUS CAPS",
     "deliveryDate": "2026-10-21",
     "billDate": "2026-10-29",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "b22b1180-7a63-46ed-a61f-2c14b38d0ed3",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -497,7 +508,7 @@
     "goods": "CAPS",
     "deliveryDate": "2026-10-19",
     "billDate": "2026-10-29",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "15339fc5-c9e5-4c3e-ac5c-b37019731560",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -509,7 +520,7 @@
     "goods": "LADIES 98% COTTON",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "d1d40da8-97dc-4c6d-9159-90ea1a79e082",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -521,7 +532,7 @@
     "goods": "BOYS 100 % COTTON KNITTED T-SHIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "77b9782b-ce66-4b52-b904-932cec18607b",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -533,7 +544,7 @@
     "goods": "MENS T-SHIRT",
     "deliveryDate": "2026-10-21",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "0737a473-2a77-496a-a91c-a7d5afbe2533",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -545,7 +556,7 @@
     "goods": "MENS KNITTED T-SHIRT",
     "deliveryDate": "2026-10-08",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "a8eb5b9b-bdd6-4d2e-88b8-005db79d7bad",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -557,7 +568,7 @@
     "goods": "LADIES & MENS T-SHIRT",
     "deliveryDate": "2026-10-10",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "51a202d4-dc4f-453f-a041-b5d1018473eb",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -569,7 +580,7 @@
     "goods": "LADIES SKIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "e19aa4d6-125c-4483-8990-dfc82f0aa962",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -581,7 +592,7 @@
     "goods": "LADIES T-SHIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "951c937e-e1d0-462c-ab22-b296f6025093",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"
@@ -593,7 +604,7 @@
     "goods": "BOYS T-SHIRT",
     "deliveryDate": "2026-10-01",
     "billDate": "2026-10-28",
-    "remark": "BILL OK",
+    "remark": "Documents: Bill Completed",
     "id": "b037347a-d751-488b-aa5d-21d60fd4f663",
     "version": 1,
     "updatedAt": "2026-12-04T12:46:37.697Z"

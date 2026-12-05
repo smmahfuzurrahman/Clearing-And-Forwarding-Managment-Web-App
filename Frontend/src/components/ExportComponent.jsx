@@ -9,7 +9,8 @@ const PAGE_SIZE = 50;
 
 const TABS = [
   { key: "all", label: "All Records" },
-  { key: "pending", label: "Pending" },
+  { key: "export", label: "Export Pending" },
+  { key: "pending", label: "Bill Pending" },
   { key: "billed", label: "Billed" },
 ];
 
@@ -33,10 +34,20 @@ const emptyForm = {
   remarkExtraText: "",
 };
 
+// --- Helper Functions ---
+
 function formatDate(dateStr) {
   if (!dateStr) return "-";
   const parts = String(dateStr).split("-");
   return parts.length === 3 ? `${parts[2]}.${parts[1]}.${parts[0]}` : dateStr;
+}
+
+function escapeHtml(text) {
+  return String(text ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
 }
 
 function buildRemark(docSelect, extraText) {
@@ -49,8 +60,10 @@ function parseRemark(remarkText) {
   const raw = String(remarkText || "").replace(/^documents\s*:\s*/i, "").trim();
   const matchedDoc = DOC_OPTIONS.find((opt) => raw.toLowerCase().startsWith(opt.toLowerCase())) || "Export";
   const rest = raw.slice(matchedDoc.length).replace(/^\s*[-,]\s*/, "").trim();
-  const extraText = matchedDoc === "Bill Completed" ? "" : rest;
-  return { docSelect: matchedDoc, remarkExtraText: extraText };
+  return {
+    docSelect: matchedDoc,
+    remarkExtraText: matchedDoc === "Bill Completed" ? "" : rest,
+  };
 }
 
 function getRemarkDocType(item) {
@@ -86,6 +99,53 @@ function toPayload(form) {
   };
 }
 
+function buildExportTableHtml(records) {
+  const rowsHtml = records
+    .map((item, idx) => {
+      const beC = item.beCNo || item.cNo || "";
+      const scLc = item.scLcNo || item.lcNo || item.scNo || "";
+      const billDateText = item.billDate && String(item.billDate).trim() ? formatDate(item.billDate) : "Pending";
+
+      return `
+        <tr>
+          <td style="text-align:center;">${idx + 1}</td>
+          <td><b>${escapeHtml(item.importerName)}</b></td>
+          <td style="text-align:center;">${escapeHtml(item.jobNo)}</td>
+          <td style="text-align:center;">${escapeHtml(beC)}</td>
+          <td style="text-align:center;">${escapeHtml(scLc)}</td>
+          <td>${escapeHtml(item.goods)}</td>
+          <td style="text-align:center;">${escapeHtml(formatDate(item.deliveryDate))}</td>
+          <td style="text-align:center;">${escapeHtml(formatDate(item.exportDocRecDt))}</td>
+          <td style="text-align:center;">${escapeHtml(billDateText)}</td>
+          <td>${escapeHtml(item.remark || "-")}</td>
+        </tr>
+      `;
+    })
+    .join("");
+
+  return `
+    <table border="1" cellspacing="0" cellpadding="6" style="width:100%; border-collapse:collapse; font-family:Arial,sans-serif; font-size:12px;">
+      <thead>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th>SL</th>
+          <th>Importer Name</th>
+          <th>JOB No</th>
+          <th>BE C No</th>
+          <th>SC / LC NO</th>
+          <th>Goods</th>
+          <th>DELIVERY DATE</th>
+          <th>EXPORT DOC. REC. DT</th>
+          <th>BILL DATE</th>
+          <th>REMARK</th>
+        </tr>
+      </thead>
+      <tbody>${rowsHtml}</tbody>
+    </table>
+  `;
+}
+
+// --- Main Component ---
+
 export default function ExportComponent() {
   const [bills, setBills] = useState([]);
   const [tab, setTab] = useState("all");
@@ -101,7 +161,6 @@ export default function ExportComponent() {
 
   const menuRef = useRef(null);
   const fileRef = useRef(null);
-  const tableRef = useRef(null);
   const modalOpenRef = useRef(false);
 
   useEffect(() => {
@@ -173,9 +232,10 @@ export default function ExportComponent() {
     setPage(1);
   }, [tab, search, monthFilter]);
 
-  const importers = useMemo(() => {
-    return [...new Set(bills.map((b) => (b.importerName || "").trim()).filter(Boolean))];
-  }, [bills]);
+  const importers = useMemo(
+    () => [...new Set(bills.map((b) => (b.importerName || "").trim()).filter(Boolean))],
+    [bills],
+  );
 
   const monthBills = useMemo(() => {
     if (!monthFilter) return bills;
@@ -206,7 +266,8 @@ export default function ExportComponent() {
     const q = search.toLowerCase().trim();
     return monthBills.filter((item) => {
       const docType = getRemarkDocType(item);
-      if (tab === "pending" && docType === "Bill Completed") return false;
+      if (tab === "export" && docType !== "Export") return false;
+      if (tab === "pending" && docType !== "Billing") return false;
       if (tab === "billed" && docType !== "Bill Completed") return false;
       if (!q) return true;
 
@@ -223,6 +284,8 @@ export default function ExportComponent() {
   const startIdx = (safePage - 1) * PAGE_SIZE;
   const visibleBills = filteredBills.slice(startIdx, startIdx + PAGE_SIZE);
 
+  // --- Form & CRUD Handlers ---
+
   function openForm(item = null) {
     setMenuOpen(false);
     setEditing(item);
@@ -238,8 +301,11 @@ export default function ExportComponent() {
   }
 
   function updateRemark(nextDoc, nextExtra) {
-    const cleanExtra = nextDoc === "Bill Completed" ? "" : nextExtra;
-    setForm((prev) => ({ ...prev, docSelect: nextDoc, remarkExtraText: cleanExtra }));
+    setForm((prev) => ({
+      ...prev,
+      docSelect: nextDoc,
+      remarkExtraText: nextDoc === "Bill Completed" ? "" : nextExtra,
+    }));
   }
 
   function isDuplicateJob(jobNo, ignoreId = null) {
@@ -265,15 +331,10 @@ export default function ExportComponent() {
     try {
       const isEdit = Boolean(editing?.id);
       const url = isEdit ? `${API_URL}/${encodeURIComponent(editing.id)}` : `${API_URL}/item`;
-      const method = isEdit ? "PATCH" : "POST";
-      const bodyPayload = isEdit
-        ? { data: payload, baseVersion: editing.version }
-        : payload;
-
       const res = await fetch(url, {
-        method,
+        method: isEdit ? "PATCH" : "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(bodyPayload),
+        body: JSON.stringify(isEdit ? { data: payload, baseVersion: editing.version } : payload),
       });
       const data = await res.json().catch(() => ({}));
 
@@ -313,19 +374,69 @@ export default function ExportComponent() {
     }
   }
 
+  // --- Export / Import Handlers (Exports ALL filteredBills in current tab) ---
+
+  function getActiveTabTitle() {
+    return TABS.find((t) => t.key === tab)?.label || "All Records";
+  }
+
   function exportExcel() {
     setMenuOpen(false);
-    if (!tableRef.current) return;
-    const html = tableRef.current.outerHTML
-      .replace(/no-print/g, "")
-      .replace(/<button[^>]*>.*?<\/button>/g, "");
+    if (!filteredBills.length) return alert("Export করার মতো কোনো ডাটা নেই।");
+
+    const tabLabel = getActiveTabTitle();
+    const html = `
+      <html>
+        <head><meta charset="utf-8" /></head>
+        <body>
+          <h3>Export Bills - ${escapeHtml(tabLabel)} (${filteredBills.length})</h3>
+          ${buildExportTableHtml(filteredBills)}
+        </body>
+      </html>
+    `;
+
     const blob = new Blob(["\ufeff" + html], { type: "application/vnd.ms-excel" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `export_bills_${new Date().toISOString().split("T")[0]}.xls`;
+    a.download = `export_bills_${tab}_${new Date().toISOString().split("T")[0]}.xls`;
     a.click();
     URL.revokeObjectURL(url);
+  }
+
+  function exportPdf() {
+    setMenuOpen(false);
+    if (!filteredBills.length) return alert("Print/PDF করার মতো কোনো ডাটা নেই।");
+
+    const tabLabel = getActiveTabTitle();
+    const printWin = window.open("", "_blank");
+    if (!printWin) return alert("Popup blocked! ব্রাউজারে popup allow করুন।");
+
+    printWin.document.write(`
+      <!DOCTYPE html>
+      <html>
+        <head>
+          <title>Export Bills - ${escapeHtml(tabLabel)}</title>
+          <style>
+            @page { size: landscape; margin: 10mm; }
+            body { font-family: Arial, sans-serif; color: #0f172a; }
+            h2 { margin: 0 0 4px 0; font-size: 16px; }
+            p { margin: 0 0 12px 0; font-size: 12px; color: #475569; }
+            table { width: 100%; border-collapse: collapse; font-size: 11px; }
+            th, td { border: 1px solid #cbd5e1; padding: 5px 6px; }
+            th { background: #f1f5f9; }
+          </style>
+        </head>
+        <body>
+          <h2>Export Bill Tracking Report — ${escapeHtml(tabLabel)}</h2>
+          <p>Total Records: ${filteredBills.length}${monthFilter ? ` | Bill Month: ${escapeHtml(monthFilter)}` : ""}</p>
+          ${buildExportTableHtml(filteredBills)}
+        </body>
+      </html>
+    `);
+    printWin.document.close();
+    printWin.focus();
+    printWin.print();
   }
 
   function exportJson() {
@@ -472,7 +583,7 @@ export default function ExportComponent() {
                       <i className="fa-solid fa-file-excel text-emerald-600 w-5"></i>
                       <span>Export Excel</span>
                     </button>
-                    <button type="button" onClick={() => { setMenuOpen(false); window.print(); }} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center space-x-2 cursor-pointer">
+                    <button type="button" onClick={exportPdf} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center space-x-2 cursor-pointer">
                       <i className="fa-solid fa-file-pdf text-red-600 w-5"></i>
                       <span>Export PDF / Print</span>
                     </button>
@@ -500,7 +611,7 @@ export default function ExportComponent() {
         {/* Table */}
         <div className="bg-white rounded-2xl shadow-sm border border-slate-200/70 overflow-hidden flex-1 flex flex-col">
           <div className="overflow-x-auto flex-1">
-            <table ref={tableRef} className="w-full text-left border-collapse border border-slate-200 text-xs sm:text-sm">
+            <table className="w-full text-left border-collapse border border-slate-200 text-xs sm:text-sm">
               <thead>
                 <tr className="bg-slate-100 border-b border-slate-200 text-slate-900 font-bold uppercase tracking-wider text-[11px]">
                   <th className="py-3 px-2 border border-slate-200 text-center w-10">SL</th>
