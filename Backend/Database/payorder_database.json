@@ -7,10 +7,10 @@
     "payOrderName": "WINWIN LINES BANGLADESH PVT. LTD.",
     "payOrderAmount": 111675,
     "payOrderMailSendDt": "2026-12-02",
-    "payOrderRecivedDt": "2026-12-04",
+    "payOrderRecivedDt": "2026-12-06",
     "payOrderRemark": "",
-    "version": 1,
-    "updatedAt": "2026-12-03T18:25:52.198Z"
+    "version": 4,
+    "updatedAt": "2026-12-06T16:37:17.863Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -19,24 +19,11 @@
     "payOrderName": "ANCHORAGE CONTAINER DEPOT LIMITED",
     "payOrderAmount": 9300,
     "payOrderMailSendDt": "2026-12-02",
-    "payOrderRecivedDt": "2026-12-03",
+    "payOrderRecivedDt": "",
     "payOrderRemark": "",
     "id": "fb15a15b-9c34-4842-a4d7-80d7b8473a8b",
-    "version": 1,
-    "updatedAt": "2026-12-03T16:56:47.303Z"
-  },
-  {
-    "importerName": "Akij Ceramics Limited",
-    "beCNo": "1351389",
-    "beCNoDt": "2026-11-23",
-    "payOrderName": "RENU SHIPPING LINES",
-    "payOrderAmount": 91000,
-    "payOrderMailSendDt": "2026-12-01",
-    "payOrderRecivedDt": "2026-12-02",
-    "payOrderRemark": "",
-    "id": "02dfd9d3-e4b8-44a6-96eb-ed065d79589c",
-    "version": 1,
-    "updatedAt": "2026-12-03T16:56:47.303Z"
+    "version": 2,
+    "updatedAt": "2026-12-06T15:15:17.116Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -45,11 +32,11 @@
     "payOrderName": "CHITTAGONG PORT AUTHORITY",
     "payOrderAmount": 80926.89,
     "payOrderMailSendDt": "2026-12-01",
-    "payOrderRecivedDt": "2026-12-02",
+    "payOrderRecivedDt": "",
     "payOrderRemark": "PAY BY Jobeda Enterprise Limited",
     "id": "3769d98e-9b8c-4f9f-b6f4-788c3750d6a6",
-    "version": 1,
-    "updatedAt": "2026-12-03T16:56:47.303Z"
+    "version": 2,
+    "updatedAt": "2026-12-06T16:13:37.929Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -58,11 +45,11 @@
     "payOrderName": "NMC BANGLADESH LIMITED",
     "payOrderAmount": 1135594,
     "payOrderMailSendDt": "2026-12-01",
-    "payOrderRecivedDt": "2026-12-02",
+    "payOrderRecivedDt": "",
     "payOrderRemark": "",
     "id": "3e2d99de-80b7-465e-a429-677085118d97",
-    "version": 1,
-    "updatedAt": "2026-12-03T16:56:47.303Z"
+    "version": 2,
+    "updatedAt": "2026-12-06T16:26:04.644Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1302,10 +1289,11 @@
     "payOrderName": "CHITTAGONG PORT AUTHORITY",
     "payOrderAmount": 8925,
     "payOrderMailSendDt": "2026-10-26",
-    "payOrderRecivedDt": "2026-10-27",
+    "payOrderRecivedDt": "",
     "id": "745dbc3c-167d-4ad8-a436-7e2079af2282",
-    "version": 1,
-    "updatedAt": "2026-12-03T16:56:47.303Z"
+    "version": 2,
+    "updatedAt": "2026-12-06T16:06:36.052Z",
+    "payOrderRemark": ""
   },
   {
     "importerName": "Akij Ceramics Limited",

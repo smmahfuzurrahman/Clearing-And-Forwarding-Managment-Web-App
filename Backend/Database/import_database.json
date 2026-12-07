@@ -11,10 +11,10 @@
     "mushokDate": "",
     "shippingDocRecDt": "",
     "billDate": "2026-12-03",
-    "remark": "Documents: Bill Completed",
+    "remark": "Documents: Billing",
     "id": "e103976f-45b5-4d7a-90ef-281a57ad1dff",
-    "version": 3,
-    "updatedAt": "2026-12-04T17:41:29.258Z"
+    "version": 5,
+    "updatedAt": "2026-12-06T16:22:13.738Z"
   },
   {
     "importerName": "House Of Caps",
@@ -640,10 +640,10 @@
     "mushokDate": "",
     "shippingDocRecDt": "",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK",
+    "remark": "Documents: Mushok - RAZZAK",
     "id": "4b19f2ca-14a3-4bab-8afc-af8f01f72b87",
-    "version": 1,
-    "updatedAt": "2026-12-03T15:44:31.019Z"
+    "version": 2,
+    "updatedAt": "2026-12-06T16:27:27.084Z"
   },
   {
     "importerName": "J. M. FABRICS",
