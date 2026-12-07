@@ -23,34 +23,58 @@ const STAT_CARDS = [
   { key: "pendingCount", label: "Pending Count", icon: "fa-clock", tone: "amber" },
 ];
 
+const TONE_MAP = {
+  indigo: { text: "text-slate-800", icon: "bg-indigo-100 text-indigo-600" },
+  emerald: { text: "text-emerald-600", icon: "bg-emerald-100 text-emerald-600" },
+  amber: { text: "text-amber-600", icon: "bg-amber-100 text-amber-600" },
+};
+
 const TABS = [
   { key: "all", label: "All Records" },
   { key: "pending", label: "Not Received" },
   { key: "received", label: "Received" },
 ];
 
-const PDF_COLUMNS = [
-  { label: "SL", className: "po-col-sl" },
-  { label: "Importer Name", className: "po-col-importer" },
-  { label: "C No", className: "po-col-cno" },
-  { label: "BE C No DT", className: "po-col-becdt" },
-  { label: "Pay Order Name / Bank", className: "po-col-bank" },
-  { label: "Amount (BDT)", className: "po-col-amount" },
-  { label: "Mail Send DT", className: "po-col-maildt" },
-  { label: "Received DT", className: "po-col-recdt" },
-  { label: "Status", className: "po-col-status" },
-  { label: "Remark", className: "po-col-remark" },
+const REPORT_HEADERS = [
+  "SL",
+  "Importer Name",
+  "C No",
+  "BE C No DT",
+  "Pay Order Name / Bank",
+  "Amount (BDT)",
+  "Mail Send DT",
+  "Received DT",
+  "Status",
+  "Remark",
 ];
 
-const REPORT_HEADERS = PDF_COLUMNS.map((c) => c.label);
-const TABLE_HEADERS = [...REPORT_HEADERS, "Actions"];
-
 const FORM_FIELDS = [
-  { name: "importerName", label: "Importer's Name *", type: "text", required: true, list: "importerSuggestions", placeholder: "e.g. Acme Corporation Ltd." },
+  {
+    name: "importerName",
+    label: "Importer's Name *",
+    type: "text",
+    required: true,
+    list: "importerSuggestions",
+    placeholder: "e.g. Acme Corporation Ltd.",
+  },
   { name: "beCNo", label: "BE C No *", type: "text", required: true, row: 1 },
   { name: "beCNoDt", label: "BE C No DT *", type: "date", required: true, row: 1 },
-  { name: "payOrderName", label: "Pay Order Name / Bank *", type: "text", required: true, list: "bankSuggestions", row: 2 },
-  { name: "payOrderAmount", label: "Pay Order Amount (BDT) *", type: "number", step: "0.01", required: true, row: 2 },
+  {
+    name: "payOrderName",
+    label: "Pay Order Name / Bank *",
+    type: "text",
+    required: true,
+    list: "bankSuggestions",
+    row: 2,
+  },
+  {
+    name: "payOrderAmount",
+    label: "Pay Order Amount (BDT) *",
+    type: "number",
+    step: "0.01",
+    required: true,
+    row: 2,
+  },
   { name: "payOrderMailSendDt", label: "Mail Send DT", type: "date", row: 3 },
   { name: "payOrderRecivedDt", label: "Received DT", type: "date", row: 3 },
 ];
@@ -65,6 +89,17 @@ function formatDate(dateStr, sep = "-") {
 
 function isOrderReceived(po) {
   return Boolean(po?.payOrderRecivedDt && String(po.payOrderRecivedDt).trim() !== "");
+}
+
+function formatAmount(amount, decimals = 0) {
+  const num = parseFloat(amount || 0);
+  if (decimals > 0) {
+    return num.toLocaleString("en", {
+      minimumFractionDigits: decimals,
+      maximumFractionDigits: decimals,
+    });
+  }
+  return num.toLocaleString("en");
 }
 
 function escapeHtml(val) {
@@ -101,21 +136,20 @@ function buildExcelHtml(records, activeTabLabel, exportDate) {
   const rowsHtml = records
     .map((po, idx) => {
       const received = isOrderReceived(po);
-      const amount = parseFloat(po.payOrderAmount) || 0;
       const bg = idx % 2 === 1 ? "#f9fafb" : "#ffffff";
 
       return `
         <tr style="background:${bg};">
-          <td style="border:1px solid #d1d5db;padding:6px 8px;text-align:center;">${idx + 1}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 10px;">${escapeHtml(po.importerName)}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 8px;text-align:center;">${escapeHtml(po.beCNo)}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 8px;text-align:center;">${escapeHtml(formatDate(po.beCNoDt, "."))}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 10px;">${escapeHtml(po.payOrderName)}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 10px;text-align:right;">${amount.toLocaleString("en", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 8px;text-align:center;">${po.payOrderMailSendDt ? escapeHtml(formatDate(po.payOrderMailSendDt, ".")) : ""}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 8px;text-align:center;">${received ? escapeHtml(formatDate(po.payOrderRecivedDt, ".")) : ""}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 8px;text-align:center;">${received ? "Received" : "Not Received"}</td>
-          <td style="border:1px solid #d1d5db;padding:6px 10px;">${escapeHtml(po.payOrderRemark || "")}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${idx + 1}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:left;">${escapeHtml(po.importerName)}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${escapeHtml(po.beCNo)}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${escapeHtml(formatDate(po.beCNoDt, "."))}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:left;">${escapeHtml(po.payOrderName)}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:right;">${escapeHtml(formatAmount(po.payOrderAmount, 2))}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${po.payOrderMailSendDt ? escapeHtml(formatDate(po.payOrderMailSendDt, ".")) : ""}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${received ? escapeHtml(formatDate(po.payOrderRecivedDt, ".")) : ""}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${received ? "Received" : "Not Received"}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:left;">${escapeHtml(po.payOrderRemark || "")}</td>
         </tr>
       `;
     })
@@ -142,21 +176,73 @@ function buildExcelHtml(records, activeTabLabel, exportDate) {
             </td>
           </tr>
           <tr>
-            <td colspan="10" style="background:#dcfce7;color:#14532d;font-size:10px;font-weight:bold;text-align:center;padding:6px;border:1px solid #d1d5db;">
+            <td colspan="10" style="background:#dcfce7;color:#14532d;font-size:10px;font-weight:bold;text-align:center;padding:6px;border:1px solid #cbd5e1;">
               ${escapeHtml(activeTabLabel.toUpperCase())} (${records.length})
             </td>
           </tr>
           <thead>
-            <tr style="background:#f9fafb;font-size:10px;font-weight:bold;text-transform:uppercase;">
-              ${REPORT_HEADERS.map((h) => `<th style="border:1px solid #d1d5db;padding:7px 8px;text-align:center;">${escapeHtml(h)}</th>`).join("")}
+            <tr style="background:#e2e8f0;color:#0f172a;font-size:10px;font-weight:bold;text-transform:uppercase;">
+              ${REPORT_HEADERS.map((h) => `<th style="border:1px solid #94a3b8;padding:7px 8px;text-align:center;">${escapeHtml(h)}</th>`).join("")}
             </tr>
           </thead>
           <tbody style="font-size:10px;">
-            ${rowsHtml || `<tr><td colspan="10" style="border:1px solid #d1d5db;padding:12px;text-align:center;">No records found</td></tr>`}
+            ${rowsHtml || `<tr><td colspan="10" style="border:1px solid #cbd5e1;padding:12px;text-align:center;">No records found</td></tr>`}
           </tbody>
         </table>
       </body>
     </html>
+  `;
+}
+
+function buildPdfHtml(records, activeTabLabel, exportDate) {
+  const rowsHtml = records
+    .map((po, idx) => {
+      const received = isOrderReceived(po);
+
+      return `
+        <tr>
+          <td class="po-pdf-center po-pdf-nowrap">${idx + 1}</td>
+          <td class="po-pdf-center">${escapeHtml(po.importerName || "")}</td>
+          <td class="po-pdf-center po-pdf-nowrap po-pdf-cno">${escapeHtml(po.beCNo || "")}</td>
+          <td class="po-pdf-center po-pdf-nowrap">${escapeHtml(formatDate(po.beCNoDt, "-"))}</td>
+          <td class="po-pdf-center">${escapeHtml(po.payOrderName || "")}</td>
+          <td class="po-pdf-right po-pdf-nowrap">৳${escapeHtml(formatAmount(po.payOrderAmount))}</td>
+          <td class="po-pdf-center po-pdf-nowrap">${po.payOrderMailSendDt ? escapeHtml(formatDate(po.payOrderMailSendDt, "-")) : `<span style="color:#64748b;">Not Sent</span>`}</td>
+          <td class="po-pdf-center po-pdf-nowrap po-pdf-recdt-cell">
+            ${received ? escapeHtml(formatDate(po.payOrderRecivedDt, "-")) : `<span class="po-pdf-recdt-pending">Pending</span>`}
+          </td>
+          <td class="po-pdf-center po-pdf-nowrap">
+            <span class="po-pdf-badge ${received ? "po-pdf-badge--received" : "po-pdf-badge--pending"}">
+              ${received ? "Received" : "Not Received"}
+            </span>
+          </td>
+          <td class="po-pdf-left">${escapeHtml(po.payOrderRemark || "-")}</td>
+        </tr>
+      `;
+    })
+    .join("");
+
+  return `
+    <div class="po-pdf-header">
+      <h2 class="po-pdf-title">Jobeda Enterprise Limited</h2>
+      <p class="po-pdf-subtitle">Pay Order Tracking Report — ${escapeHtml(activeTabLabel)}</p>
+    </div>
+
+    <div class="po-pdf-meta">
+      <span>Filter: <b>${escapeHtml(activeTabLabel)}</b> (${records.length} Records)</span>
+      <span>Export Date: <b>${escapeHtml(exportDate)}</b></span>
+    </div>
+
+    <table class="po-pdf-table">
+      <thead>
+        <tr>
+          ${REPORT_HEADERS.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}
+        </tr>
+      </thead>
+      <tbody>
+        ${rowsHtml || `<tr><td colspan="10" class="po-pdf-center">No records found</td></tr>`}
+      </tbody>
+    </table>
   `;
 }
 
@@ -169,6 +255,7 @@ export default function PayorderComponent() {
   const [searchQuery, setSearchQuery] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
+  const [pdfHtml, setPdfHtml] = useState("");
 
   const [modalOpen, setModalOpen] = useState(false);
   const [editingRecord, setEditingRecord] = useState(null);
@@ -212,7 +299,6 @@ export default function PayorderComponent() {
     }
   }, []);
 
-  // Initial load, SSE live updates & focus sync
   useEffect(() => {
     fetchData();
     let eventSource;
@@ -242,7 +328,6 @@ export default function PayorderComponent() {
     };
   }, [fetchData]);
 
-  // Close dropdown on outside click
   useEffect(() => {
     const onDocClick = (e) => {
       if (menuRef.current && !menuRef.current.contains(e.target)) setMenuOpen(false);
@@ -251,7 +336,12 @@ export default function PayorderComponent() {
     return () => document.removeEventListener("click", onDocClick);
   }, []);
 
-  // Precompute searchable strings & stats once per payOrders change
+  useEffect(() => {
+    const clearPdfAfterPrint = () => setPdfHtml("");
+    window.addEventListener("afterprint", clearPdfAfterPrint);
+    return () => window.removeEventListener("afterprint", clearPdfAfterPrint);
+  }, []);
+
   const indexedOrders = useMemo(() => {
     let receivedCount = 0;
     let pendingCount = 0;
@@ -321,6 +411,8 @@ export default function PayorderComponent() {
     }
     return pages;
   }, [totalPages, safePage]);
+
+  const activeTabLabel = TABS.find((t) => t.key === currentTab)?.label || "All Records";
 
   // --- Modal & CRUD Handlers ---
 
@@ -401,8 +493,6 @@ export default function PayorderComponent() {
 
   // --- Export / Import Handlers ---
 
-  const activeTabLabel = TABS.find((t) => t.key === currentTab)?.label || "All Records";
-
   function exportToExcel() {
     setMenuOpen(false);
     const today = new Date().toISOString().split("T")[0];
@@ -416,14 +506,23 @@ export default function PayorderComponent() {
     URL.revokeObjectURL(url);
   }
 
-  function exportToPdfPrint() {
+  function exportToPdf() {
     setMenuOpen(false);
-    window.print();
+    const today = new Date().toISOString().split("T")[0];
+    const html = buildPdfHtml(filteredPayOrders, activeTabLabel, formatDate(today, "."));
+    setPdfHtml(html);
+
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        window.print();
+      });
+    });
   }
 
   function exportBackup() {
     setMenuOpen(false);
-    const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(payOrders, null, 2));
+    const dataStr =
+      "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(payOrders, null, 2));
     const a = document.createElement("a");
     a.href = dataStr;
     a.download = `pay_orders_backup_${new Date().toISOString().split("T")[0]}.json`;
@@ -458,10 +557,17 @@ export default function PayorderComponent() {
     }
   }
 
+  function handleTabSelect(tabKey) {
+    setCurrentTab(tabKey);
+    setCurrentPage(1);
+  }
+
   function renderFieldInput(field) {
     return (
       <div key={field.name}>
-        <label className="po-label">{field.label}</label>
+        <label className="block text-xs font-semibold text-slate-600 uppercase mb-1">
+          {field.label}
+        </label>
         <input
           type={field.type}
           step={field.step}
@@ -470,7 +576,7 @@ export default function PayorderComponent() {
           placeholder={field.placeholder}
           value={formData[field.name]}
           onChange={(e) => setFormData((prev) => ({ ...prev, [field.name]: e.target.value }))}
-          className="po-input"
+          className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
           autoComplete="off"
         />
       </div>
@@ -479,7 +585,7 @@ export default function PayorderComponent() {
 
   return (
     <>
-      <div className="po-page po-screen-only">
+      <div className="po-screen-ui bg-slate-100 text-slate-900 min-h-screen flex flex-col antialiased font-['Inter']">
         <datalist id="importerSuggestions">
           {suggestions.importers.map((name) => (
             <option key={name} value={name} />
@@ -491,26 +597,28 @@ export default function PayorderComponent() {
           ))}
         </datalist>
 
-        <main className="po-main">
+        <main className="flex-1 max-w-[98%] w-full mx-auto px-2 sm:px-4 py-6 flex flex-col space-y-4">
           {/* Stats */}
-          <div className="po-card po-stats-grid">
+          <div className="bg-white rounded-2xl shadow-sm border border-slate-200/70 p-3 sm:p-4 grid grid-cols-1 md:grid-cols-3 gap-3">
             {STAT_CARDS.map(({ key, label, icon, tone }) => (
-              <div key={key} className="po-stat-item">
-                <div className={`po-stat-icon po-stat-icon--${tone}`}>
+              <div key={key} className="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-200/80">
+                <div className={`w-11 h-11 rounded-xl flex items-center justify-center text-lg shrink-0 ${TONE_MAP[tone].icon}`}>
                   <i className={`fa-solid ${icon}`}></i>
                 </div>
                 <div>
-                  <p className="po-stat-label">{label}</p>
-                  <h3 className="po-stat-value">{indexedOrders.stats[key]}</h3>
+                  <p className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">{label}</p>
+                  <h3 className={`text-xl font-bold mt-0.5 ${TONE_MAP[tone].text}`}>{indexedOrders.stats[key]}</h3>
                 </div>
               </div>
             ))}
           </div>
 
           {/* Filter, Search & Actions */}
-          <div className="po-card po-toolbar">
-            <div className="po-search-wrap">
-              <i className="fa-solid fa-magnifying-glass po-search-icon"></i>
+          <div className="bg-white p-4 rounded-2xl shadow-sm border border-slate-200/70 flex flex-wrap items-center justify-between gap-3">
+            <div className="relative flex-1 min-w-[260px] max-w-md">
+              <span className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                <i className="fa-solid fa-magnifying-glass"></i>
+              </span>
               <input
                 type="text"
                 value={searchQuery}
@@ -519,66 +627,71 @@ export default function PayorderComponent() {
                   setCurrentPage(1);
                 }}
                 placeholder="Search Importer, C No, Bank, Amount, Remark..."
-                className="po-search-input"
+                className="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
               />
             </div>
 
-            <div className="po-actions-bar">
-              <div className="po-tabs">
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div className="inline-flex rounded-xl bg-slate-200 p-1 text-xs sm:text-sm border border-slate-300">
                 {TABS.map((tab) => (
                   <button
                     key={tab.key}
                     type="button"
-                    onClick={() => {
-                      setCurrentTab(tab.key);
-                      setCurrentPage(1);
-                    }}
-                    className={`po-tab-btn ${currentTab === tab.key ? "po-tab-btn--active" : ""}`}
+                    onClick={() => handleTabSelect(tab.key)}
+                    className={
+                      currentTab === tab.key
+                        ? "px-3.5 py-1.5 rounded-lg font-semibold bg-white text-indigo-900 shadow-xs cursor-pointer transition"
+                        : "px-3.5 py-1.5 rounded-lg font-medium bg-transparent text-slate-600 hover:bg-white/60 hover:text-slate-900 cursor-pointer transition"
+                    }
                   >
                     {tab.label}
                   </button>
                 ))}
               </div>
 
-              <button type="button" onClick={() => openModal()} className="po-btn-add">
+              <button
+                type="button"
+                onClick={() => openModal()}
+                className="bg-amber-400 hover:bg-amber-500 text-slate-900 font-bold px-4 py-2 rounded-xl text-sm shadow-xs transition flex items-center gap-2 cursor-pointer whitespace-nowrap"
+              >
                 <i className="fa-solid fa-plus"></i>
                 <span>Add Pay Order</span>
               </button>
 
-              <div className="po-menu-wrap" ref={menuRef}>
+              <div className="relative" ref={menuRef}>
                 <button
                   type="button"
                   onClick={(e) => {
                     e.stopPropagation();
                     setMenuOpen((prev) => !prev);
                   }}
-                  className="po-menu-trigger"
+                  className="bg-indigo-800 hover:bg-indigo-900 text-white px-3 py-2 rounded-xl text-sm transition focus:outline-none cursor-pointer"
                   title="Options"
                 >
                   <i className="fa-solid fa-ellipsis-vertical"></i>
                 </button>
 
                 {menuOpen && (
-                  <div className="po-menu-dropdown">
-                    <button type="button" onClick={exportToExcel} className="po-menu-item">
+                  <div className="absolute right-0 mt-2 w-56 bg-white rounded-xl shadow-xl border border-slate-200 z-40 text-slate-700 py-1.5">
+                    <button type="button" onClick={exportToExcel} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center gap-2.5 cursor-pointer">
                       <i className="fa-solid fa-file-excel text-emerald-600 w-5"></i>
                       <span>Export Excel</span>
                     </button>
-                    <button type="button" onClick={exportToPdfPrint} className="po-menu-item">
+                    <button type="button" onClick={exportToPdf} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center gap-2.5 cursor-pointer">
                       <i className="fa-solid fa-file-pdf text-red-600 w-5"></i>
                       <span>Export PDF / Print</span>
                     </button>
-                    <button type="button" onClick={exportBackup} className="po-menu-item">
+                    <button type="button" onClick={exportBackup} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center gap-2.5 cursor-pointer">
                       <i className="fa-solid fa-download text-indigo-600 w-5"></i>
                       <span>Backup (JSON)</span>
                     </button>
-                    <button type="button" onClick={() => fileRef.current?.click()} className="po-menu-item">
+                    <button type="button" onClick={() => fileRef.current?.click()} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center gap-2.5 cursor-pointer">
                       <i className="fa-solid fa-upload text-emerald-600 w-5"></i>
                       <span>Restore Backup</span>
                     </button>
                     <input ref={fileRef} type="file" accept=".json" className="hidden" onChange={importBackup} />
-                    <div className="po-menu-divider"></div>
-                    <button type="button" onClick={clearAllData} className="po-menu-item po-menu-item--danger">
+                    <div className="border-t border-slate-100 my-1"></div>
+                    <button type="button" onClick={clearAllData} className="w-full text-left px-4 py-2.5 text-sm hover:bg-red-50 text-red-600 font-semibold flex items-center gap-2.5 cursor-pointer">
                       <i className="fa-solid fa-trash-can w-5"></i>
                       <span>Reset All Data</span>
                     </button>
@@ -589,14 +702,22 @@ export default function PayorderComponent() {
           </div>
 
           {/* Data Table */}
-          <div className="po-card po-table-card">
-            <div className="po-table-scroll">
-              <table id="dataTable" className="po-table">
+          <div className="bg-white rounded-2xl shadow-sm border border-slate-200/70 overflow-hidden flex-1 flex flex-col">
+            <div className="overflow-x-auto flex-1">
+              <table id="dataTable" className="w-full text-left border-collapse border border-slate-200 text-xs">
                 <thead>
-                  <tr>
-                    {TABLE_HEADERS.map((label) => (
-                      <th key={label}>{label}</th>
-                    ))}
+                  <tr className="bg-slate-100 border-b border-slate-200 text-slate-900 font-bold uppercase tracking-wider text-[11px]">
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-12">SL</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center min-w-[140px]">Importer Name</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-24">C No</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-28">BE C No DT</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center min-w-[180px]">Pay Order Name / Bank</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-32">Amount (BDT)</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-28">Mail Send DT</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-28">Received DT</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-28">Status</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center min-w-[160px]">Remark</th>
+                    <th className="py-3 px-2.5 border border-slate-200 text-center w-24">Actions</th>
                   </tr>
                 </thead>
                 <tbody className="text-slate-900 font-medium">
@@ -604,33 +725,47 @@ export default function PayorderComponent() {
                     const serialNo = pageStartIndex + index + 1;
                     const received = isOrderReceived(po);
                     return (
-                      <tr key={po.id || `${po.beCNo || ""}-${serialNo}`}>
-                        <td className="text-center font-bold text-slate-700">{serialNo}</td>
-                        <td className="text-center font-bold text-slate-950 whitespace-nowrap">{po.importerName || ""}</td>
-                        <td className="text-center font-mono font-bold text-red-600">{po.beCNo || ""}</td>
-                        <td className="text-center text-xs font-semibold whitespace-nowrap">{formatDate(po.beCNoDt)}</td>
-                        <td className="font-semibold whitespace-nowrap">{po.payOrderName || ""}</td>
-                        <td className="font-bold text-slate-950 text-right whitespace-nowrap">
-                          <span className="po-bdt-sign">৳</span>
-                          {parseFloat(po.payOrderAmount || 0).toLocaleString("en")}
+                      <tr key={po.id || `${po.beCNo || ""}-${serialNo}`} className="hover:bg-slate-50 transition border-b border-slate-200">
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center font-bold text-slate-700">{serialNo}</td>
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center font-bold text-slate-950 cell-wrap">{po.importerName || ""}</td>
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center font-mono font-bold text-red-600 whitespace-nowrap">{po.beCNo || ""}</td>
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center text-xs font-semibold whitespace-nowrap">{formatDate(po.beCNoDt)}</td>
+                        <td className="py-2.5 px-2.5 border border-slate-200 font-semibold cell-wrap">{po.payOrderName || ""}</td>
+                        <td className="py-2.5 px-2.5 border border-slate-200 font-bold text-slate-950 text-right whitespace-nowrap">
+                          <span className="inline-block text-base font-extrabold leading-none mr-0.5">৳</span>
+                          {formatAmount(po.payOrderAmount)}
                         </td>
-                        <td className="text-center text-xs font-semibold whitespace-nowrap">
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center text-xs font-semibold whitespace-nowrap">
                           {po.payOrderMailSendDt ? formatDate(po.payOrderMailSendDt) : <span className="text-slate-500">Not Sent</span>}
                         </td>
-                        <td className="text-center text-xs font-bold text-emerald-800 bg-emerald-50/50 whitespace-nowrap">
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center text-xs font-bold text-emerald-800 bg-emerald-50/50 whitespace-nowrap">
                           {received ? formatDate(po.payOrderRecivedDt) : <span className="text-amber-700 font-semibold">Pending</span>}
                         </td>
-                        <td className="text-center whitespace-nowrap">
-                          <span className={`po-badge ${received ? "po-badge--received" : "po-badge--pending"}`}>
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center whitespace-nowrap">
+                          <span
+                            className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-bold whitespace-nowrap ${
+                              received ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
+                            }`}
+                          >
                             {received ? "Received" : "Not Received"}
                           </span>
                         </td>
-                        <td className="text-xs font-medium">{po.payOrderRemark || "-"}</td>
-                        <td className="text-center whitespace-nowrap">
-                          <button type="button" onClick={() => openModal(po)} className="po-action-btn po-action-btn--edit" title="Edit">
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-xs font-medium cell-wrap">{po.payOrderRemark || "-"}</td>
+                        <td className="py-2.5 px-2.5 border border-slate-200 text-center whitespace-nowrap">
+                          <button
+                            type="button"
+                            onClick={() => openModal(po)}
+                            className="p-1.5 mr-1.5 rounded-lg bg-slate-100 hover:bg-indigo-100 text-indigo-700 transition cursor-pointer"
+                            title="Edit"
+                          >
                             <i className="fa-solid fa-pen-to-square"></i>
                           </button>
-                          <button type="button" onClick={() => handleDelete(po)} className="po-action-btn po-action-btn--delete" title="Delete">
+                          <button
+                            type="button"
+                            onClick={() => handleDelete(po)}
+                            className="p-1.5 rounded-lg bg-slate-100 hover:bg-red-100 text-red-600 transition cursor-pointer"
+                            title="Delete"
+                          >
                             <i className="fa-solid fa-trash"></i>
                           </button>
                         </td>
@@ -642,20 +777,20 @@ export default function PayorderComponent() {
             </div>
 
             {filteredPayOrders.length > 0 && (
-              <div className="po-pagination">
+              <div className="px-4 py-3 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
                 <div>
-                  Showing <b>{pageStartIndex + 1}</b> to{" "}
-                  <b>{Math.min(pageStartIndex + PAGE_SIZE, filteredPayOrders.length)}</b> of{" "}
-                  <b>{filteredPayOrders.length}</b> records ({PAGE_SIZE} per page)
+                  Showing <b className="text-slate-900">{pageStartIndex + 1}</b> to{" "}
+                  <b className="text-slate-900">{Math.min(pageStartIndex + PAGE_SIZE, filteredPayOrders.length)}</b> of{" "}
+                  <b className="text-slate-900">{filteredPayOrders.length}</b> records ({PAGE_SIZE} per page)
                 </div>
 
                 {totalPages > 1 && (
-                  <div className="po-page-controls">
+                  <div className="flex items-center gap-1.5 flex-wrap">
                     <button
                       type="button"
                       disabled={safePage === 1}
                       onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-                      className="po-page-btn"
+                      className="px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 font-semibold hover:bg-slate-100 disabled:opacity-45 disabled:cursor-not-allowed cursor-pointer transition"
                     >
                       Prev
                     </button>
@@ -667,7 +802,11 @@ export default function PayorderComponent() {
                           key={page}
                           type="button"
                           onClick={() => setCurrentPage(page)}
-                          className={`po-page-btn ${safePage === page ? "po-page-btn--active" : ""}`}
+                          className={
+                            safePage === page
+                              ? "px-3 py-1.5 rounded-lg border border-indigo-600 bg-indigo-600 text-white font-bold cursor-pointer transition"
+                              : "px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 font-semibold hover:bg-slate-100 cursor-pointer transition"
+                          }
                         >
                           {page}
                         </button>
@@ -677,7 +816,7 @@ export default function PayorderComponent() {
                       type="button"
                       disabled={safePage === totalPages}
                       onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-                      className="po-page-btn"
+                      className="px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-700 font-semibold hover:bg-slate-100 disabled:opacity-45 disabled:cursor-not-allowed cursor-pointer transition"
                     >
                       Next
                     </button>
@@ -690,37 +829,45 @@ export default function PayorderComponent() {
 
         {/* Add / Edit Modal */}
         {modalOpen && (
-          <div className="po-modal-backdrop">
-            <div className="po-modal-card">
-              <div className="po-modal-header">
+          <div className="fixed inset-0 bg-slate-900/55 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+            <div className="w-full max-w-xl bg-white rounded-2xl overflow-hidden shadow-2xl">
+              <div className="px-6 py-4 bg-indigo-700 text-white flex items-center justify-between">
                 <h3 className="font-semibold text-lg">{editingRecord ? "Edit Pay Order" : "Add New Pay Order"}</h3>
                 <button type="button" onClick={() => closeModal(true)} className="text-indigo-200 hover:text-white cursor-pointer">
                   <i className="fa-solid fa-xmark text-lg"></i>
                 </button>
               </div>
 
-              <form onSubmit={handleFormSubmit} className="po-modal-body">
+              <form onSubmit={handleFormSubmit} className="p-6 max-h-[80vh] overflow-y-auto space-y-4">
                 {renderFieldInput(FORM_FIELDS[0])}
                 {[1, 2, 3].map((row) => (
-                  <div key={row} className="po-form-grid">
+                  <div key={row} className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {FORM_FIELDS.filter((f) => f.row === row).map(renderFieldInput)}
                   </div>
                 ))}
                 <div>
-                  <label className="po-label">Remark</label>
+                  <label className="block text-xs font-semibold text-slate-600 uppercase mb-1">Remark</label>
                   <textarea
                     rows="2"
                     placeholder="Note or remark (if any)"
                     value={formData.payOrderRemark}
                     onChange={(e) => setFormData((prev) => ({ ...prev, payOrderRemark: e.target.value }))}
-                    className="po-input"
+                    className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
                   />
                 </div>
-                <div className="po-modal-footer">
-                  <button type="button" onClick={() => closeModal(true)} className="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl text-sm cursor-pointer">
+                <div className="pt-3 border-t border-slate-100 flex justify-end gap-2.5">
+                  <button
+                    type="button"
+                    onClick={() => closeModal(true)}
+                    className="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl text-sm cursor-pointer"
+                  >
                     Cancel
                   </button>
-                  <button type="submit" disabled={isSaving} className="px-5 py-2 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-medium rounded-xl text-sm cursor-pointer">
+                  <button
+                    type="submit"
+                    disabled={isSaving}
+                    className="px-5 py-2 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-medium rounded-xl text-sm cursor-pointer"
+                  >
                     {isSaving ? "Saving..." : "Save Pay Order"}
                   </button>
                 </div>
@@ -730,57 +877,11 @@ export default function PayorderComponent() {
         )}
       </div>
 
-      {/* PDF Print View */}
-      <div className="po-print-only">
-        <div className="po-pdf-banner">
-          <h2 className="po-pdf-title">Jobeda Enterprise Limited</h2>
-          <p className="po-pdf-subtitle">Pay Order Tracking Report — {activeTabLabel}</p>
-        </div>
-        <table className="po-pdf-table">
-          <colgroup>
-            {PDF_COLUMNS.map((col) => (
-              <col key={col.label} className={col.className} />
-            ))}
-          </colgroup>
-          <thead>
-            <tr>
-              {PDF_COLUMNS.map((col) => (
-                <th key={col.label}>{col.label}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {filteredPayOrders.map((po, idx) => {
-              const received = isOrderReceived(po);
-              return (
-                <tr key={po.id || idx}>
-                  <td className="po-col-sl">{idx + 1}</td>
-                  <td className="po-col-importer">{po.importerName || ""}</td>
-                  <td className="po-col-cno po-pdf-cno">{po.beCNo || ""}</td>
-                  <td className="po-col-becdt">{formatDate(po.beCNoDt, ".")}</td>
-                  <td className="po-col-bank">{po.payOrderName || ""}</td>
-                  <td className="po-col-amount">
-                    {parseFloat(po.payOrderAmount || 0).toLocaleString("en", {
-                      minimumFractionDigits: 2,
-                      maximumFractionDigits: 2,
-                    })}
-                  </td>
-                  <td className="po-col-maildt">{po.payOrderMailSendDt ? formatDate(po.payOrderMailSendDt, ".") : "-"}</td>
-                  <td className="po-col-recdt">
-                    {received ? formatDate(po.payOrderRecivedDt, ".") : <span className="po-pdf-pending">Pending</span>}
-                  </td>
-                  <td className="po-col-status">
-                    <span className={received ? "po-pdf-received" : "po-pdf-pending"}>
-                      {received ? "Received" : "Not Received"}
-                    </span>
-                  </td>
-                  <td className="po-col-remark">{po.payOrderRemark || "-"}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
+      {/* Pagination ছাড়া সব ডাটার PDF Print Container */}
+      <div
+        className="po-pdf-print-container"
+        dangerouslySetInnerHTML={{ __html: pdfHtml }}
+      />
     </>
   );
 }

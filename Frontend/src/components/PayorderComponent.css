@@ -1,570 +1,182 @@
-.po-page {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background-color: #f1f5f9;
-  color: #0f172a;
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
+/* বড় লেখা থাকলে যেন সাবলীলভাবে ভেঙে নিচে আসে */
+.cell-wrap {
+  white-space: normal !important;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.35;
 }
 
-.po-main {
-  flex: 1;
-  width: 100%;
-  max-width: 98%;
-  margin: 0 auto;
-  padding: 1.25rem 0.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+/* টেবিলের বর্ডার এবং সেল গ্রিড */
+#dataTable th,
+#dataTable td {
+  border: 1px solid #c3c8cf;
 }
 
-.po-card {
-  background-color: #ffffff;
-  border-radius: 1rem;
-  border: 1px solid rgba(226, 232, 240, 0.85);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-}
-
-.po-stats-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.75rem;
-  padding: 0.85rem 1rem;
-}
-
-.po-stat-item {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.75rem;
-  border-radius: 0.75rem;
-  background-color: #f8fafc;
-  border: 1px solid #e2e8f0;
-}
-
-.po-stat-icon {
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 0.6rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.1rem;
-  flex-shrink: 0;
-}
-
-.po-stat-icon--indigo {
-  background-color: #e0e7ff;
-  color: #4338ca;
-}
-
-.po-stat-icon--emerald {
-  background-color: #d1fae5;
-  color: #047857;
-}
-
-.po-stat-icon--amber {
-  background-color: #fef3c7;
-  color: #b45309;
-}
-
-.po-stat-label {
-  font-size: 0.72rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: #475569;
-}
-
-.po-stat-value {
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin-top: 0.1rem;
-}
-
-.po-toolbar {
-  padding: 1rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.po-search-wrap {
-  position: relative;
-  flex: 1 1 280px;
-  max-width: 440px;
-}
-
-.po-search-icon {
-  position: absolute;
-  left: 0.85rem;
-  top: 50%;
-  transform: translateY(-50%);
-  color: #64748b;
-  pointer-events: none;
-}
-
-.po-search-input {
-  width: 100%;
-  padding: 0.62rem 0.9rem 0.62rem 2.4rem;
-  border-radius: 0.75rem;
-  border: 1px solid #cbd5e1;
-  background-color: #f8fafc;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: #0f172a;
-  outline: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.po-search-input:focus {
-  border-color: #4f46e5;
-  background-color: #ffffff;
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
-}
-
-.po-actions-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.po-tabs {
-  display: inline-flex;
-  border-radius: 0.75rem;
-  background-color: #e2e8f0;
-  padding: 0.22rem;
-  border: 1px solid #cbd5e1;
-}
-
-.po-tab-btn {
-  padding: 0.4rem 0.9rem;
-  border-radius: 0.55rem;
-  border: none;
-  background: transparent;
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: #334155;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.po-tab-btn--active {
-  background-color: #ffffff;
-  color: #312e81;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
-}
-
-.po-btn-add {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.52rem 1rem;
-  border-radius: 0.75rem;
-  border: none;
-  background-color: #f59e0b;
-  color: #0f172a;
-  font-size: 0.85rem;
-  font-weight: 700;
-  cursor: pointer;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
-  transition: background-color 0.15s ease;
-}
-
-.po-btn-add:hover {
-  background-color: #d97706;
-}
-
-.po-menu-wrap {
-  position: relative;
-}
-
-.po-menu-trigger {
-  padding: 0.55rem 0.75rem;
-  border-radius: 0.75rem;
-  border: none;
-  background-color: #3730a3;
-  color: #ffffff;
-  cursor: pointer;
-  transition: background-color 0.15s ease;
-}
-
-.po-menu-trigger:hover {
-  background-color: #312e81;
-}
-
-.po-menu-dropdown {
-  position: absolute;
-  right: 0;
-  top: calc(100% + 0.45rem);
-  width: 14rem;
-  background-color: #ffffff;
-  border-radius: 0.75rem;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
-  z-index: 40;
-  padding: 0.35rem 0;
-}
-
-.po-menu-item {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.6rem 1rem;
-  border: none;
-  background: transparent;
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: #1e293b;
-  text-align: left;
-  cursor: pointer;
-}
-
-.po-menu-item:hover {
-  background-color: #f8fafc;
-}
-
-.po-menu-item--danger {
-  color: #dc2626;
-  font-weight: 600;
-}
-
-.po-menu-item--danger:hover {
-  background-color: #fef2f2;
-}
-
-.po-menu-divider {
-  height: 1px;
-  background-color: #f1f5f9;
-  margin: 0.25rem 0;
-}
-
-/* Screen Table */
-.po-table-card {
-  overflow: hidden;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
-
-.po-table-scroll {
-  overflow-x: auto;
-  flex: 1;
-  -webkit-overflow-scrolling: touch;
-}
-
-.po-table {
-  /* width: 100%; */
-  border-collapse: collapse;
-  font-size: 0.82rem;
-}
-
-.po-table th,
-.po-table td {
-  border: 1px solid #e2e8f0;
-  padding: 0.65rem 0.6rem;
-}
-
-.po-table thead th {
-  background-color: #f1f5f9;
-  color: #0f172a;
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  text-align: center;
-  vertical-align: middle;
-  white-space: nowrap;
-}
-
-.po-table tbody tr:hover {
-  background-color: #f8fafc;
-}
-
-.po-bdt-sign {
-  display: inline-block;
-  font-size: 1.05rem;
-  font-weight: 800;
-  line-height: 1;
-  margin-right: 2px;
-}
-
-.po-badge {
-  display: inline-block;
-  padding: 0.22rem 0.65rem;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.po-badge--received {
-  background-color: #dcfce7;
-  color: #166534;
-}
-
-.po-badge--pending {
-  background-color: #fef3c7;
-  color: #92400e;
-}
-
-.po-action-btn {
-  padding: 0.35rem 0.5rem;
-  border-radius: 0.5rem;
-  border: none;
-  background-color: #f1f5f9;
-  cursor: pointer;
-  transition: background-color 0.15s ease;
-}
-
-.po-action-btn--edit {
-  color: #4338ca;
-  margin-right: 0.3rem;
-}
-
-.po-action-btn--edit:hover {
-  background-color: #e0e7ff;
-}
-
-.po-action-btn--delete {
-  color: #dc2626;
-}
-
-.po-action-btn--delete:hover {
-  background-color: #fee2e2;
-}
-
-/* Pagination */
-.po-pagination {
-  padding: 0.75rem 1rem;
-  background-color: #f8fafc;
-  border-top: 1px solid #e2e8f0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  font-size: 0.78rem;
-  color: #475569;
-}
-
-.po-page-controls {
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  flex-wrap: wrap;
-}
-
-.po-page-btn {
-  padding: 0.35rem 0.7rem;
-  border-radius: 0.5rem;
-  border: 1px solid #cbd5e1;
-  background-color: #ffffff;
-  color: #334155;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.po-page-btn--active {
-  border-color: #4f46e5;
-  background-color: #4f46e5;
-  color: #ffffff;
-}
-
-.po-page-btn:disabled {
-  opacity: 0.45;
-  cursor: not-allowed;
-}
-
-/* Modal */
-.po-modal-backdrop {
-  position: fixed;
-  inset: 0;
-  background-color: rgba(15, 23, 42, 0.55);
-  backdrop-filter: blur(3px);
-  z-index: 50;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-}
-
-.po-modal-card {
-  width: 100%;
-  max-width: 34rem;
-  background-color: #ffffff;
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.25);
-}
-
-.po-modal-header {
-  padding: 1rem 1.5rem;
-  background-color: #4338ca;
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.po-modal-body {
-  padding: 1.25rem 1.5rem;
-  max-height: 78vh;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 0.9rem;
-}
-
-.po-form-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.9rem;
-}
-
-.po-label {
-  display: block;
-  font-size: 0.74rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: #334155;
-  margin-bottom: 0.3rem;
-}
-
-.po-input {
-  width: 100%;
-  padding: 0.58rem 0.8rem;
-  border-radius: 0.7rem;
-  border: 1px solid #cbd5e1;
-  background-color: #f8fafc;
-  font-size: 0.875rem;
-  color: #0f172a;
-}
-
-.po-modal-footer {
-  padding-top: 0.85rem;
-  border-top: 1px solid #f1f5f9;
-  display: flex;
-  justify-content: flex-end;
-  gap: 0.65rem;
-}
-
-/* PDF / Print Report: Pure White Background, Larger Fonts, Wide Bank & Remark Columns */
-.po-print-only {
+/* স্ক্রিনে PDF প্রিন্ট কন্টেইনার লুকানো থাকবে */
+.po-pdf-print-container {
   display: none;
 }
 
 @media print {
   @page {
     size: A4 landscape;
-    margin: 6mm;
-  }
-
-  * {
-    background: #ffffff !important;
-    box-shadow: none !important;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
+    margin: 7mm 8mm;
   }
 
   html,
   body {
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
     height: auto !important;
     overflow: visible !important;
     margin: 0 !important;
     padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
 
-  .po-screen-only {
+  .po-screen-ui,
+  header,
+  nav,
+  button,
+  .no-print {
     display: none !important;
   }
 
-  .po-print-only {
+  .po-pdf-print-container {
     display: block !important;
-    width: 100%;
-    color: #03800d8a;
-    font-family: Arial, Helvetica, sans-serif;
+    width: 100% !important;
+    margin: 0 auto !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-family: "Inter", Arial, Helvetica, sans-serif !important;
   }
 
-  .po-pdf-banner {
-    border: 1px solid #000000;
-    border-bottom: none;
-    padding: 7px 10px;
+  .po-pdf-header {
     text-align: center;
+    margin-bottom: 8px;
+    padding-bottom: 5px;
+    border-bottom: 1.5px solid #cbd5e1;
   }
 
   .po-pdf-title {
     margin: 0;
-    font-size: 16pt;
+    font-size: 15pt;
     font-weight: 700;
-    line-height: 1.2;
-    
+    color: #312e81;
   }
 
   .po-pdf-subtitle {
-    margin: 3px 0 0;
-    font-size: 10.5pt;
+    margin: 2px 0 0;
+    font-size: 9.5pt;
     font-weight: 600;
-    color: #3b1512;
+    color: #475569;
   }
 
-
-
-  /* Total = 100%: compact side columns, wide Bank & Remark */
-  .po-col-sl { width: 3.5%; text-align: center; white-space: nowrap; }
-  .po-col-importer { width: 9%; text-align: center; white-space: normal; }
-  .po-col-cno { width: 6.5%; text-align: center; white-space: nowrap; }
-  .po-col-becdt { width: 7.5%; text-align: center; white-space: nowrap; }
-  .po-col-bank { width: 19%; text-align: center; white-space: normal; }
-  .po-col-amount { width: 8.5%; text-align: right; white-space: nowrap; }
-  .po-col-maildt { width: 7.5%; text-align: center; white-space: nowrap; }
-  .po-col-recdt { width: 7.5%; text-align: center; white-space: nowrap; }
-  .po-col-status { width: 8%; text-align: center; white-space: nowrap; }
-  .po-col-remark { width: 23%; text-align: left; white-space: normal; }
-
-  .po-pdf-cno { color: #1d4ed8; font-weight: 600; }
-  .po-pdf-pending { color: #dc2626; font-weight: 600; }
-  .po-pdf-received { color: #15803d; font-weight: 600; }
-}
-
-/* Mobile Responsive */
-@media (max-width: 767px) {
-  .po-main {
-    max-width: 100%;
-    padding: 0.75rem 0.5rem;
-  }
-
-  .po-stats-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .po-search-wrap {
-    max-width: 100%;
-    width: 100%;
-  }
-
-  .po-actions-bar {
-    width: 100%;
+  .po-pdf-meta {
+    display: flex;
     justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #334155;
   }
 
-  .po-tabs {
-    width: 100%;
-    justify-content: space-between;
+  .po-pdf-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    table-layout: fixed !important;
   }
 
-  .po-tab-btn {
-    flex: 1;
-    padding: 0.45rem 0.4rem;
-    font-size: 0.76rem;
-    text-align: center;
+  .po-pdf-table thead {
+    display: table-header-group !important;
   }
 
-  .po-form-grid {
-    grid-template-columns: 1fr;
+  .po-pdf-table tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
   }
+
+  .po-pdf-table th,
+  .po-pdf-table td {
+    border: 1px solid #cbd5e1 !important;
+    padding: 5px 5px !important;
+    font-size: 8.2pt !important;
+    line-height: 1.3 !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    color: #0f172a !important;
+    font-weight: 600 !important;
+    vertical-align: middle !important;
+  }
+
+  .po-pdf-table th {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+    font-size: 7.8pt !important;
+    font-weight: 700 !important;
+    padding: 6px 4px !important;
+    text-align: center !important;
+    text-transform: uppercase;
+    white-space: normal !important;
+    word-break: keep-all !important;
+  }
+
+  .po-pdf-center { text-align: center !important; }
+  .po-pdf-left { text-align: left !important; }
+  .po-pdf-right { text-align: right !important; }
+  .po-pdf-nowrap { white-space: nowrap !important; }
+
+  .po-pdf-cno {
+    color: #dc2626 !important;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+    font-weight: 700 !important;
+  }
+
+  /* ওয়েবের মতো Received DT সেল ও টেক্সট */
+  .po-pdf-recdt-cell {
+    background-color: rgba(236, 253, 245, 0.65) !important;
+    color: #065f46 !important;
+    font-weight: 700 !important;
+  }
+
+  .po-pdf-recdt-pending {
+    color: #b45309 !important;
+    font-weight: 600 !important;
+  }
+
+  /* ওয়েবের মতো Status ব্যাজ */
+  .po-pdf-badge {
+    display: inline-block !important;
+    padding: 2px 7px !important;
+    border-radius: 9999px !important;
+    font-size: 7.5pt !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+  }
+
+  .po-pdf-badge--received {
+    background-color: #dcfce7 !important;
+    color: #166534 !important;
+  }
+
+  .po-pdf-badge--pending {
+    background-color: #fef3c7 !important;
+    color: #92400e !important;
+  }
+
+  /* A4 Landscape (১০টি কলাম = মোট 100%) */
+  .po-pdf-table th:nth-child(1), .po-pdf-table td:nth-child(1) { width: 3.5% !important; }
+  .po-pdf-table th:nth-child(2), .po-pdf-table td:nth-child(2) { width: 13% !important; }
+  .po-pdf-table th:nth-child(3), .po-pdf-table td:nth-child(3) { width: 7% !important; }
+  .po-pdf-table th:nth-child(4), .po-pdf-table td:nth-child(4) { width: 8.5% !important; }
+  .po-pdf-table th:nth-child(5), .po-pdf-table td:nth-child(5) { width: 17% !important; }
+  .po-pdf-table th:nth-child(6), .po-pdf-table td:nth-child(6) { width: 11% !important; }
+  .po-pdf-table th:nth-child(7), .po-pdf-table td:nth-child(7) { width: 8.5% !important; }
+  .po-pdf-table th:nth-child(8), .po-pdf-table td:nth-child(8) { width: 8.5% !important; }
+  .po-pdf-table th:nth-child(9), .po-pdf-table td:nth-child(9) { width: 9% !important; }
+  .po-pdf-table th:nth-child(10), .po-pdf-table td:nth-child(10) { width: 14% !important; }
 }
