@@ -241,7 +241,7 @@
   },
   {
     "importerName": "Akij Pipes Limited",
-    "jobNo": "",
+    "jobNo": "2222222222",
     "containerType": "LCL = 7 BOX",
     "blNo": "JDCGP2610003",
     "lcNo": "022326020179",
@@ -256,8 +256,8 @@
     "remark": "cfs-03.12.2026",
     "status": "active",
     "id": "d3ced7e3-dd9b-4a53-a6be-ebd042a1adb6",
-    "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "version": 2,
+    "updatedAt": "2026-12-07T17:51:23.164Z"
   },
   {
     "importerName": "'RM CARPET",
