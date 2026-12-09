@@ -61,7 +61,7 @@
   },
   {
     "importerName": "KNIT ASIA LIMITED",
-    "jobNo": "",
+    "jobNo": "3434",
     "containerType": "LCL = 4 PKGS",
     "blNo": "177IDGWSZ56577A",
     "lcNo": "'249026022600",
@@ -76,8 +76,8 @@
     "remark": "CFS-30.11.26/ DO HOLD.",
     "status": "active",
     "id": "3fb58604-54c6-4d7f-8966-89cbed535e84",
-    "version": 3,
-    "updatedAt": "2026-12-03T18:27:59.649Z"
+    "version": 4,
+    "updatedAt": "2026-12-09T07:38:23.930Z"
   },
   {
     "importerName": "New Asia Limited",
@@ -141,7 +141,7 @@
   },
   {
     "importerName": "House Of Cpas",
-    "jobNo": "",
+    "jobNo": "34344",
     "containerType": "01X20' = 132 ROLLS",
     "blNo": "JHNF26104144",
     "lcNo": "HOC001/2026",
@@ -156,8 +156,8 @@
     "remark": "",
     "status": "active",
     "id": "a306363c-4524-49bf-a51b-fbf237b6b1e2",
-    "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "version": 2,
+    "updatedAt": "2026-12-09T07:38:55.988Z"
   },
   {
     "importerName": "Akij Pipes Limited",

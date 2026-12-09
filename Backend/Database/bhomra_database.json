@@ -6,7 +6,10 @@
     "goods": "CHINA CLAY",
     "deliveryDate": "",
     "billDate": "",
-    "remark": "DELIVERY IS IN PROGRESS DT-02.12.2026"
+    "remark": "DELIVERY IS IN PROGRESS DT-02.12.2026",
+    "id": "8a0fac51-f9df-43c7-b6e2-53124a3f4717",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -15,7 +18,10 @@
     "goods": "QUARTZ POWDER",
     "deliveryDate": "2026-11-12",
     "billDate": "",
-    "remark": "MAIL  NOT APPROVE"
+    "remark": "MAIL  NOT APPROVE",
+    "id": "0b65cd6e-10e3-4574-a36b-0f82892340c0",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -24,7 +30,10 @@
     "goods": "feldspar powder",
     "deliveryDate": "2026-11-07",
     "billDate": "2026-11-23",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "a04a2026-fe8d-4fa5-b1b5-4f7d4045547f",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -33,7 +42,10 @@
     "goods": "FELDSPAR POWDER",
     "deliveryDate": "2026-11-10",
     "billDate": "2026-11-23",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "b480e7bd-80fc-441c-8ec6-c27e780d659d",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -42,7 +54,10 @@
     "goods": "CAINA CLAY",
     "deliveryDate": "2026-11-05",
     "billDate": "2026-11-18",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "064b5eea-38c6-4d63-83ff-af769475a20b",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -51,7 +66,10 @@
     "goods": "CHINA CLAY T-95",
     "deliveryDate": "2026-11-05",
     "billDate": "2026-11-14",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "a018fbdc-4c88-4d44-9c1f-d786d1e760c6",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -60,7 +78,10 @@
     "goods": "BALL CLAY",
     "deliveryDate": "2026-10-27",
     "billDate": "2026-11-03",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "e0ed0694-d84c-4006-a946-9463deb72a5c",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -69,7 +90,10 @@
     "goods": "QUARTZ POWDER",
     "deliveryDate": "2026-10-04",
     "billDate": "2026-11-02",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "169c7088-292f-4d9f-bb34-4e0c429a3a99",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -78,7 +102,10 @@
     "goods": "FELDSPAR POWDER",
     "deliveryDate": "2026-10-13",
     "billDate": "2026-11-02",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "6342e28d-cfce-4f4e-9937-7c321e73bd72",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -87,7 +114,10 @@
     "goods": "QUARTZ POWDER",
     "deliveryDate": "2026-10-14",
     "billDate": "2026-11-02",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "7952dbf2-2709-4552-ae68-c57b42f265a2",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -96,7 +126,10 @@
     "goods": "QUARTZ POWDER",
     "deliveryDate": "2026-10-11",
     "billDate": "2026-11-02",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "f4fcd22e-e620-4627-ad9e-8fa82b494945",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "AKIJ CERAMICS LTD",
@@ -105,7 +138,10 @@
     "goods": "FELDSPAR  POWDER",
     "deliveryDate": "2026-10-07",
     "billDate": "2026-11-02",
-    "remark": "BILL OK"
+    "remark": "BILL OK",
+    "id": "baa25fe3-4af9-44cf-b790-53d2974f85cb",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "RRP FOOTWEAR & LEATHER GOODS PRIVATE LTD.",
@@ -114,7 +150,10 @@
     "goods": "SPORTS FOOTWEAR",
     "deliveryDate": "2026-09-23",
     "billDate": "2026-10-29",
-    "remark": "BILL OK (EXPORT) BENAPOLE PORT"
+    "remark": "BILL OK (EXPORT) BENAPOLE PORT",
+    "id": "b22222af-f9dd-4ac3-812b-31227a04f630",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   },
   {
     "importerName": "RRP FOOTWEAR & LEATHER GOODS PRIVATE LTD.",
@@ -123,6 +162,9 @@
     "goods": "SPORTS FOOTWEAR (POWDER BRAND)",
     "deliveryDate": "2026-09-24",
     "billDate": "2026-10-29",
-    "remark": "BILL OK  (EXPORT) BENAPOLE PORT"
+    "remark": "BILL OK  (EXPORT) BENAPOLE PORT",
+    "id": "0f7ea392-83e7-4d13-9880-51b71e918c89",
+    "version": 1,
+    "updatedAt": "2026-12-09T06:10:04.613Z"
   }
 ]

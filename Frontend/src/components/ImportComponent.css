@@ -87,7 +87,7 @@
   .import-pdf-print-container td {
     border: 0.75px solid #475569 !important;
     padding: 3px 4px !important;
-    font-size: 6.8pt !important;
+    font-size: 6.6pt !important;
     line-height: 1.25 !important;
     word-wrap: break-word !important;
     color: #000000 !important;
@@ -130,18 +130,19 @@
     text-align: left !important;
   }
 
-  /* ১৩টি কলামের প্রিন্ট উইডথ */
+  /* ১৪টি কলামের প্রিন্ট উইডথ */
   .import-pdf-print-container th:nth-child(1), .import-pdf-print-container td:nth-child(1) { width: 3% !important; }
-  .import-pdf-print-container th:nth-child(2), .import-pdf-print-container td:nth-child(2) { width: 11% !important; }
+  .import-pdf-print-container th:nth-child(2), .import-pdf-print-container td:nth-child(2) { width: 10.5% !important; }
   .import-pdf-print-container th:nth-child(3), .import-pdf-print-container td:nth-child(3) { width: 6% !important; white-space: nowrap !important; }
-  .import-pdf-print-container th:nth-child(4), .import-pdf-print-container td:nth-child(4) { width: 8% !important; }
-  .import-pdf-print-container th:nth-child(5), .import-pdf-print-container td:nth-child(5) { width: 7% !important; }
-  .import-pdf-print-container th:nth-child(6), .import-pdf-print-container td:nth-child(6) { width: 8% !important; }
-  .import-pdf-print-container th:nth-child(7), .import-pdf-print-container td:nth-child(7) { width: 14% !important; }
-  .import-pdf-print-container th:nth-child(8), .import-pdf-print-container td:nth-child(8) { width: 6.5% !important; }
-  .import-pdf-print-container th:nth-child(9), .import-pdf-print-container td:nth-child(9) { width: 6.5% !important; }
-  .import-pdf-print-container th:nth-child(10), .import-pdf-print-container td:nth-child(10) { width: 6.5% !important; }
-  .import-pdf-print-container th:nth-child(11), .import-pdf-print-container td:nth-child(11) { width: 6.5% !important; }
-  .import-pdf-print-container th:nth-child(12), .import-pdf-print-container td:nth-child(12) { width: 6.5% !important; }
-  .import-pdf-print-container th:nth-child(13), .import-pdf-print-container td:nth-child(13) { width: 10.5% !important; }
+  .import-pdf-print-container th:nth-child(4), .import-pdf-print-container td:nth-child(4) { width: 7.5% !important; }
+  .import-pdf-print-container th:nth-child(5), .import-pdf-print-container td:nth-child(5) { width: 6.5% !important; }
+  .import-pdf-print-container th:nth-child(6), .import-pdf-print-container td:nth-child(6) { width: 6.5% !important; }
+  .import-pdf-print-container th:nth-child(7), .import-pdf-print-container td:nth-child(7) { width: 7.5% !important; }
+  .import-pdf-print-container th:nth-child(8), .import-pdf-print-container td:nth-child(8) { width: 13% !important; }
+  .import-pdf-print-container th:nth-child(9), .import-pdf-print-container td:nth-child(9) { width: 6% !important; }
+  .import-pdf-print-container th:nth-child(10), .import-pdf-print-container td:nth-child(10) { width: 6% !important; }
+  .import-pdf-print-container th:nth-child(11), .import-pdf-print-container td:nth-child(11) { width: 6% !important; }
+  .import-pdf-print-container th:nth-child(12), .import-pdf-print-container td:nth-child(12) { width: 6% !important; }
+  .import-pdf-print-container th:nth-child(13), .import-pdf-print-container td:nth-child(13) { width: 6% !important; }
+  .import-pdf-print-container th:nth-child(14), .import-pdf-print-container td:nth-child(14) { width: 9% !important; }
 }

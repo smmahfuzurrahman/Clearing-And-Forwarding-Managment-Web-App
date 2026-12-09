@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'http://192.168.0.158/api';
 
 export const fetchData = async (moduleName) => {
     const response = await axios.get(`${API_BASE}/${moduleName}`);

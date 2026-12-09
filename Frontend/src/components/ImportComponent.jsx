@@ -7,8 +7,8 @@ import React, {
 } from "react";
 import "./ImportComponent.css";
 
-const API_URL = "http://localhost:5000/api/imports";
-const STREAM_URL = "http://localhost:5000/api/imports/stream";
+const API_URL = "http://192.168.0.158:5000/api/imports";
+const STREAM_URL = "http://192.168.0.158:5000/api/imports/stream";
 const DOC_OPTIONS = ["Port", "Mushok", "Shipping", "Billing", "Bill Completed"];
 const PAGE_SIZE = 50;
 const PAGINATED_TABS = new Set(["all", "billed"]);
@@ -17,6 +17,7 @@ const emptyForm = {
   importerName: "",
   jobNo: "",
   container: "",
+  beCNo: "",
   blNo: "",
   lcNo: "",
   goods: "",
@@ -62,6 +63,7 @@ const REPORT_HEADERS = [
   "IMPORTER NAME",
   "JOB NO",
   "CONTAINER",
+  "C NO",
   "BL NO",
   "LC NO",
   "GOODS",
@@ -74,6 +76,14 @@ const REPORT_HEADERS = [
 ];
 
 const SORTED_DOC_OPTIONS = [...DOC_OPTIONS].sort((a, b) => b.length - a.length);
+
+function normalizeJobNo(jobNo) {
+  return String(jobNo || "").trim().toLowerCase();
+}
+
+function getBeCNo(item) {
+  return (item?.beCNo ?? item?.becNo ?? item?.beNo ?? "").trim();
+}
 
 function formatDate(dateStr) {
   if (!dateStr) return "-";
@@ -133,6 +143,7 @@ function recordToForm(item) {
     importerName: item.importerName || "",
     jobNo: item.jobNo || "",
     container: item.container || item.containerType || "",
+    beCNo: getBeCNo(item),
     blNo: item.blNo || "",
     lcNo: item.lcNo || "",
     goods: item.goods || "",
@@ -150,6 +161,7 @@ function formToPayload(formData) {
     importerName: (formData.importerName || "").trim(),
     jobNo: (formData.jobNo || "").trim(),
     container: (formData.container || "").trim(),
+    beCNo: (formData.beCNo || "").trim(),
     blNo: (formData.blNo || "").trim(),
     lcNo: (formData.lcNo || "").trim(),
     goods: (formData.goods || "").trim(),
@@ -182,6 +194,7 @@ function buildExcelHtml(records, activeTabLabel, selectedBillMonth, exportDate) 
     .map((item, idx) => {
       const isBilled = Boolean(item.billDate && item.billDate.trim() !== "");
       const containerText = (item.container || item.containerType || "").trim();
+      const beCNoText = getBeCNo(item);
       const cStyle = getContainerStyle(containerText);
       const bg = idx % 2 === 1 ? "#f8fafc" : "#ffffff";
 
@@ -191,6 +204,7 @@ function buildExcelHtml(records, activeTabLabel, selectedBillMonth, exportDate) 
           <td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:left;font-weight:bold;">${escapeHtml(item.importerName || "")}</td>
           <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;color:#4338ca;font-weight:bold;">${escapeHtml(item.jobNo || "")}</td>
           <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;color:${cStyle.color};font-weight:${cStyle.fontWeight};">${escapeHtml(containerText)}</td>
+          <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;font-weight:bold;">${escapeHtml(beCNoText)}</td>
           <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${escapeHtml(item.blNo || "")}</td>
           <td style="border:1px solid #cbd5e1;padding:6px 8px;text-align:center;">${escapeHtml(item.lcNo || "")}</td>
           <td style="border:1px solid #cbd5e1;padding:6px 10px;text-align:left;">${escapeHtml(item.goods || "")}</td>
@@ -211,22 +225,22 @@ function buildExcelHtml(records, activeTabLabel, selectedBillMonth, exportDate) 
       <body style="font-family:Calibri,Arial,sans-serif;color:#111827;background:#ffffff;">
         <table style="border-collapse:collapse;width:100%;">
           <tr>
-            <td colspan="13" style="font-size:16px;font-weight:bold;text-align:center;padding:8px 6px;border-bottom:2px solid #1e1b4b;">
+            <td colspan="14" style="font-size:16px;font-weight:bold;text-align:center;padding:8px 6px;border-bottom:2px solid #1e1b4b;">
               JOBEDA ENTERPRISE LIMITED
             </td>
           </tr>
           <tr>
-            <td colspan="13" style="font-size:11px;font-weight:600;text-align:center;padding:5px 6px;color:#374151;">
+            <td colspan="14" style="font-size:11px;font-weight:600;text-align:center;padding:5px 6px;color:#374151;">
               Import Bill Tracking Report (${escapeHtml(activeTabLabel)}${selectedBillMonth ? ` - ${escapeHtml(selectedBillMonth)}` : ""})
             </td>
           </tr>
           <tr>
-            <td colspan="13" style="font-size:10px;text-align:right;padding:4px 8px;">
+            <td colspan="14" style="font-size:10px;text-align:right;padding:4px 8px;">
               Export Date: <b>${escapeHtml(exportDate)}</b>
             </td>
           </tr>
           <tr>
-            <td colspan="13" style="background:#e0e7ff;color:#1e1b4b;font-size:10px;font-weight:bold;text-align:center;padding:6px;border:1px solid #cbd5e1;">
+            <td colspan="14" style="background:#e0e7ff;color:#1e1b4b;font-size:10px;font-weight:bold;text-align:center;padding:6px;border:1px solid #cbd5e1;">
               ${escapeHtml(activeTabLabel.toUpperCase())} (${records.length})
             </td>
           </tr>
@@ -236,7 +250,7 @@ function buildExcelHtml(records, activeTabLabel, selectedBillMonth, exportDate) 
             </tr>
           </thead>
           <tbody style="font-size:10px;">
-            ${rowsHtml || `<tr><td colspan="13" style="border:1px solid #cbd5e1;padding:12px;text-align:center;">No records found</td></tr>`}
+            ${rowsHtml || `<tr><td colspan="14" style="border:1px solid #cbd5e1;padding:12px;text-align:center;">No records found</td></tr>`}
           </tbody>
         </table>
       </body>
@@ -249,6 +263,7 @@ function buildPdfHtml(records, activeTabLabel, selectedBillMonth, exportDate) {
     .map((item, idx) => {
       const isBilled = Boolean(item.billDate && item.billDate.trim() !== "");
       const containerText = (item.container || item.containerType || "").trim();
+      const beCNoText = getBeCNo(item);
       const containerUpper = containerText.toUpperCase();
       const containerClass = containerUpper.includes("LCL")
         ? "container-lcl"
@@ -262,6 +277,7 @@ function buildPdfHtml(records, activeTabLabel, selectedBillMonth, exportDate) {
           <td class="text-center cell-wrap">${escapeHtml(item.importerName || "")}</td>
           <td class="text-center">${escapeHtml(item.jobNo || "")}</td>
           <td class="text-center ${containerClass}">${escapeHtml(containerText)}</td>
+          <td class="text-center">${escapeHtml(beCNoText)}</td>
           <td class="text-center">${escapeHtml(item.blNo || "")}</td>
           <td class="text-center">${escapeHtml(item.lcNo || "")}</td>
           <td class="text-left cell-wrap">${escapeHtml(item.goods || "")}</td>
@@ -297,7 +313,7 @@ function buildPdfHtml(records, activeTabLabel, selectedBillMonth, exportDate) {
         </tr>
       </thead>
       <tbody>
-        ${rowsHtml || `<tr><td colspan="13" class="text-center">No records found</td></tr>`}
+        ${rowsHtml || `<tr><td colspan="14" class="text-center">No records found</td></tr>`}
       </tbody>
     </table>
   `;
@@ -317,6 +333,7 @@ export default function ImportComponent() {
   const [modalOpen, setModalOpen] = useState(false);
   const [editingRecord, setEditingRecord] = useState(null);
   const [formData, setFormData] = useState(emptyForm);
+  const [duplicateJobError, setDuplicateJobError] = useState("");
 
   const menuContainerRef = useRef(null);
   const fileInputRef = useRef(null);
@@ -467,10 +484,12 @@ export default function ImportComponent() {
 
       if (!query) return true;
       const containerVal = item.container || item.containerType || "";
+      const beCNoVal = getBeCNo(item);
       return [
         item.importerName,
         item.jobNo,
         containerVal,
+        beCNoVal,
         item.blNo,
         item.lcNo,
         item.goods,
@@ -517,10 +536,12 @@ export default function ImportComponent() {
     setModalOpen(false);
     setEditingRecord(null);
     setFormData(emptyForm);
+    setDuplicateJobError("");
     if (shouldSync) await fetchData();
   }, [fetchData]);
 
   async function openModal(record = null) {
+    setDuplicateJobError("");
     if (!record) {
       setEditingRecord(null);
       setFormData(emptyForm);
@@ -538,8 +559,27 @@ export default function ImportComponent() {
     setModalOpen(true);
   }
 
+  function findDuplicateJob(jobNoValue, billsList = importBills, currentEditing = editingRecord) {
+    const normalizedTarget = normalizeJobNo(jobNoValue);
+    if (!normalizedTarget) return null;
+
+    return (billsList || []).find((row) => {
+      if (currentEditing) {
+        if (currentEditing.id && row.id === currentEditing.id) return false;
+        if (!currentEditing.id && row === currentEditing) return false;
+      }
+      return normalizeJobNo(row.jobNo) === normalizedTarget;
+    }) || null;
+  }
+
   function handleFieldChange(field, value) {
     setFormData((prev) => ({ ...prev, [field]: value }));
+    if (field === "jobNo") {
+      const dup = findDuplicateJob(value);
+      setDuplicateJobError(
+        dup ? `এই Job No (${value.trim()}) ইতিমধ্যে এন্ট্রি করা আছে!` : "",
+      );
+    }
   }
 
   function handleRemarkUpdate(nextDocSelect, nextExtraText) {
@@ -557,6 +597,22 @@ export default function ImportComponent() {
     if (isSaving) return;
 
     const billPayload = formToPayload(formData);
+    if (!billPayload.jobNo) {
+      alert("Job No আবশ্যক।");
+      return;
+    }
+
+    // সর্বশেষ ডাটার সাথে Duplicate Job No যাচাই
+    const latestBills = (await fetchData()) || importBills;
+    const duplicate = findDuplicateJob(billPayload.jobNo, latestBills, editingRecord);
+    if (duplicate) {
+      const msg = `Duplicate Job No "${billPayload.jobNo}"! এই Job No ইতিমধ্যে সিস্টেমে রয়েছে (Importer: ${duplicate.importerName || "N/A"})।`;
+      setDuplicateJobError(msg);
+      alert(msg);
+      return;
+    }
+
+    setDuplicateJobError("");
     setIsSaving(true);
 
     try {
@@ -583,7 +639,7 @@ export default function ImportComponent() {
         }
 
         if (!res.ok) {
-          alert("ডাটা আপডেট করা যায়নি।");
+          alert(body?.message || "ডাটা আপডেট করা যায়নি।");
           return;
         }
 
@@ -601,7 +657,7 @@ export default function ImportComponent() {
       const body = await res.json().catch(() => ({}));
 
       if (!res.ok) {
-        alert("নতুন বিল সেভ করা যায়নি।");
+        alert(body?.message || "নতুন বিল সেভ করা যায়নি।");
         return;
       }
 
@@ -733,7 +789,7 @@ export default function ImportComponent() {
               </div>
             ))}
           </div>
-          
+
           {/* Search, Bill Date Month Filter & Actions */}
           <div className="bg-white p-4 rounded-2xl shadow-sm border border-slate-200/70 flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-3">
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 min-w-0">
@@ -745,7 +801,7 @@ export default function ImportComponent() {
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search Importer, Job, BL, LC..."
+                  placeholder="Search Importer, Job, C No, BL, LC..."
                   className="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
                 />
               </div>
@@ -855,125 +911,6 @@ export default function ImportComponent() {
             </div>
           </div>
 
-          {/* Search, Bill Date Month Filter & Actions
-          <div className="bg-white p-4 rounded-2xl shadow-sm border border-slate-200/70 flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-3">
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full xl:w-auto">
-              <div className="relative sm:w-64">
-                <span className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
-                  <i className="fa-solid fa-magnifying-glass"></i>
-                </span>
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search Importer, Job, BL, LC..."
-                  className="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
-                />
-              </div>
-
-              <div className="flex items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-3 py-1.5">
-                <span className="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0">
-                  <i className="fa-regular fa-calendar text-xs"></i>
-                </span>
-
-                <label className="text-xs font-bold text-slate-700 whitespace-nowrap cursor-pointer">
-                  Bill Date:
-                </label>
-
-                <input
-                  type="month"
-                  value={selectedBillMonth}
-                  onChange={(e) => setSelectedBillMonth(e.target.value)}
-                  className="bg-white border border-slate-200 focus:border-indigo-400 rounded-lg px-2.5 py-1 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition cursor-pointer"
-                  title="Filter by Bill Date month"
-                />
-
-                {selectedBillMonth && (
-                  <button
-                    type="button"
-                    onClick={() => setSelectedBillMonth("")}
-                    className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-red-600 border border-red-200 text-xs font-semibold transition cursor-pointer whitespace-nowrap"
-                    title="Clear month filter"
-                  >
-                    <i className="fa-solid fa-xmark text-[10px]"></i>
-                    <span>Clear</span>
-                  </button>
-                )}
-              </div>
-            </div>
-
-            <div className="overflow-x-auto">
-              <div className="inline-flex rounded-xl bg-slate-200 p-1 text-xs sm:text-sm border border-slate-400 whitespace-nowrap">
-                {TABS.map((tab) => (
-                  <button
-                    key={tab.key}
-                    type="button"
-                    onClick={() => setCurrentTab(tab.key)}
-                    className={
-                      currentTab === tab.key
-                        ? "px-3 py-1.5 rounded-lg font-semibold bg-white text-indigo-900 border border-indigo-200 shadow-sm cursor-pointer transition"
-                        : "px-3 py-1.5 rounded-lg font-medium bg-transparent text-slate-600 hover:bg-white/60 hover:text-slate-900 cursor-pointer transition"
-                    }
-                  >
-                    {tab.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div className="flex items-center justify-end space-x-3">
-              <button
-                type="button"
-                onClick={() => openModal()}
-                className="bg-amber-400 hover:bg-amber-500 text-slate-900 font-semibold px-4 py-2 rounded-xl text-sm shadow transition flex items-center space-x-2 cursor-pointer whitespace-nowrap"
-              >
-                <i className="fa-solid fa-plus"></i>
-                <span>Add Import Bill</span>
-              </button>
-
-              <div className="relative" ref={menuContainerRef}>
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setMenuOpen((prev) => !prev);
-                  }}
-                  className="bg-indigo-800 hover:bg-indigo-900 text-white p-2.5 rounded-xl text-sm transition focus:outline-none cursor-pointer"
-                  title="Options"
-                >
-                  <i className="fa-solid fa-ellipsis-vertical"></i>
-                </button>
-
-                {menuOpen && (
-                  <div className="absolute right-0 mt-2 w-56 bg-white rounded-xl shadow-xl border border-slate-100 z-50 text-slate-700 py-1">
-                    <button type="button" onClick={exportToExcel} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center space-x-2 cursor-pointer">
-                      <i className="fa-solid fa-file-excel text-emerald-600 w-5"></i>
-                      <span>Export Excel</span>
-                    </button>
-                    <button type="button" onClick={exportToPdf} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center space-x-2 cursor-pointer">
-                      <i className="fa-solid fa-file-pdf text-red-600 w-5"></i>
-                      <span>Export PDF / Print</span>
-                    </button>
-                    <button type="button" onClick={exportData} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center space-x-2 cursor-pointer">
-                      <i className="fa-solid fa-download text-indigo-600 w-5"></i>
-                      <span>Backup (JSON)</span>
-                    </button>
-                    <button type="button" onClick={() => fileInputRef.current?.click()} className="w-full text-left px-4 py-2.5 text-sm hover:bg-slate-50 flex items-center space-x-2 cursor-pointer">
-                      <i className="fa-solid fa-upload text-emerald-600 w-5"></i>
-                      <span>Restore Backup</span>
-                    </button>
-                    <input ref={fileInputRef} type="file" accept=".json" className="hidden" onChange={importData} />
-                    <div className="border-t border-slate-100 my-1"></div>
-                    <button type="button" onClick={clearAllData} className="w-full text-left px-4 py-2.5 text-sm hover:bg-red-50 text-red-600 flex items-center space-x-2 cursor-pointer">
-                      <i className="fa-solid fa-trash-can w-5"></i>
-                      <span>Reset All Data</span>
-                    </button>
-                  </div>
-                )}
-              </div>
-            </div>
-          </div> */}
-
           {/* Table Section */}
           <div className="bg-white rounded-2xl shadow-sm border border-slate-200/70 overflow-hidden flex-1 flex flex-col">
             <div className="overflow-x-auto flex-1">
@@ -984,6 +921,7 @@ export default function ImportComponent() {
                     <th className="py-3 px-2 border border-slate-200 min-w-[130px]">IMPORTER NAME</th>
                     <th className="py-3 px-2 border border-slate-200 w-24 text-center">JOB NO</th>
                     <th className="py-3 px-2 border border-slate-200 min-w-[110px] text-center">CONTAINER</th>
+                    <th className="py-3 px-2 border border-slate-200 w-24 text-center">C NO</th>
                     <th className="py-3 px-2 border border-slate-200 w-28 text-center">BL NO</th>
                     <th className="py-3 px-2 border border-slate-200 w-32 text-center">LC NO</th>
                     <th className="py-3 px-2 border border-slate-200 min-w-[160px] max-w-[200px]">GOODS</th>
@@ -1001,6 +939,7 @@ export default function ImportComponent() {
                     const serialNo = pageStartIndex + index + 1;
                     const isBilled = Boolean(item.billDate && item.billDate.trim() !== "");
                     const containerText = (item.container || item.containerType || "").trim();
+                    const beCNoText = getBeCNo(item);
                     const containerUpper = containerText.toUpperCase();
 
                     let containerClass = "text-slate-900 font-semibold";
@@ -1013,6 +952,7 @@ export default function ImportComponent() {
                         <td className="py-3 px-2 border border-slate-200 font-bold text-slate-950 cell-wrap">{item.importerName || ""}</td>
                         <td className="py-3 px-2 border border-slate-200 text-center font-bold text-indigo-700 whitespace-nowrap">{item.jobNo || ""}</td>
                         <td className={`py-3 px-2 border border-slate-200 text-center whitespace-nowrap ${containerClass}`}>{containerText}</td>
+                        <td className="py-3 px-2 border border-slate-200 text-center font-semibold text-slate-900 whitespace-nowrap">{beCNoText || "-"}</td>
                         <td className="py-3 px-2 border border-slate-200 text-center font-semibold text-slate-900 whitespace-nowrap">{item.blNo || ""}</td>
                         <td className="py-3 px-2 border border-slate-200 text-center font-semibold text-slate-900 whitespace-nowrap">{item.lcNo || ""}</td>
                         <td className="py-3 px-2 border border-slate-200 text-[11px] font-medium text-slate-900 cell-wrap">{item.goods || ""}</td>
@@ -1105,7 +1045,7 @@ export default function ImportComponent() {
         {/* Add/Edit Modal */}
         {modalOpen && (
           <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-            <div className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full overflow-hidden transform transition-all">
+            <div className="bg-white rounded-2xl shadow-2xl max-w-3xl w-full overflow-hidden transform transition-all">
               <div className="px-6 py-4 bg-indigo-700 text-white flex items-center justify-between">
                 <h3 className="font-semibold text-lg">
                   {editingRecord ? "Edit Import Bill" : "Add New Import Bill"}
@@ -1146,12 +1086,21 @@ export default function ImportComponent() {
                       value={formData.jobNo}
                       onChange={(e) => handleFieldChange("jobNo", e.target.value)}
                       placeholder="e.g. 2026/824"
-                      className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      className={
+                        duplicateJobError
+                          ? "w-full px-3.5 py-2 bg-red-50 border border-red-400 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-red-500"
+                          : "w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      }
                     />
+                    {duplicateJobError && (
+                      <p className="mt-1 text-xs font-semibold text-red-600">
+                        {duplicateJobError}
+                      </p>
+                    )}
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                   <div>
                     <label className="block text-xs font-semibold text-slate-600 uppercase mb-1">
                       Container
@@ -1161,6 +1110,18 @@ export default function ImportComponent() {
                       value={formData.container}
                       onChange={(e) => handleFieldChange("container", e.target.value)}
                       placeholder="e.g. 01X20' = 3 SETS / LCL / BULK"
+                      className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-semibold text-indigo-700 uppercase mb-1">
+                      C No
+                    </label>
+                    <input
+                      type="text"
+                      value={formData.beCNo}
+                      onChange={(e) => handleFieldChange("beCNo", e.target.value)}
+                      placeholder="e.g. C-123456"
                       className="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
                     />
                   </div>
@@ -1308,7 +1269,7 @@ export default function ImportComponent() {
                   </button>
                   <button
                     type="submit"
-                    disabled={isSaving}
+                    disabled={isSaving || Boolean(duplicateJobError)}
                     className="px-5 py-2 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-medium rounded-xl text-sm shadow cursor-pointer"
                   >
                     {isSaving ? "Saving..." : "Save Import Bill"}

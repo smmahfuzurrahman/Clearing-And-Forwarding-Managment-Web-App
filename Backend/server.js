@@ -70,7 +70,7 @@ if (fs.existsSync(buildDir)) {
 }
 
 connectDB()
-  .then(() => app.listen(PORT, () => console.log(`Backend running on port ${PORT}`)))
+  .then(() => app.listen(PORT, '0.0.0.0', () => console.log(`Backend running on port ${PORT}`)))
   .catch((err) => {
     console.error('DB connection failed:', err.message);
     process.exit(1);

@@ -7,9 +7,9 @@ import React, {
 } from "react";
 import "./ShortPositionComponent.css";
 
-const API_URL = "http://localhost:5000/api/shortposition";
-const STREAM_URL = "http://localhost:5000/api/shortposition/stream";
-const API_IMPORT = "http://localhost:5000/api/imports";
+const API_URL = "http://192.168.0.158:5000/api/shortposition";
+const STREAM_URL = "http://192.168.0.158:5000/api/shortposition/stream";
+const API_IMPORT = "http://192.168.0.158:5000/api/imports";
 
 const TEXT_FIELDS = [
   "importerName",

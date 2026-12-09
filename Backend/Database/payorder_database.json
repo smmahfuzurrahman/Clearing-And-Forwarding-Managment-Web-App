@@ -14,32 +14,6 @@
   },
   {
     "importerName": "Akij Glass Industries Ltd",
-    "beCNo": "1364891",
-    "beCNoDt": "2026-12-01",
-    "payOrderName": "ANCHORAGE CONTAINER DEPOT LIMITED",
-    "payOrderAmount": 9300,
-    "payOrderMailSendDt": "2026-12-02",
-    "payOrderRecivedDt": "",
-    "payOrderRemark": "",
-    "id": "fb15a15b-9c34-4842-a4d7-80d7b8473a8b",
-    "version": 2,
-    "updatedAt": "2026-12-06T15:15:17.116Z"
-  },
-  {
-    "importerName": "Akij Glass Industries Ltd",
-    "beCNo": "1344832",
-    "beCNoDt": "2026-11-19",
-    "payOrderName": "CHITTAGONG PORT AUTHORITY",
-    "payOrderAmount": 80926.89,
-    "payOrderMailSendDt": "2026-12-01",
-    "payOrderRecivedDt": "",
-    "payOrderRemark": "PAY BY Jobeda Enterprise Limited",
-    "id": "3769d98e-9b8c-4f9f-b6f4-788c3750d6a6",
-    "version": 2,
-    "updatedAt": "2026-12-06T16:13:37.929Z"
-  },
-  {
-    "importerName": "Akij Glass Industries Ltd",
     "beCNo": "1344832",
     "beCNoDt": "2026-12-19",
     "payOrderName": "NMC BANGLADESH LIMITED",

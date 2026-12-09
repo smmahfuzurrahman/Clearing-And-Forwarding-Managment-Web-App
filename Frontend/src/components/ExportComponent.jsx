@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, useMemo, useCallback } from "react";
 
-const BASE_URL = (process.env.REACT_APP_API_URL || "http://localhost:5000").replace(/\/+$/, "");
+const BASE_URL = (process.env.REACT_APP_API_URL || "http://192.168.0.158:5000").replace(/\/+$/, "");
 const API_URL = `${BASE_URL}/api/exports`;
 const STREAM_URL = `${BASE_URL}/api/exports/stream`;
 
