@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { clearCurrentUser } from '../components/LoginComponent';
 
 const NAV_ITEMS = [
   { path: '/payorder', label: 'Pay Order', title: 'Pay Order Tracking' },
@@ -9,12 +10,26 @@ const NAV_ITEMS = [
   { path: '/shortposition', label: 'Short Position', title: 'Short Document Position' },
 ];
 
-const Navbar = () => {
+const Navbar = ({ user, onLogout }) => {
   const { pathname } = useLocation();
+  const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
 
   const currentModule = NAV_ITEMS.find((item) => item.path === pathname);
-  const pageTitle = currentModule ? currentModule.title : 'Jobeda Enterprise Limited';
+  const pageTitle = currentModule
+    ? currentModule.title
+    : pathname === '/login'
+    ? 'User Login'
+    : 'Jobeda Enterprise Limited';
+
+  const handleLogoutClick = () => {
+    clearCurrentUser();
+    setIsOpen(false);
+    if (typeof onLogout === 'function') {
+      onLogout();
+    }
+    navigate('/login');
+  };
 
   return (
     <header className="bg-indigo-700 text-white shadow-md sticky top-0 z-30 no-print">
@@ -48,6 +63,29 @@ const Navbar = () => {
               {label}
             </Link>
           ))}
+
+          {user ? (
+            <button
+              type="button"
+              onClick={handleLogoutClick}
+              title={`Logout (${user.username})`}
+              className="ml-2 px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white transition inline-flex items-center gap-1.5"
+            >
+              <i className="fa-solid fa-right-from-bracket"></i>
+              <span>Logout</span>
+            </button>
+          ) : (
+            <Link
+              to="/login"
+              className={`px-3 py-1.5 rounded-lg transition ${
+                pathname === '/login'
+                  ? 'bg-indigo-900 text-white shadow-sm'
+                  : 'hover:bg-indigo-800 text-indigo-100'
+              }`}
+            >
+              Login
+            </Link>
+          )}
         </nav>
 
         {/* Mobile Menu Toggle */}
@@ -72,6 +110,7 @@ const Navbar = () => {
           >
             Home
           </Link>
+
           {NAV_ITEMS.map(({ path, label }) => (
             <Link
               key={path}
@@ -86,6 +125,27 @@ const Navbar = () => {
               {label}
             </Link>
           ))}
+
+          {user ? (
+            <button
+              type="button"
+              onClick={handleLogoutClick}
+              className="w-full text-left px-3 py-2 rounded-lg text-sm font-medium bg-rose-600 hover:bg-rose-700 text-white flex items-center gap-2"
+            >
+              <i className="fa-solid fa-right-from-bracket"></i>
+              <span>Logout ({user.username})</span>
+            </button>
+          ) : (
+            <Link
+              to="/login"
+              onClick={() => setIsOpen(false)}
+              className={`block px-3 py-2 rounded-lg text-sm font-medium ${
+                pathname === '/login' ? 'bg-indigo-900 text-white' : 'text-indigo-100 hover:bg-indigo-700'
+              }`}
+            >
+              Login
+            </Link>
+          )}
         </div>
       )}
     </header>

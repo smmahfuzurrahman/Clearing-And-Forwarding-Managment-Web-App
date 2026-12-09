@@ -1,6 +1,6 @@
-// import React, { useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import './App.css';
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Home from './components/Home';
 import Navbar from './layout/Navbar';
 import PayorderComponent from './components/PayorderComponent';
@@ -8,19 +8,62 @@ import ImportComponent from './components/ImportComponent';
 import ExportComponent from './components/ExportComponent';
 import BhomraComponent from './components/BhomraComponent';
 import ShortPositionComponent from './components/ShortPositionComponent';
+import LoginComponent, { getCurrentUser } from './components/LoginComponent';
+
+const PROTECTED_ROUTES = [
+  { path: '/payorder', element: <PayorderComponent /> },
+  { path: '/import', element: <ImportComponent /> },
+  { path: '/export', element: <ExportComponent /> },
+  { path: '/bhomra', element: <BhomraComponent /> },
+  { path: '/shortposition', element: <ShortPositionComponent /> },
+];
+
+const ProtectedRoute = ({ isAuthenticated, children }) =>
+  isAuthenticated ? children : <Navigate to="/login" replace />;
 
 function App() {
-return (
+  const { pathname } = useLocation();
+  const [user, setUser] = useState(() => getCurrentUser());
+
+  useEffect(() => {
+    setUser(getCurrentUser());
+  }, [pathname]);
+
+  const handleAuthChange = useCallback((authUser) => {
+    setUser(authUser);
+  }, []);
+
+  const isAuthenticated = Boolean(user && user.username);
+
+  return (
     <div className="App">
-      <Navbar />
+      <Navbar user={user} onLogout={() => setUser(null)} />
       <Routes>
-        <Route path='/' element={<Home />}></Route>
-        <Route path='/home' element={<Home />}></Route>
-        <Route path='/payorder' element={<PayorderComponent />}></Route>
-        <Route path='/import' element={<ImportComponent />}></Route>
-        <Route path='/export' element={<ExportComponent />}></Route>
-        <Route path='/bhomra' element={<BhomraComponent />}></Route>
-        <Route path='/shortposition' element={<ShortPositionComponent />}></Route>
+        {/* Home উন্মুক্ত */}
+        <Route path="/" element={<Home />} />
+        <Route path="/home" element={<Home />} />
+
+        {/* Login */}
+        <Route
+          path="/login"
+          element={<LoginComponent onAuthChange={handleAuthChange} />}
+        />
+
+        {/* Protected Routes */}
+        {PROTECTED_ROUTES.map(({ path, element }) => (
+          <Route
+            key={path}
+            path={path}
+            element={
+              <ProtectedRoute isAuthenticated={isAuthenticated}>
+                {element}
+              </ProtectedRoute>
+            }
+          />
+        ))}
+
+        {/* Unknown Route */}
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </div>
   );

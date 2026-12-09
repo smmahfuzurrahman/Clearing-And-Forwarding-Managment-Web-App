@@ -1,12 +1,10 @@
 [
-    {
-        "username": "jobeda",
-        "password": "jobeda@2026",
-        "role": "admin"
-    },
-    {
-        "username": "superadminjobedaenterpriselimited",
-        "password": "jobeda@2026",
-        "role": "superadmin"
-    }
+  {
+    "username": "jobeda",
+    "password": "jobeda@2026",
+    "role": "admin",
+    "id": "2c922203-40c6-46a1-9838-662f6bf9987f",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:25:50.386Z"
+  }
 ]

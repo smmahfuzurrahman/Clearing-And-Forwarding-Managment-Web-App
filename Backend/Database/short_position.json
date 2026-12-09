@@ -1,7 +1,167 @@
 [
   {
+    "importerName": "Akij Particle Board",
+    "jobNo": "",
+    "containerType": "01X40’",
+    "blNo": "SITTAGBG725305",
+    "lcNo": "285926023025",
+    "itemName": "SEMI REFINED PARAFFIN WAX",
+    "rotNo": "2026 5816",
+    "containerNo": "FFAU1104430",
+    "commonLanding": "",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-09",
+    "dutyPaidDt": "",
+    "deliveryDt": "",
+    "remark": "",
+    "status": "active",
+    "id": "570f0a60-67e3-4986-adb2-c1fa04828c3e",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
+    "importerName": "Akij Plastics Limited",
+    "jobNo": "",
+    "containerType": "LCL = 04 PKGS",
+    "blNo": "CRQDQBE2611030",
+    "lcNo": "296026150223",
+    "itemName": "DEEP GROOVE BALL BEARING",
+    "rotNo": "2026 5816",
+    "containerNo": "",
+    "commonLanding": "",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-08",
+    "dutyPaidDt": "",
+    "deliveryDt": "",
+    "remark": "",
+    "status": "active",
+    "id": "8855a258-9cf8-4a42-b438-af261194c86b",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
+    "importerName": "Akij Ceramics Limited",
+    "jobNo": "",
+    "containerType": "01X20’ = 59 PKGS",
+    "blNo": "FZ261124",
+    "lcNo": "308526025711",
+    "itemName": "POLISHING TOOLS",
+    "rotNo": "2026 5649",
+    "containerNo": "APZU3540948",
+    "commonLanding": "2026-12-02",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-07",
+    "dutyPaidDt": "2026-12-08",
+    "deliveryDt": "2026-12-11",
+    "remark": "",
+    "status": "active",
+    "id": "5beff8d9-1768-4531-800c-d4a8acfbbc18",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
+    "importerName": "Akij Ceramics Limited",
+    "jobNo": "",
+    "containerType": "06X20’",
+    "blNo": "HLCUVL1261004433",
+    "lcNo": "285926022616",
+    "itemName": "FRIT",
+    "rotNo": "2026 5793",
+    "containerNo": "UETU2730782",
+    "commonLanding": "",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-07",
+    "dutyPaidDt": "",
+    "deliveryDt": "",
+    "remark": "",
+    "status": "active",
+    "id": "618c17bd-8eda-4195-9bf2-205469f5cef6",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
+    "importerName": "Akij Plastics Limited",
+    "jobNo": "",
+    "containerType": "04x40’",
+    "blNo": "CLC0155608",
+    "lcNo": "296026020645",
+    "itemName": "BLOCK POLYPROPYLENE",
+    "rotNo": "2026 5705",
+    "containerNo": "TCNU3344983",
+    "commonLanding": "2026-12-07",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-07",
+    "dutyPaidDt": "2026-12-08",
+    "deliveryDt": "2026-12-09",
+    "remark": "",
+    "status": "active",
+    "id": "f1dba250-9124-4420-b22c-151ec233d4b2",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
+    "importerName": "Akij Pipes Limited",
+    "jobNo": "",
+    "containerType": "01x40’",
+    "blNo": "MEDUAGI10345",
+    "lcNo": "022326010546",
+    "itemName": "CPVC COMPOUND ETC-100A",
+    "rotNo": "2026 5757",
+    "containerNo": "CAJU7407971",
+    "commonLanding": "",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-06",
+    "dutyPaidDt": "",
+    "deliveryDt": "",
+    "remark": "",
+    "status": "active",
+    "id": "0f1dfb86-15f9-4846-b0c0-97b82041ac9d",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
+    "importerName": "Akij Glass Industries Ltd",
+    "jobNo": "2026/920",
+    "containerType": "05x40’",
+    "blNo": "SHAZL3E20900",
+    "lcNo": "249026022751",
+    "itemName": "SILICA SAND FLOTATION AND ACID WASHING PRODUCTION LINE WITH",
+    "rotNo": "2026 5307",
+    "containerNo": "HMMU6617108",
+    "commonLanding": "2026-12-19",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-06",
+    "dutyPaidDt": "2026-12-06",
+    "deliveryDt": "2026-12-07",
+    "remark": "",
+    "status": "active",
+    "id": "2598939c-4ef0-4857-b52f-9d73071f3118",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
+    "importerName": "Akij Homewares",
+    "jobNo": "2026/923",
+    "containerType": "LCL = 1 PKGS",
+    "blNo": "XMCHG6N008796",
+    "lcNo": "296026011197",
+    "itemName": "SHOE MOULD",
+    "rotNo": "2026/5539",
+    "containerNo": "",
+    "commonLanding": "",
+    "deliveryFrom": "CPA",
+    "assessmentCompletedDt": "2026-12-05",
+    "dutyPaidDt": "2026-12-06",
+    "deliveryDt": "2026-12-06",
+    "remark": "CFS-3.12.26",
+    "status": "active",
+    "id": "538fadae-0442-41db-9331-66ba80eaca09",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
+  },
+  {
     "importerName": "JD INDUSTRIES LIMITED",
-    "jobNo": "2026/99587",
+    "jobNo": "2026/934",
     "containerType": "01X20' = 720 PKGS",
     "blNo": "AMIGF260553890A",
     "lcNo": "099826020048",
@@ -12,16 +172,16 @@
     "deliveryFrom": "RSGT",
     "assessmentCompletedDt": "2026-12-02",
     "dutyPaidDt": "",
-    "deliveryDt": "2026-12-03",
+    "deliveryDt": "2026-12-05",
     "remark": "",
-    "status": "completed",
-    "id": "5c611d80-7f17-46d8-ad79-fe0988231974",
-    "version": 4,
-    "updatedAt": "2026-12-03T16:54:18.628Z"
+    "status": "active",
+    "id": "b4b0ab81-9625-435c-a7b0-8e84e6c7a783",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Particle Board",
-    "jobNo": "",
+    "jobNo": "2026/930",
     "containerType": "BULK = 3 PKGS",
     "blNo": "2610ZJCTG007",
     "lcNo": "285926022297",
@@ -32,36 +192,36 @@
     "deliveryFrom": "CPA",
     "assessmentCompletedDt": "2026-12-01",
     "dutyPaidDt": "2026-12-02",
-    "deliveryDt": "",
-    "remark": "2026/995872026/995872026/995872026/995872026/99587",
+    "deliveryDt": "2026-12-07",
+    "remark": "",
     "status": "active",
-    "id": "41dc91ed-9d1d-4628-8df3-52a814386a58",
-    "version": 2,
-    "updatedAt": "2026-12-04T17:36:12.248Z"
+    "id": "2a7662bd-83e9-46b2-9039-02956a87a2d1",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
-    "jobNo": "",
+    "jobNo": "2026/928",
     "containerType": "01x40’",
     "blNo": "HI01MSZ00230",
     "lcNo": "303526020258",
     "itemName": "B.N.GLASS CULLET SORTING MACHINERY",
     "rotNo": "2026/5671",
     "containerNo": "TLLU1306199",
-    "commonLanding": "",
+    "commonLanding": "2026-12-05",
     "deliveryFrom": "CPA",
     "assessmentCompletedDt": "2026-12-01",
-    "dutyPaidDt": "",
-    "deliveryDt": "",
-    "remark": "",
+    "dutyPaidDt": "2026-12-06",
+    "deliveryDt": "2026-12-06",
+    "remark": "Transport-LOOP",
     "status": "active",
-    "id": "d5ae35cf-8f85-42f8-a9f7-62679dcc3b78",
+    "id": "81dabafb-13ad-47e3-a29b-3c5dd66a9ca5",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "KNIT ASIA LIMITED",
-    "jobNo": "3434",
+    "jobNo": "2026/927",
     "containerType": "LCL = 4 PKGS",
     "blNo": "177IDGWSZ56577A",
     "lcNo": "'249026022600",
@@ -73,15 +233,15 @@
     "assessmentCompletedDt": "2026-11-30",
     "dutyPaidDt": "2026-12-01",
     "deliveryDt": "2026-12-07",
-    "remark": "CFS-30.11.26/ DO HOLD.",
+    "remark": "CFS-30.11.26/ DO HOLD",
     "status": "active",
-    "id": "3fb58604-54c6-4d7f-8966-89cbed535e84",
-    "version": 4,
-    "updatedAt": "2026-12-09T07:38:23.930Z"
+    "id": "43076a41-a9f2-474b-b9ce-842de15e7da3",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "New Asia Limited",
-    "jobNo": "",
+    "jobNo": "2026/926",
     "containerType": "LCL = 5 PKGS",
     "blNo": "177IDGWSZ56577B",
     "lcNo": "222826022465",
@@ -92,12 +252,12 @@
     "deliveryFrom": "CPA",
     "assessmentCompletedDt": "2026-11-29",
     "dutyPaidDt": "2026-12-03",
-    "deliveryDt": "2026-12-22",
-    "remark": "",
+    "deliveryDt": "2026-12-07",
+    "remark": "CFS-30.11.26/ DO HOLD",
     "status": "active",
-    "id": "a7eb01fa-2732-4f6f-98c1-4a5b9d2c1e36",
-    "version": 3,
-    "updatedAt": "2026-12-06T16:29:00.750Z"
+    "id": "5acb5a30-fcf6-4f77-9ec1-7dff5d397be6",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -115,9 +275,9 @@
     "deliveryDt": "2026-12-01",
     "remark": "Transport-Mozumdar",
     "status": "active",
-    "id": "2552ec45-b2a8-4ce3-bf7a-7c167f3610e4",
+    "id": "7c7c3797-039b-4d85-ba89-cd5ace722c41",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -131,17 +291,17 @@
     "commonLanding": "2026-11-29",
     "deliveryFrom": "CPA",
     "assessmentCompletedDt": "2026-11-29",
-    "dutyPaidDt": "",
+    "dutyPaidDt": "2026-12-06",
     "deliveryDt": "",
     "remark": "",
     "status": "active",
-    "id": "068cbf8d-f5cd-4d35-bdaf-c3ef1e2de4dc",
+    "id": "a962af27-2771-4207-ad2c-c5ba62bca87d",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "House Of Cpas",
-    "jobNo": "34344",
+    "jobNo": "2026/922",
     "containerType": "01X20' = 132 ROLLS",
     "blNo": "JHNF26104144",
     "lcNo": "HOC001/2026",
@@ -155,9 +315,9 @@
     "deliveryDt": "2026-12-02",
     "remark": "",
     "status": "active",
-    "id": "a306363c-4524-49bf-a51b-fbf237b6b1e2",
-    "version": 2,
-    "updatedAt": "2026-12-09T07:38:55.988Z"
+    "id": "804a4e46-2eda-495d-ab2f-fb05f3feca13",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -175,9 +335,9 @@
     "deliveryDt": "2026-12-01",
     "remark": "",
     "status": "active",
-    "id": "25af59d5-1f85-420b-8ae2-24e98e5bb07c",
+    "id": "a827b341-f64f-407c-9b2e-245bf73c7bbc",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -195,13 +355,13 @@
     "deliveryDt": "2026-11-27",
     "remark": "URGENT",
     "status": "active",
-    "id": "4a8b20fb-59c9-46b4-86e5-8e08f44b70c7",
+    "id": "94864b84-7bdc-479e-a454-fa696650cb9a",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
-    "jobNo": "",
+    "jobNo": "2026/917",
     "containerType": "LCL= 02 PLTS",
     "blNo": "MKSLCGP2611201",
     "lcNo": "308526153934",
@@ -212,12 +372,12 @@
     "deliveryFrom": "",
     "assessmentCompletedDt": "2026-11-25",
     "dutyPaidDt": "2026-12-02",
-    "deliveryDt": "",
-    "remark": "",
+    "deliveryDt": "2026-12-07",
+    "remark": "CFS-05.12.26",
     "status": "active",
-    "id": "41d7595b-bd83-4b42-b246-22f17f498e24",
+    "id": "5eed9c90-a819-41a4-8efb-527cc3938b2d",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "AFIL PAPER",
@@ -235,13 +395,13 @@
     "deliveryDt": "",
     "remark": "",
     "status": "active",
-    "id": "80a3b86c-25e4-4ec4-9e60-0dc3b4516f76",
+    "id": "c137b415-3939-4092-bdf7-7c4dc6710b90",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Pipes Limited",
-    "jobNo": "2222222222",
+    "jobNo": "2026/918",
     "containerType": "LCL = 7 BOX",
     "blNo": "JDCGP2610003",
     "lcNo": "022326020179",
@@ -255,9 +415,9 @@
     "deliveryDt": "2026-12-05",
     "remark": "cfs-03.12.2026",
     "status": "active",
-    "id": "d3ced7e3-dd9b-4a53-a6be-ebd042a1adb6",
-    "version": 2,
-    "updatedAt": "2026-12-07T17:51:23.164Z"
+    "id": "bfe14347-f974-4709-b917-15b48d9f8b88",
+    "version": 1,
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM CARPET",
@@ -275,9 +435,9 @@
     "deliveryDt": "2026-12-01",
     "remark": "",
     "status": "active",
-    "id": "0483765e-388d-4158-bc64-eb1329cb60f8",
+    "id": "ea1cb619-ad5c-4433-a15e-d10b86ca9067",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -295,9 +455,9 @@
     "deliveryDt": "2026-11-28",
     "remark": "Transport-Mozumdar",
     "status": "active",
-    "id": "89613d7d-b72f-4a35-b19d-1c3f6afc4217",
+    "id": "04f4d165-6ca8-448c-998f-599d0327432b",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -315,9 +475,9 @@
     "deliveryDt": "2026-11-27",
     "remark": "Transport-Al-Amin",
     "status": "active",
-    "id": "4849482f-412d-420d-869a-65fdfc3574d5",
+    "id": "75e3346d-cb5d-42d6-8987-f84b7e052916",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -335,9 +495,9 @@
     "deliveryDt": "2026-11-27",
     "remark": "Transport-Suktara",
     "status": "active",
-    "id": "ddce742a-adc8-4042-abaa-e738204f083e",
+    "id": "cb7c0566-29c6-4683-b6fe-d0c3d058b96d",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -355,9 +515,9 @@
     "deliveryDt": "2026-11-28",
     "remark": "Transport-Suktara",
     "status": "active",
-    "id": "26d702f9-5421-4470-8003-8424f16101de",
+    "id": "9e6c6f07-0bae-43c3-bd3f-ed3b3abbb901",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -375,9 +535,9 @@
     "deliveryDt": "2026-11-26",
     "remark": "",
     "status": "active",
-    "id": "ebbcb8b9-841a-4c5d-9f2c-c044c6bf5b1d",
+    "id": "46710854-aa0f-46ce-9c09-4af6047ca88b",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -395,9 +555,9 @@
     "deliveryDt": "2026-11-28",
     "remark": "Transport-Suktara",
     "status": "active",
-    "id": "cb33ee37-f4f1-49db-85a0-651b5504634b",
+    "id": "ec9df35a-20f7-4f6a-9b35-9eebe486accd",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -415,9 +575,9 @@
     "deliveryDt": "2026-11-26",
     "remark": "CFS-18.11.26/Transport-LOOP",
     "status": "active",
-    "id": "11034b27-36c3-4831-a7c5-54815fd749ed",
+    "id": "6117dfd7-a936-471d-9ff5-d22b8a4c31e3",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Nebula Ink Limited",
@@ -435,13 +595,13 @@
     "deliveryDt": "2026-11-29",
     "remark": "CFS-",
     "status": "active",
-    "id": "5c558f37-388a-4387-9d08-eb99431763c3",
+    "id": "890beb52-4d44-40f4-b9b8-2f08d2888d28",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM POLYTEX",
-    "jobNo": "",
+    "jobNo": "2026/915",
     "containerType": "01X40' = 4 PKGS",
     "blNo": "MEDUAKP12852",
     "lcNo": "022926010174",
@@ -455,13 +615,13 @@
     "deliveryDt": "2026-11-25",
     "remark": "",
     "status": "active",
-    "id": "ec90db9b-4748-4015-bd81-86f2aa15fd15",
+    "id": "dcca7984-ad73-4069-befc-fc2891892639",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM POLYTEX",
-    "jobNo": "",
+    "jobNo": "2026/891",
     "containerType": "01X40' = 61 ROLLS",
     "blNo": "SHAZHU657100",
     "lcNo": "022926010189",
@@ -475,9 +635,9 @@
     "deliveryDt": "2026-11-25",
     "remark": "",
     "status": "active",
-    "id": "0675fb67-20ae-4338-ba98-b1dac1689515",
+    "id": "a5eae135-d22f-424a-a338-3bc1481f361c",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Nebula Ink Limited",
@@ -495,9 +655,9 @@
     "deliveryDt": "2026-11-24",
     "remark": "CFS: 17.11.2026 MASUM T/R",
     "status": "active",
-    "id": "1f3f461d-d83c-4591-b328-5294b2b0bb93",
+    "id": "01d4a95e-4631-4128-81fb-a8b9901a03ac",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM CARPET",
@@ -515,9 +675,9 @@
     "deliveryDt": "2026-11-30",
     "remark": "",
     "status": "active",
-    "id": "66cfdcb5-5bad-4fc8-afac-c54546632d91",
+    "id": "701490b8-8b8a-463f-a919-903df580b806",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "House Of Cpas",
@@ -535,9 +695,9 @@
     "deliveryDt": "2026-12-01",
     "remark": "CFS-30.11.26",
     "status": "active",
-    "id": "0da8b047-19eb-451d-9d24-1b17c6d8582c",
+    "id": "bda3e1e1-3f7d-49c6-a16d-15175e58e936",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "House Of Cpas",
@@ -555,9 +715,9 @@
     "deliveryDt": "2026-11-24",
     "remark": "ARMAN TRANSPORT",
     "status": "active",
-    "id": "3ae20037-00bb-4afd-a8de-c5a447319587",
+    "id": "59bd8c2c-04ed-41ec-be93-466b280c1729",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -575,9 +735,9 @@
     "deliveryDt": "2026-11-24",
     "remark": "M.BL surrendered DT-23.11.26//Transport-Suktara\nSPL DELIVERY",
     "status": "active",
-    "id": "a915e321-ae24-4c16-830b-019e27524ea4",
+    "id": "f6b8b49e-729c-4929-ba87-ba5c7b04313c",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -595,9 +755,9 @@
     "deliveryDt": "2026-11-23",
     "remark": "Transport-Al-Amin/",
     "status": "active",
-    "id": "895cf27d-0fb9-4e3e-87a0-5ae60166a997",
+    "id": "50826d2c-5e87-4a72-807a-4282485221a2",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -615,13 +775,13 @@
     "deliveryDt": "2026-12-01",
     "remark": "M.BL Surrendered -12.01.26/Transport-Al-Amin/",
     "status": "active",
-    "id": "28b75ac8-7b6b-486e-814c-bb897a1addb0",
+    "id": "b0aa23c6-d92e-4c4f-a861-54fef8ed6fc1",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM POLYTEX",
-    "jobNo": "",
+    "jobNo": "2026/865",
     "containerType": "01X40' = 9 CASE",
     "blNo": "SNKO020261020108",
     "lcNo": "'022926010186",
@@ -635,9 +795,9 @@
     "deliveryDt": "2026-11-25",
     "remark": "SPL Delivery /Need Original Documents",
     "status": "active",
-    "id": "1df37286-bb3c-43a5-9264-fbcd23502940",
+    "id": "4e167062-73cf-4cba-a488-6f670049c557",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "J. M. FABRICS",
@@ -655,9 +815,9 @@
     "deliveryDt": "2026-11-23",
     "remark": "Transport-KAJI",
     "status": "active",
-    "id": "77f21d05-e2ce-47e1-b098-75c35a4b723e",
+    "id": "a50b8774-747c-43d0-b242-519e1efb73cc",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -675,9 +835,9 @@
     "deliveryDt": "2026-11-28",
     "remark": "CFS-",
     "status": "active",
-    "id": "b7546ef7-a970-4010-9fa9-75a5337f5c0a",
+    "id": "6d5c9f03-90ee-41bf-b91e-36fb58a16b9d",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -695,9 +855,9 @@
     "deliveryDt": "2026-11-24",
     "remark": "SUKTARA T/R",
     "status": "active",
-    "id": "9f337201-07b8-4ce0-b281-54ba94822db5",
+    "id": "bba6ac7c-5498-4dae-bf6f-ee63de353295",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM GEOTEX",
@@ -715,9 +875,9 @@
     "deliveryDt": "2026-11-20",
     "remark": "RABBI TRANSPORT",
     "status": "completed",
-    "id": "c169434c-9252-47b4-8676-03faa58be9ad",
+    "id": "fff514cf-fecf-4c2e-b45d-1b358f082958",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM GEOTEX",
@@ -735,9 +895,9 @@
     "deliveryDt": "2026-11-20",
     "remark": "RABBI TRANSPORT",
     "status": "completed",
-    "id": "2bcf0a03-3553-4cbf-a07e-8430d5c3d81e",
+    "id": "6138c4a5-65b7-4837-b94b-7ac35ba50354",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -755,9 +915,9 @@
     "deliveryDt": "2026-11-24",
     "remark": "Transport-Suktara",
     "status": "active",
-    "id": "ad59a0a4-499b-4f75-a69e-6e81cecdcf4c",
+    "id": "fa89d10c-927c-40ca-97e5-f254c04185b3",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -775,9 +935,9 @@
     "deliveryDt": "2026-11-22",
     "remark": "Transport-Suktara",
     "status": "active",
-    "id": "ebaa5d1d-4490-439d-a4d2-9d7ae844f449",
+    "id": "def6df75-47c4-4303-ad3d-4e9383d48db4",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -795,9 +955,9 @@
     "deliveryDt": "2026-11-27",
     "remark": "Transport-Mozumdar",
     "status": "active",
-    "id": "c5d47438-5e48-4f66-b17e-5c778163f180",
+    "id": "f158ce98-5b1c-4a65-855b-88c1c88a313a",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -815,9 +975,9 @@
     "deliveryDt": "2026-11-20",
     "remark": "SUKTARA",
     "status": "completed",
-    "id": "8ab5e72f-222a-45f2-93fe-02d8db247971",
+    "id": "a1f10126-3165-4031-ae14-b475df510f5a",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM CARPET",
@@ -835,9 +995,9 @@
     "deliveryDt": "2026-11-26",
     "remark": "",
     "status": "active",
-    "id": "d475c784-b3b0-4307-91aa-593d93246198",
+    "id": "29f1bd71-55e8-4381-b98c-cd89663c0641",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM GREEN",
@@ -855,9 +1015,9 @@
     "deliveryDt": "2026-11-23",
     "remark": "Transport-RABBI",
     "status": "active",
-    "id": "e860323f-1854-4b54-8b44-0ae54c2f9ffa",
+    "id": "c52f50f7-016f-4a7c-a3c3-5e5214686fc4",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -875,9 +1035,9 @@
     "deliveryDt": "2026-11-21",
     "remark": "Transport-Mozumdar",
     "status": "completed",
-    "id": "1ce265f1-d27e-4a2e-962b-70527de795b8",
+    "id": "57a433a8-57db-4e33-a637-20c78a7be5d0",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -895,9 +1055,9 @@
     "deliveryDt": "2026-11-18",
     "remark": "Transport-Comfort (SPL DELIVERY)",
     "status": "completed",
-    "id": "c76df645-8248-42f6-96b2-f3c7a478b633",
+    "id": "4d610687-b93c-4691-aef1-22722c292321",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -915,9 +1075,9 @@
     "deliveryDt": "2026-11-20",
     "remark": "Transport-Suktara",
     "status": "completed",
-    "id": "35431337-84d9-4218-b949-21ac7327ea46",
+    "id": "9bdab41b-25c5-48cb-bf77-e2c869b06d8d",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM POLYTEX",
@@ -935,9 +1095,9 @@
     "deliveryDt": "2026-11-18",
     "remark": "Transport-Aryan (SPL DELIVERY)",
     "status": "completed",
-    "id": "595625ca-fe6c-4563-8923-430619cbe64f",
+    "id": "05dbedb3-3720-4cf5-98e9-e42710560b99",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Particle Board",
@@ -955,9 +1115,9 @@
     "deliveryDt": "2026-11-21",
     "remark": "BL HOLD-USD-430/Transport-Mozumdar",
     "status": "active",
-    "id": "1e3f36c9-99c2-43e4-8e27-1a986b8f80cb",
+    "id": "503f814e-0236-4787-80b8-4cd339096a67",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -975,9 +1135,9 @@
     "deliveryDt": "2026-11-17",
     "remark": "Transport-Mozumdar",
     "status": "completed",
-    "id": "38e01ac6-c925-4f82-9b8c-bb1e4975321b",
+    "id": "42b7627b-caaf-4f1c-b34f-aec5156c37e5",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -995,9 +1155,9 @@
     "deliveryDt": "2026-11-26",
     "remark": "Transport-Suktara",
     "status": "active",
-    "id": "43b9fdce-b8dc-4adb-90f8-307a89b75ce5",
+    "id": "d6d77a9a-8b89-4845-81c7-3123ecfb78a3",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Nebula Ink Limited",
@@ -1015,9 +1175,9 @@
     "deliveryDt": "2026-11-19",
     "remark": "CFS-17.11.2026",
     "status": "completed",
-    "id": "1895ceba-9767-4112-8942-e1268025a8c9",
+    "id": "c6641fdd-0fae-4735-b8c6-6c50e4ff5322",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1035,9 +1195,9 @@
     "deliveryDt": "2026-11-17",
     "remark": "CFS: 11.11.2026",
     "status": "completed",
-    "id": "210805d4-7efd-4990-85ac-2634369d46cc",
+    "id": "b366b4b2-9c15-4753-8ddc-80930b490ae2",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Particle Board",
@@ -1055,9 +1215,9 @@
     "deliveryDt": "2026-11-19",
     "remark": "Transport-Al-Amin/",
     "status": "completed",
-    "id": "380a8fc6-65f1-4963-a38e-8455702e6544",
+    "id": "97dd2f48-9ff4-4b45-aafc-67ca5e2e46ba",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1075,9 +1235,9 @@
     "deliveryDt": "2026-11-21",
     "remark": "Transport-Mozumdar",
     "status": "active",
-    "id": "eec49b26-b133-4f47-ab9f-6ba69be95e90",
+    "id": "00de5a84-352f-4bda-9359-2d7769375203",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1095,9 +1255,9 @@
     "deliveryDt": "2026-11-21",
     "remark": "Delivery Dt.20/21.112026-Transport-Al-Amin/",
     "status": "active",
-    "id": "eec6cd5a-365d-40f9-b6f0-88afc94c5f4b",
+    "id": "d1bebed1-1d22-403a-98bf-085fd7fe4b4a",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -1115,9 +1275,9 @@
     "deliveryDt": "2026-11-23",
     "remark": "Transport-LOOP",
     "status": "active",
-    "id": "58dec5a1-0b10-4a58-bc9a-c7b437bbc6b2",
+    "id": "7ab1fd79-08f0-4496-9e19-58d81e1246c2",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1135,9 +1295,9 @@
     "deliveryDt": "2026-11-21",
     "remark": "Transport-Mozumdar",
     "status": "active",
-    "id": "7c8a8a0d-4593-4176-b64a-c2c4243d9b59",
+    "id": "b460936c-7b43-4490-a097-4fe2b57f3b2c",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1155,9 +1315,9 @@
     "deliveryDt": "2026-11-15",
     "remark": "SPL Delivery/Transport-LOOP",
     "status": "completed",
-    "id": "71dedf8f-e2ab-40fc-86f7-3e75e920d432",
+    "id": "8cb77869-ffd5-4cf3-9f84-6b5cf7ab2973",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM POLYTEX",
@@ -1175,9 +1335,9 @@
     "deliveryDt": "2026-11-15",
     "remark": "",
     "status": "completed",
-    "id": "56e9ca98-edb4-43ef-8986-e8054a00038d",
+    "id": "46af177a-6b01-4dfe-9aae-d3222ff9cf8e",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Afil Agro",
@@ -1195,9 +1355,9 @@
     "deliveryDt": "2026-11-19",
     "remark": "CFS-16.11.26",
     "status": "completed",
-    "id": "0d426b36-16f8-4346-acd1-a360264e0023",
+    "id": "ebe11779-f04d-42a4-ae6e-defbb7197469",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1215,9 +1375,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "Berthed on-14.11.26",
     "status": "completed",
-    "id": "1a90905f-e9d2-4b14-a7b3-1b586a9f501c",
+    "id": "c7058839-2820-45c1-8e7a-41da77593831",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1235,9 +1395,9 @@
     "deliveryDt": "2026-11-19",
     "remark": "Transport-LOOP/ M.BL HOLD",
     "status": "completed",
-    "id": "913ccd2c-7cf0-407a-bbd1-a4a4f97594e8",
+    "id": "48ea8a76-bdd6-4089-9c3a-b00712d5be93",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1255,9 +1415,9 @@
     "deliveryDt": "2026-11-15",
     "remark": "Transport-LOOP",
     "status": "completed",
-    "id": "d669cec2-7dcd-4f2f-9732-86dc40a75e16",
+    "id": "2c44dd7d-6aa0-4943-af85-39269fe8be1b",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Cartoon",
@@ -1275,9 +1435,9 @@
     "deliveryDt": "2026-11-14",
     "remark": "Panding mushok ...Mr. Ali dt-15.11.2026",
     "status": "completed",
-    "id": "d508b4a4-1ebd-4935-8031-92b339081e49",
+    "id": "7805fe52-948e-4e4e-aa34-9e2a30c3513d",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1295,9 +1455,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "Transport-LOOP",
     "status": "completed",
-    "id": "078bc678-a2d3-4f7c-b9af-4942e0e1c60c",
+    "id": "a7946795-9a1d-403b-aeb2-79aeb5be7a69",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1315,9 +1475,9 @@
     "deliveryDt": "2026-11-17",
     "remark": "Transport-Mozumdar",
     "status": "completed",
-    "id": "4e81c10e-079d-45e9-a96c-943cf14ddad6",
+    "id": "40faf14e-694a-4299-88a2-a624b06dd7af",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1335,9 +1495,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "Transport-LOOP",
     "status": "completed",
-    "id": "3ac0dfb4-594b-4c8a-a1a1-feddf67a423e",
+    "id": "29dfcbd8-efd4-4bef-868d-8d4e1216d905",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1355,9 +1515,9 @@
     "deliveryDt": "2026-11-21",
     "remark": "CFS-18.11.2026/Transport-Al-Amin/",
     "status": "active",
-    "id": "bd187139-dbf5-4bf9-87f9-e382f0ba1206",
+    "id": "328d888a-45e1-4171-951c-e2485d678047",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1375,9 +1535,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "Transport-LOOP",
     "status": "completed",
-    "id": "4b8a13d1-b26c-44fe-b0f4-4e3dc0d5633c",
+    "id": "1d744fc4-5805-4b2d-a030-bbcb275293e7",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Steel Mills Limited",
@@ -1395,9 +1555,9 @@
     "deliveryDt": "2026-11-21",
     "remark": "CFS-18.11.26/Transport-Al-Amin/",
     "status": "active",
-    "id": "6db9b4d3-a668-4a0b-8343-1cf630aac829",
+    "id": "135c5ad3-57dc-47b7-9ea0-2e108334d178",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1415,9 +1575,9 @@
     "deliveryDt": "2026-11-14",
     "remark": "Transport: LOOP",
     "status": "completed",
-    "id": "95ce0a14-7998-441c-a698-dd0faf01f1dd",
+    "id": "5ea97982-df90-4240-a3a9-a7b3ac9a0cb5",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1435,9 +1595,9 @@
     "deliveryDt": "2026-11-14",
     "remark": "Panding mushok ...Mr. Ali dt-15.11.2026",
     "status": "completed",
-    "id": "e0eebac2-d18f-486e-893b-a43a1b367a54",
+    "id": "48237aeb-e754-4f0e-af8d-e501012cce58",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM POLYTEX",
@@ -1455,9 +1615,9 @@
     "deliveryDt": "2026-11-11",
     "remark": "",
     "status": "completed",
-    "id": "7f30db28-83d7-4e85-8d8a-a5b84a854739",
+    "id": "561e0571-5001-47c4-99f9-eacbfe937a31",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Nebula Ink Limited",
@@ -1475,9 +1635,9 @@
     "deliveryDt": "2026-11-11",
     "remark": "\"C/L: 02.11.26\nCFS: 08.11.26\"",
     "status": "completed",
-    "id": "ebb615db-6eed-4f91-b708-872795580c03",
+    "id": "c7e02dcb-5e1e-4260-a2a7-ce7165ddbe1b",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -1495,9 +1655,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "CFS-15.11.26",
     "status": "completed",
-    "id": "923c4139-5209-49ee-b67b-7cbc8dcd38e2",
+    "id": "143f6881-3f45-4087-bb7c-ac971c14f675",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -1515,9 +1675,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "CFS-15.11.26",
     "status": "completed",
-    "id": "2297057c-b889-4c8e-87b8-3f7184189b41",
+    "id": "4cf9dffd-3aa5-415f-b361-6c310c73f080",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -1535,9 +1695,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "CFS-15.11.26",
     "status": "completed",
-    "id": "f070b4cf-57a6-4d5a-9c2d-f228f685227a",
+    "id": "f4168219-7a97-41a6-841f-cf595c5eb0ea",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Steel Mills Limited",
@@ -1555,9 +1715,9 @@
     "deliveryDt": "2026-11-10",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "5a96a52c-8b55-4073-8d57-96ea9dda0b6a",
+    "id": "e5d69277-070f-4e0d-9056-99802adc2638",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1575,9 +1735,9 @@
     "deliveryDt": "2026-11-10",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "7cdeb4bb-b245-4f55-829d-3ac1c3194958",
+    "id": "6817781f-e401-46fc-ba90-abf6bffd1427",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -1595,9 +1755,9 @@
     "deliveryDt": "2026-11-10",
     "remark": "CFS: 08.11.2026",
     "status": "completed",
-    "id": "59d1615d-d16f-45b9-b33f-a75948e88172",
+    "id": "6cef5708-5635-4e2c-9ed5-3718185bcb7c",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1615,9 +1775,9 @@
     "deliveryDt": "2026-11-12",
     "remark": "Transport-LOOP",
     "status": "completed",
-    "id": "55d7e27f-d546-48c8-a372-9543707b15ec",
+    "id": "2d72cb2c-f243-47bc-a9b2-2a47e7243a80",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -1635,9 +1795,9 @@
     "deliveryDt": "2026-11-08",
     "remark": "",
     "status": "completed",
-    "id": "b38a4108-f108-494e-b9f5-c864849b40dc",
+    "id": "bf8a9d87-34e7-4842-b7f1-0cee87094d3a",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -1655,9 +1815,9 @@
     "deliveryDt": "2026-11-16",
     "remark": "CFS-12.11.26",
     "status": "completed",
-    "id": "f5150dda-12cf-41fa-a5b6-dee745e08099",
+    "id": "04bfc523-64fc-41a8-a302-83464463ce2b",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM GREEN",
@@ -1675,9 +1835,9 @@
     "deliveryDt": "2026-11-11",
     "remark": "",
     "status": "completed",
-    "id": "039477ac-f870-46c1-b604-027cd19fdd20",
+    "id": "81f0abb1-b42b-4aeb-abc7-955fef0fac71",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -1695,9 +1855,9 @@
     "deliveryDt": "2026-11-10",
     "remark": "IGM FILE C/L: 12.08.2026\nCFS: 14.08.2026",
     "status": "completed",
-    "id": "723eb13b-5bf4-4873-bd17-e93921e0e9b5",
+    "id": "cf23ba9b-e14a-46a1-8ec5-5c3af619150e",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1715,9 +1875,9 @@
     "deliveryDt": "2026-11-10",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "07a9b5be-cc04-4e9f-8595-aac0ec34884e",
+    "id": "fca70049-7c3b-4347-9008-4fbc35b8b8ac",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "AFIL PAPER",
@@ -1735,9 +1895,9 @@
     "deliveryDt": "2026-11-19",
     "remark": "CFS-18.11.26",
     "status": "completed",
-    "id": "a96b3a49-2fc6-4db7-85cb-2915e14a0ec9",
+    "id": "199fc07a-e7dc-4c0b-beb8-c974fddd67d4",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1755,9 +1915,9 @@
     "deliveryDt": "2026-11-18",
     "remark": "LCL SPL-CFS-17.11.26",
     "status": "completed",
-    "id": "d9cbc28b-7ffe-4119-8cee-1ac450bcdf30",
+    "id": "547d6ea5-ed46-4fa2-badf-d1227c7d469f",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -1775,9 +1935,9 @@
     "deliveryDt": "2026-11-04",
     "remark": "",
     "status": "completed",
-    "id": "9af8bd42-e4d5-4a0c-9929-c0ca25e5fbbc",
+    "id": "427c394c-7785-4c2d-8c4d-2594d27d85b8",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "House Of Cpas",
@@ -1795,9 +1955,9 @@
     "deliveryDt": "2026-11-04",
     "remark": "",
     "status": "completed",
-    "id": "b8e5bc46-a7e8-444d-a44d-2255523fe894",
+    "id": "907d4de0-03fb-44d6-b177-428cc0ea20da",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -1815,9 +1975,9 @@
     "deliveryDt": "2026-11-08",
     "remark": "Transport-Al-Amin/ Blanch 20 Cont.",
     "status": "completed",
-    "id": "4b38de5a-2c88-435e-a709-2318410ed50f",
+    "id": "a9389b5d-0a99-42b9-b5f0-ec23f8acefbe",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -1835,9 +1995,9 @@
     "deliveryDt": "2026-11-09",
     "remark": "shed-9",
     "status": "completed",
-    "id": "ecb539a6-e825-49cc-8b2b-e8b5eb1cbd92",
+    "id": "cf614c18-1f31-4079-8653-279890dbdc96",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -1855,9 +2015,9 @@
     "deliveryDt": "2026-11-05",
     "remark": "",
     "status": "completed",
-    "id": "f1168640-672b-4598-8c66-c2e39f250c95",
+    "id": "1f1c5472-619a-4eef-8b68-df63091ed964",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM GEOTEX LTD",
@@ -1875,9 +2035,9 @@
     "deliveryDt": "2026-11-10",
     "remark": "",
     "status": "completed",
-    "id": "d2a46d13-8dd1-49eb-b103-da3cbfe61902",
+    "id": "cb60fa28-b102-411b-a1e5-7692301d8758",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "House Of Cpas",
@@ -1895,9 +2055,9 @@
     "deliveryDt": "2026-11-03",
     "remark": "",
     "status": "completed",
-    "id": "308302b7-8323-4e22-81cf-b8b7596b594e",
+    "id": "8a97d761-15d3-4b8f-8807-871497ad0f18",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "House Of Cpas",
@@ -1915,9 +2075,9 @@
     "deliveryDt": "2026-11-03",
     "remark": "C/L: 26.09.2026\nCFS: 28.09.2026",
     "status": "completed",
-    "id": "38646057-0c49-4ce9-a26d-438f50f7bedd",
+    "id": "a519cb89-b3fd-4c44-a658-777cf224aeb3",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -1935,9 +2095,9 @@
     "deliveryDt": "2026-11-07",
     "remark": "",
     "status": "completed",
-    "id": "9dc0b31d-0d3b-419f-a1cb-0aaa205f5685",
+    "id": "4ce64246-03b1-4cca-a75c-fcff62097783",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1955,9 +2115,9 @@
     "deliveryDt": "2026-11-09",
     "remark": "Transport-LOOP",
     "status": "completed",
-    "id": "538e8138-8f3a-4ecf-bb98-eaa50bb27cb1",
+    "id": "8d8b24a8-0c29-4472-b88d-d0f8c1dd1834",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM GREEN",
@@ -1975,9 +2135,9 @@
     "deliveryDt": "2026-11-04",
     "remark": "",
     "status": "completed",
-    "id": "65641130-95ff-4fdc-b280-ca0ededd8554",
+    "id": "f752908c-3019-4a0b-a4d2-efc6da9c58c7",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -1995,9 +2155,9 @@
     "deliveryDt": "2026-11-03",
     "remark": "",
     "status": "completed",
-    "id": "aaf75bce-0b5d-4a4f-a719-901c3524a705",
+    "id": "118c8034-6b2f-4618-8707-f28485ef0c61",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2015,9 +2175,9 @@
     "deliveryDt": "2026-11-07",
     "remark": "",
     "status": "completed",
-    "id": "1d5df853-e969-4c2f-bf86-dd868c082f18",
+    "id": "a9f57d60-ba02-4b81-8738-e80a3e735051",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -2035,9 +2195,9 @@
     "deliveryDt": "2026-11-08",
     "remark": "",
     "status": "completed",
-    "id": "b91a4809-8582-445c-9b6c-5d1ca46ce69b",
+    "id": "c3651eb9-2c60-44f4-acf5-3320c9463702",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2055,9 +2215,9 @@
     "deliveryDt": "2026-11-03",
     "remark": "cfs-28.10.26",
     "status": "completed",
-    "id": "3b72ad16-f7a5-44f5-8fdf-7f9535768dbb",
+    "id": "1e6d7a27-0859-4b20-9dca-d018ab55844c",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -2075,9 +2235,9 @@
     "deliveryDt": "2026-11-03",
     "remark": "",
     "status": "completed",
-    "id": "06c6d695-f5a7-4240-a097-3f4ef78fcc97",
+    "id": "86fbc3fc-d7a9-4b77-b002-8aa6fc33bed0",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM GREEN",
@@ -2095,9 +2255,9 @@
     "deliveryDt": "2026-11-03",
     "remark": "",
     "status": "completed",
-    "id": "d165fee0-5d40-4bca-97e7-0a72b38bec03",
+    "id": "aef5e680-1c90-4125-86c7-b61dcaf9f7f4",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "'RM CARPET",
@@ -2115,9 +2275,9 @@
     "deliveryDt": "2026-11-04",
     "remark": "",
     "status": "completed",
-    "id": "c46b98d8-22d8-4908-8cdc-6c97f9542ab1",
+    "id": "86f3c701-3b58-4a74-aede-91810f1fe660",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "RM POLYTEX",
@@ -2135,9 +2295,9 @@
     "deliveryDt": "2026-11-02",
     "remark": "",
     "status": "completed",
-    "id": "1875df23-cd84-4639-b2f8-65eb82255e2a",
+    "id": "a96bbab7-fa58-4a69-b4e5-d17e80018bff",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.042Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -2155,9 +2315,9 @@
     "deliveryDt": "2026-11-09",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "3e2413ff-531d-4c0b-bc6a-246a6bd6e580",
+    "id": "0f4ba9ee-9b0d-44b1-b923-641ee82a758e",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2175,9 +2335,9 @@
     "deliveryDt": "2026-11-03",
     "remark": "",
     "status": "completed",
-    "id": "733bb7fb-50f7-4d0c-9864-557bbd342e83",
+    "id": "58fecfe8-278e-434e-91bd-2c61dce835bc",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Cartoon",
@@ -2195,9 +2355,9 @@
     "deliveryDt": "2026-11-09",
     "remark": "Transport-LOOP",
     "status": "completed",
-    "id": "f9adbbe9-8792-463b-a53e-4401ab27a1b7",
+    "id": "d250d991-711d-497e-b68b-7a2348d83032",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -2215,9 +2375,9 @@
     "deliveryDt": "2026-11-01",
     "remark": "",
     "status": "completed",
-    "id": "5f96c1ab-610b-4ee5-8a37-4c5abad05a7a",
+    "id": "6f80c991-f6a8-4aa5-a153-7f94e8817b3a",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -2235,9 +2395,9 @@
     "deliveryDt": "2026-11-01",
     "remark": "",
     "status": "completed",
-    "id": "07f6832b-3d8a-41b1-bd0f-5bdc2e3f585d",
+    "id": "b9d7c734-6ff7-4edc-b375-0e7489575de3",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -2255,9 +2415,9 @@
     "deliveryDt": "2026-11-01",
     "remark": "",
     "status": "completed",
-    "id": "38d3fbc1-6d00-476b-9a29-f9283accfdef",
+    "id": "1ac0dd39-1c61-4701-b9ad-7b965053b9d5",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "JD INDUSTRIES LIMITED",
@@ -2275,9 +2435,9 @@
     "deliveryDt": "2026-10-30",
     "remark": "",
     "status": "completed",
-    "id": "6cff74e2-3903-47f9-b746-f61797a33b36",
+    "id": "6f39b237-48b5-4d9d-b28e-a8ccdb0ed498",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2295,9 +2455,9 @@
     "deliveryDt": "2026-11-01",
     "remark": "Panding Bill - Mr.Mintu (Manager)",
     "status": "completed",
-    "id": "b22204ed-b4b1-4e24-bc61-c5151833f514",
+    "id": "db3c6b94-ccc3-44b2-98d8-33141ec3a908",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2315,9 +2475,9 @@
     "deliveryDt": "2026-11-01",
     "remark": "Transport-Al-Amin",
     "status": "completed",
-    "id": "a0560c33-fe7c-46ec-a445-9bfdfbefb017",
+    "id": "f5ffa4b7-10b5-4089-9235-ae98d039c370",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2335,9 +2495,9 @@
     "deliveryDt": "2026-11-01",
     "remark": "Transport-Mozumdar-Blance-15 cont",
     "status": "completed",
-    "id": "0e27bcbd-abba-4c2b-8136-33bda8ee88e7",
+    "id": "efb4378a-8ed7-404c-8648-edf9521b65c0",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2355,9 +2515,9 @@
     "deliveryDt": "2026-10-31",
     "remark": "Transport-Comfort",
     "status": "completed",
-    "id": "2f41f788-4f5d-4a23-bed2-b7478e197251",
+    "id": "44e3ab11-eb16-4da9-b41e-0885019e33b6",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Steel Mills Limited",
@@ -2375,9 +2535,9 @@
     "deliveryDt": "2026-11-09",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "99f4b9e6-14ca-493e-9da4-f94e5a14d5e3",
+    "id": "845c314b-b6f9-40e4-80e0-6c4c6ad744a0",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -2395,9 +2555,9 @@
     "deliveryDt": "2026-10-28",
     "remark": "12 Shed",
     "status": "completed",
-    "id": "87f15722-56ec-458b-b4ba-ffc3eeda8d51",
+    "id": "5f150173-d63d-4914-b8eb-a0d26685c07a",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -2415,9 +2575,9 @@
     "deliveryDt": "2026-10-27",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "1d0cc345-7a28-473f-ae9f-377a2e4612d1",
+    "id": "a7cd10ef-d2d6-4413-9ce9-be44f58cd825",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Steel Mills Limited",
@@ -2435,9 +2595,9 @@
     "deliveryDt": "2026-10-27",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "435790d2-879e-4914-9ac8-55ebd31e22dc",
+    "id": "2c3401a7-af45-47ed-ae45-8a7833ee2811",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2455,9 +2615,9 @@
     "deliveryDt": "2026-10-29",
     "remark": "Transport-Comfort",
     "status": "completed",
-    "id": "f5aa9692-6a9e-4da4-8f99-aa5ef80fba48",
+    "id": "23ea80f7-936a-48ed-ae3b-5f2c7257de2d",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2475,9 +2635,9 @@
     "deliveryDt": "2026-10-28",
     "remark": "Transport-Comfort",
     "status": "completed",
-    "id": "29412c4e-9400-495d-842b-3ff643359629",
+    "id": "58739bd1-d8e7-4e77-bbd4-0796af298867",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -2495,9 +2655,9 @@
     "deliveryDt": "2026-10-24",
     "remark": "CFS Date: 18.10.2026",
     "status": "completed",
-    "id": "ad0168c2-c38c-4f2d-b90b-63c486f1f3b4",
+    "id": "f256f4bf-3e48-48c2-a02e-9886ff97842c",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",
@@ -2515,9 +2675,9 @@
     "deliveryDt": "2026-10-29",
     "remark": "",
     "status": "completed",
-    "id": "9c8edac2-4259-4791-ad72-6ebf51ea784f",
+    "id": "c7921fc4-6fb8-413d-9daa-ee4dfb4adf62",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -2535,9 +2695,9 @@
     "deliveryDt": "2026-10-25",
     "remark": "Transport-Mozumdar",
     "status": "completed",
-    "id": "97968e24-a8ff-4ff9-8caf-87d18f07f347",
+    "id": "1aed7a61-92eb-4a98-a141-2fb4f7464660",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -2555,9 +2715,9 @@
     "deliveryDt": "2026-10-29",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "781ca0bb-3086-4536-a794-353ebf73669e",
+    "id": "c3239ec5-da05-423a-8cd1-853775a1ed3c",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Nebula Ink Limited",
@@ -2575,9 +2735,9 @@
     "deliveryDt": "2026-10-25",
     "remark": "Transport-Afil",
     "status": "completed",
-    "id": "fb22d41d-613e-4bce-b707-1bce9dd78ea3",
+    "id": "bba93f8d-ae20-4ead-b39e-c9b39dd69a81",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2595,9 +2755,9 @@
     "deliveryDt": "2026-10-26",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "0ed194bd-b151-4542-80b6-813dd375cfac",
+    "id": "22ee69f5-27c9-4f6a-8164-b7079a4159a6",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2615,9 +2775,9 @@
     "deliveryDt": "2026-10-28",
     "remark": "CFS Shade-27.10.26",
     "status": "completed",
-    "id": "059e02d4-a35e-4ba4-8b08-2a65a55aa605",
+    "id": "5af8db28-da84-4c9a-89d0-3f5deaad5070",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -2635,9 +2795,9 @@
     "deliveryDt": "2026-10-25",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "91e1ffd3-0a0a-449f-a954-280feaded9d0",
+    "id": "3b10d6a9-0c0f-49b2-a68a-7e72f7be42fc",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -2655,9 +2815,9 @@
     "deliveryDt": "2026-10-31",
     "remark": "Transport-Shuktara",
     "status": "completed",
-    "id": "706d68dc-18f6-4fdd-9ef5-9dfd288727ea",
+    "id": "2ed0ac96-97f9-4289-9051-1fa437a6e288",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2675,9 +2835,9 @@
     "deliveryDt": "2026-10-25",
     "remark": "Transport-Mozumdar",
     "status": "completed",
-    "id": "17f2888b-1334-4870-af42-8ad83b274028",
+    "id": "9152ceb5-8a98-483e-b13c-7867ac659da0",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -2695,9 +2855,9 @@
     "deliveryDt": "2026-10-22",
     "remark": "",
     "status": "completed",
-    "id": "95c56026-90bd-4b0c-94f3-5228d0fbab9d",
+    "id": "1b3a1747-e97c-4eab-af71-d9d130403c21",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -2715,9 +2875,9 @@
     "deliveryDt": "2026-10-20",
     "remark": "",
     "status": "completed",
-    "id": "e1b40253-d2c1-463e-8d16-1a2625beb10d",
+    "id": "4ee01d82-13b6-4dbd-a645-0678d3c738ee",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2735,9 +2895,9 @@
     "deliveryDt": "2026-10-21",
     "remark": "",
     "status": "completed",
-    "id": "521c7a24-7b33-47e3-b6e3-778de94d0d4f",
+    "id": "314da563-9f0c-4a2e-9265-d199257c9812",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -2755,9 +2915,9 @@
     "deliveryDt": "2026-10-22",
     "remark": "",
     "status": "completed",
-    "id": "0b725b18-c860-4989-ab18-6f1bd488fef2",
+    "id": "159f919a-3943-4da1-91c2-2462077c6af5",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -2775,9 +2935,9 @@
     "deliveryDt": "2026-10-19",
     "remark": "",
     "status": "completed",
-    "id": "0912e54d-107d-4f2a-b6da-46660a32dd94",
+    "id": "37329fd2-661e-47a6-a9ea-0eac34ce40cd",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -2795,8 +2955,8 @@
     "deliveryDt": "2026-10-22",
     "remark": "",
     "status": "completed",
-    "id": "ae9d2079-a8be-4c3d-92d5-26887e0f0b19",
+    "id": "dc7f5acd-e875-4c92-972d-7165c492b510",
     "version": 1,
-    "updatedAt": "2026-12-03T16:46:08.108Z"
+    "updatedAt": "2026-12-09T12:28:05.043Z"
   }
 ]
