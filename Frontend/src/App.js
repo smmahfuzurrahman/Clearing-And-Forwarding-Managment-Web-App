@@ -8,6 +8,7 @@ import ImportComponent from './components/ImportComponent';
 import ExportComponent from './components/ExportComponent';
 import BhomraComponent from './components/BhomraComponent';
 import ShortPositionComponent from './components/ShortPositionComponent';
+import ProvisionalAssessmentComponent from './components/ProvisionalAssessmentComponent';
 import LoginComponent, { getCurrentUser } from './components/LoginComponent';
 
 const PROTECTED_ROUTES = [
@@ -16,6 +17,7 @@ const PROTECTED_ROUTES = [
   { path: '/export', element: <ExportComponent /> },
   { path: '/bhomra', element: <BhomraComponent /> },
   { path: '/shortposition', element: <ShortPositionComponent /> },
+  { path: '/provisionalassessment', element: <ProvisionalAssessmentComponent /> },
 ];
 
 const ProtectedRoute = ({ isAuthenticated, children }) =>

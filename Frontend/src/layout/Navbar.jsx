@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { path: '/export', label: 'Export Bill', title: 'Export Bill Tracking' },
   { path: '/bhomra', label: 'Bhomra Bill', title: 'Bhomra Bill Tracking' },
   { path: '/shortposition', label: 'Short Position', title: 'Short Document Position' },
+  { path: '/provisionalassessment', label: 'Provisional Assessment', title: 'Provisional Assessment' },
 ];
 
 const Navbar = ({ user, onLogout }) => {

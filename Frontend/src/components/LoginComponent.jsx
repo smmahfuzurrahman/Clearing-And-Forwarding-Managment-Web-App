@@ -4,7 +4,7 @@ import { getModuleEndpoints } from "../services/api";
 import axios from 'axios';
 import './LoginComponent.css';
 
-const { apiUrl: API_BASE } = getModuleEndpoints("login");
+const { apiUrl: API_BASE } = getModuleEndpoints("users");
 const STORAGE_KEY = 'jobeda_auth_user';
 
 export const getCurrentUser = () => {
@@ -47,7 +47,7 @@ const LoginComponent = ({ onAuthChange }) => {
 
     setLoading(true);
     try {
-      const res = await axios.get(`${API_BASE}/users`);
+      const res = await axios.get(`${API_BASE}`);
       const list = Array.isArray(res.data) ? res.data : res.data?.data || [];
 
       const matched = list.find(

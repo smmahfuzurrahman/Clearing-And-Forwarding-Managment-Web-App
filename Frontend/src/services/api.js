@@ -14,6 +14,7 @@ export const API_ENDPOINTS = {
   imports: `${API_BASE}/imports`,
   payorder: `${API_BASE}/payorder`,
   shortposition: `${API_BASE}/shortposition`,
+  provisionalassessment: `${API_BASE}/provisionalassessment`,
   users: `${API_BASE}/users`,
 };
 
@@ -23,6 +24,7 @@ export const STREAM_ENDPOINTS = {
   imports: `${API_BASE}/imports/stream`,
   payorder: `${API_BASE}/payorder/stream`,
   shortposition: `${API_BASE}/shortposition/stream`,
+  provisionalassessment: `${API_BASE}/provisionalassessment/stream`,
 };
 
 export function getModuleEndpoints(moduleName) {
