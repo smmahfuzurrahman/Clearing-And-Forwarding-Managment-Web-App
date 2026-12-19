@@ -1,5 +1,95 @@
 [
   {
+    "importerName": "Akij Plastics Limited",
+    "jobNo": "2026/940",
+    "container": "01x40",
+    "blNo": "280923219",
+    "lcNo": "296026011246",
+    "goods": "ABS D-150",
+    "deliveryDate": "2026-12-13",
+    "portDocRecDt": "2026-12-14",
+    "mushokDate": "",
+    "shippingDocRecDt": "",
+    "billDate": "",
+    "remark": "Documents: Mushok - ALI RV DT:-14.12.26",
+    "id": "f1246843-3efd-433d-bda7-abb0c7fc1e14",
+    "version": 2,
+    "updatedAt": "2026-12-14T05:34:28.095Z",
+    "beCNo": ""
+  },
+  {
+    "importerName": "Akij Ceramics Limited",
+    "jobNo": "2026/938",
+    "container": "06X20’",
+    "blNo": "HLCUVL1261004433",
+    "lcNo": "285926022616",
+    "goods": "FRIT",
+    "deliveryDate": "2026-12-12",
+    "portDocRecDt": "2026-12-13",
+    "mushokDate": "2026-12-13",
+    "shippingDocRecDt": "",
+    "billDate": "",
+    "remark": "Documents: Mushok - ALI RV-14.12.2026",
+    "id": "1c349793-f2a7-4c0e-8c17-9e5bf3b60c76",
+    "version": 4,
+    "updatedAt": "2026-12-14T05:34:58.793Z",
+    "beCNo": ""
+  },
+  {
+    "importerName": "Akij Ceramics Limited",
+    "jobNo": "2026/932",
+    "container": "01X20’ = 59 PKGS",
+    "blNo": "FZ261124",
+    "lcNo": "308526025711",
+    "goods": "POLISHING TOOLS",
+    "deliveryDate": "2026-12-11",
+    "portDocRecDt": "2026-12-12",
+    "mushokDate": "2026-12-14",
+    "shippingDocRecDt": "",
+    "billDate": "",
+    "remark": "Documents: Shipping - RAZZAK RV DT-14.12.2026",
+    "id": "a2228e49-dc2c-45df-8139-bb34f640c436",
+    "version": 4,
+    "updatedAt": "2026-12-14T04:56:57.005Z",
+    "beCNo": ""
+  },
+  {
+    "importerName": "Akij Ceramics Limited",
+    "jobNo": "2026/925",
+    "container": "LCL = 1 PLTS",
+    "blNo": "01/26/139276",
+    "lcNo": "308526153318",
+    "goods": "WATER BASED BLACK INK",
+    "deliveryDate": "2026-12-10",
+    "portDocRecDt": "2026-12-12",
+    "mushokDate": "2026-12-14",
+    "shippingDocRecDt": "",
+    "billDate": "",
+    "remark": "Documents: Billing - MINTU",
+    "id": "6e3d9e18-8c45-4f22-87f8-aed15b0a24c6",
+    "version": 4,
+    "updatedAt": "2026-12-15T09:33:02.651Z",
+    "beCNo": ""
+  },
+  {
+    "importerName": "Akij Plastics Limited",
+    "jobNo": "2026/931",
+    "container": "04x40’",
+    "blNo": "CLC0155608",
+    "lcNo": "296026020645",
+    "goods": "BLOCK POLYPROPYLENE",
+    "deliveryDate": "2026-12-09",
+    "portDocRecDt": "2026-12-10",
+    "mushokDate": "2026-12-10",
+    "shippingDocRecDt": "",
+    "billDate": "",
+    "remark": "Documents: Shipping - RAZZAK RV DT-13.12.2026",
+    "id": "96832d6a-7586-4136-aa0f-d4017f40803c",
+    "version": 3,
+    "updatedAt": "2026-12-14T04:55:17.476Z",
+    "beCNo": ""
+  },
+  {
     "importerName": "Akij Particle Board",
     "jobNo": "2026/930",
     "container": "BULK = 3 PKGS",
@@ -7,14 +97,14 @@
     "lcNo": "285926022297",
     "goods": "BATTERY ENERGY STORAGE SYSTEM(BESS)",
     "deliveryDate": "2026-12-07",
-    "portDocRecDt": "2026-12-08",
+    "portDocRecDt": "2026-12-12",
     "mushokDate": "2026-12-08",
-    "shippingDocRecDt": "2026-12-09",
-    "billDate": "2026-12-09",
-    "remark": "Documents: Bill Completed",
+    "shippingDocRecDt": "",
+    "billDate": "",
+    "remark": "Documents: Billing - MINTU RV DT-12.12.2026",
     "id": "0963c977-efa7-4d4e-b6e0-5518c96e2555",
-    "version": 2,
-    "updatedAt": "2026-12-09T11:04:38.384Z",
+    "version": 6,
+    "updatedAt": "2026-12-15T09:32:43.992Z",
     "beCNo": ""
   },
   {
@@ -46,10 +136,11 @@
     "mushokDate": "2026-12-08",
     "shippingDocRecDt": "2026-12-08",
     "billDate": "",
-    "remark": "Documents: Billing - MINTU",
+    "remark": "Documents: Billing - MAIL DITE HOHE",
     "id": "55eca37b-d415-4d6a-93b9-6a6a1fb5f9c3",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-10T07:16:28.953Z",
+    "beCNo": ""
   },
   {
     "importerName": "New Asia Limited",
@@ -62,11 +153,12 @@
     "portDocRecDt": "2026-12-09",
     "mushokDate": "",
     "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU -RV-09.12.2026",
+    "billDate": "2026-12-12",
+    "remark": "Documents: Bill Completed",
     "id": "72c39e75-6a28-4230-98d9-ab247b562539",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-12T05:28:59.797Z",
+    "beCNo": ""
   },
   {
     "importerName": "KNIT ASIA LIMITED",
@@ -79,11 +171,12 @@
     "portDocRecDt": "2026-12-08",
     "mushokDate": "",
     "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU RV-09.12.2026",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "cf2ed912-2df0-4e9b-a8ff-558dd5481e77",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-13T12:32:08.103Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -112,12 +205,13 @@
     "deliveryDate": "2026-12-06",
     "portDocRecDt": "2026-12-07",
     "mushokDate": "2026-12-07",
-    "shippingDocRecDt": "",
+    "shippingDocRecDt": "2026-12-17",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK RV DT-07.12.2026",
+    "remark": "Documents: Billing - MAIL APPROVE NAY",
     "id": "9b0e4824-073b-41fe-9087-22b5bc4c41b9",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-19T08:28:31.398Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Homewares",
@@ -181,11 +275,12 @@
     "portDocRecDt": "2026-12-01",
     "mushokDate": "",
     "shippingDocRecDt": "2026-12-08",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU",
+    "billDate": "2026-12-09",
+    "remark": "Documents: Bill Completed",
     "id": "f39d5a01-2280-4f5d-9122-42a995ee2635",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-10T06:34:37.200Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -230,13 +325,14 @@
     "goods": "TITANIUM DIOXIDE",
     "deliveryDate": "2026-12-01",
     "portDocRecDt": "2026-12-02",
-    "mushokDate": "",
+    "mushokDate": "2026-12-03",
     "shippingDocRecDt": "2026-12-03",
-    "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK",
+    "billDate": "2026-12-15",
+    "remark": "Documents: Bill Completed",
     "id": "60d9ea50-913a-4554-b1e9-d34d225edad0",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-15T09:30:10.342Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -248,12 +344,13 @@
     "deliveryDate": "2026-12-01",
     "portDocRecDt": "2026-12-02",
     "mushokDate": "",
-    "shippingDocRecDt": "2026-12-03",
+    "shippingDocRecDt": "2026-12-15",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK",
+    "remark": "Documents: Billing - MINTU RV-15.12.2026/MAIL APPROVE NAY",
     "id": "5ee073dc-12ce-4490-ad44-a661ab2dad61",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-19T08:27:27.033Z",
+    "beCNo": ""
   },
   {
     "importerName": "'RM CARPET",
@@ -265,12 +362,13 @@
     "deliveryDate": "2026-11-30",
     "portDocRecDt": "2026-12-01",
     "mushokDate": "",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK DT-01.12.2026",
+    "shippingDocRecDt": "2026-12-12",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "f97528ce-81e1-4970-8bb6-4f8d472c9ab3",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-14T11:44:49.232Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -418,12 +516,13 @@
     "deliveryDate": "2026-11-28",
     "portDocRecDt": "2026-11-30",
     "mushokDate": "2026-12-02",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK RV DT-02.12.2026",
+    "shippingDocRecDt": "2026-12-17",
+    "billDate": "2026-12-17",
+    "remark": "Documents: Bill Completed",
     "id": "066a111b-03da-4262-b2a1-cca0b7787b84",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-17T09:52:38.008Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -435,12 +534,13 @@
     "deliveryDate": "2026-11-28",
     "portDocRecDt": "2026-11-30",
     "mushokDate": "2026-12-02",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK RV DT-02.12.2026",
+    "shippingDocRecDt": "2026-12-17",
+    "billDate": "2026-12-17",
+    "remark": "Documents: Bill Completed",
     "id": "99b56996-066c-456f-8bd1-63f9aad72c1d",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-17T10:25:48.679Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Biax Films Limited",
@@ -456,8 +556,9 @@
     "billDate": "2026-12-09",
     "remark": "Documents: Bill Completed",
     "id": "4c17fb47-2d9b-4450-a7e8-27ebba777050",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-10T04:58:28.049Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -486,12 +587,13 @@
     "deliveryDate": "2026-11-27",
     "portDocRecDt": "2026-11-30",
     "mushokDate": "2026-12-02",
-    "shippingDocRecDt": "",
+    "shippingDocRecDt": "2026-12-17",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK RV DT-02.12.2026",
+    "remark": "Documents: Billing - MINTU",
     "id": "be1425bb-28a6-4679-85ce-c02548c158b8",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-15T13:16:33.761Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -503,12 +605,13 @@
     "deliveryDate": "2026-11-27",
     "portDocRecDt": "2026-11-30",
     "mushokDate": "2026-12-02",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK RV DT-02.12.2026",
+    "shippingDocRecDt": "2026-12-17",
+    "billDate": "2026-12-17",
+    "remark": "Documents: Bill Completed",
     "id": "67a2a92b-8edd-439e-aca6-a0d5a854ed2a",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-17T10:07:24.711Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -520,12 +623,13 @@
     "deliveryDate": "2026-11-26",
     "portDocRecDt": "2026-11-30",
     "mushokDate": "2026-12-02",
-    "shippingDocRecDt": "",
+    "shippingDocRecDt": "2026-12-10",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK RV DT-02.12.2026",
+    "remark": "Documents: Billing - MINTU RV-10.12.2026",
     "id": "8f4f3253-a99b-4415-84b8-05bc9c59e91a",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-10T04:19:17.743Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -606,11 +710,12 @@
     "portDocRecDt": "2026-11-26",
     "mushokDate": "",
     "shippingDocRecDt": "2026-12-09",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU",
+    "billDate": "2026-12-09",
+    "remark": "Documents: Bill Completed",
     "id": "0d12c0a5-b4ef-4ebd-9eae-ee0e91a3f9fe",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-12T05:29:14.871Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Pipes Limited",
@@ -640,11 +745,12 @@
     "portDocRecDt": "2026-11-25",
     "mushokDate": "",
     "shippingDocRecDt": "2026-12-09",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "c802ab30-280c-4abe-b0e6-d5cc8a6635c8",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-13T12:31:05.595Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Plastics Limited",
@@ -690,12 +796,13 @@
     "deliveryDate": "2026-11-23",
     "portDocRecDt": "",
     "mushokDate": "2026-11-25",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK R/V-30-11-2026",
+    "shippingDocRecDt": "2026-12-12",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "163a4c0b-4562-45c1-beee-5902cdea8fc2",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-13T12:31:34.793Z",
+    "beCNo": ""
   },
   {
     "importerName": "Nebula Ink Limited",
@@ -775,12 +882,13 @@
     "deliveryDate": "2026-11-23",
     "portDocRecDt": "2026-11-24",
     "mushokDate": "",
-    "shippingDocRecDt": "",
+    "shippingDocRecDt": "2026-12-17",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK",
+    "remark": "Documents: Billing - MINTU",
     "id": "bb6117b9-178d-41b6-9526-657dc1dfb121",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-15T13:16:53.504Z",
+    "beCNo": ""
   },
   {
     "importerName": "J. M. FABRICS",
@@ -793,11 +901,12 @@
     "portDocRecDt": "2026-11-24",
     "mushokDate": "",
     "shippingDocRecDt": "2026-12-08",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "5850a388-dce0-4a6d-991b-017b09985cd0",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-13T12:32:22.630Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Steel Mills Limited",
@@ -843,12 +952,13 @@
     "deliveryDate": "2026-11-21",
     "portDocRecDt": "2026-11-22",
     "mushokDate": "2026-11-23",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK",
+    "shippingDocRecDt": "2026-12-17",
+    "billDate": "2026-12-17",
+    "remark": "Documents: Bill Completed",
     "id": "204853b2-bbdf-4074-8d75-90f5aace69a5",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-17T09:39:46.491Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Particle Board",
@@ -911,12 +1021,13 @@
     "deliveryDate": "2026-11-21",
     "portDocRecDt": "2026-11-22",
     "mushokDate": "2026-11-24",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - Razzak",
+    "shippingDocRecDt": "2026-12-10",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "25c497b2-25ef-4169-a391-e6ad2bd3c0e7",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 4,
+    "updatedAt": "2026-12-13T12:31:21.367Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1115,12 +1226,13 @@
     "deliveryDate": "2026-11-18",
     "portDocRecDt": "2026-11-19",
     "mushokDate": "",
-    "shippingDocRecDt": "2026-11-19",
+    "shippingDocRecDt": "2026-12-17",
     "billDate": "",
-    "remark": "Documents: Shipping - RAZZAK",
+    "remark": "Documents: Billing - MINTU",
     "id": "39cd601f-ac86-4c82-840a-4897381cbd97",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-15T13:14:47.734Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1234,12 +1346,13 @@
     "deliveryDate": "2026-11-16",
     "portDocRecDt": "2026-11-18",
     "mushokDate": "2026-11-18",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - Razzak",
+    "shippingDocRecDt": "2026-12-10",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "2ec80750-5751-4497-b471-a9c8b09c33ae",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 4,
+    "updatedAt": "2026-12-13T12:30:50.936Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1303,11 +1416,12 @@
     "portDocRecDt": "2026-11-18",
     "mushokDate": "2026-11-18",
     "shippingDocRecDt": "2026-12-07",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU RV-07.12.2026",
+    "billDate": "2026-12-10",
+    "remark": "Documents: Bill Completed",
     "id": "5b6bc821-b3c1-4984-b59f-40c2c4cd9396",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 2,
+    "updatedAt": "2026-12-10T04:58:19.611Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Ceramics Limited",
@@ -1693,12 +1807,13 @@
     "deliveryDate": "2026-11-10",
     "portDocRecDt": "2026-11-10",
     "mushokDate": "2026-11-10",
-    "shippingDocRecDt": "",
-    "billDate": "",
-    "remark": "Documents: Shipping - Razzak",
+    "shippingDocRecDt": "2026-12-12",
+    "billDate": "2026-12-14",
+    "remark": "Documents: Bill Completed",
     "id": "b39075d9-cde0-493e-b819-d714022fd294",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.902Z"
+    "version": 3,
+    "updatedAt": "2026-12-14T11:44:29.579Z",
+    "beCNo": ""
   },
   {
     "importerName": "Akij Glass Industries Ltd",
@@ -2153,11 +2268,12 @@
     "portDocRecDt": "2026-11-04",
     "mushokDate": "2026-11-04",
     "shippingDocRecDt": "2026-12-09",
-    "billDate": "",
-    "remark": "Documents: Billing - MINTU",
+    "billDate": "2026-12-10",
+    "remark": "Documents: Bill Completed",
     "id": "839ce50e-20a8-461d-a02e-dcd9eb7033a0",
-    "version": 1,
-    "updatedAt": "2026-12-09T11:01:25.903Z"
+    "version": 2,
+    "updatedAt": "2026-12-10T04:58:58.613Z",
+    "beCNo": ""
   },
   {
     "importerName": "CRAFTSMAN FOOTWARE",

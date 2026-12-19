@@ -1,9 +1,8 @@
 import React, { useState, useEffect, useRef, useMemo, useCallback } from "react";
+import { getModuleEndpoints } from "../services/api";
 import "./BhomraComponent.css";
 
-const BASE_URL = (process.env.REACT_APP_API_URL || "http://192.168.0.158:5000").replace(/\/+$/, "");
-const API_URL = `${BASE_URL}/api/bhomra`;
-const STREAM_URL = `${BASE_URL}/api/bhomra/stream`;
+const { apiUrl: API_URL, streamUrl: STREAM_URL } = getModuleEndpoints("bhomra");
 
 const DOC_OPTIONS = ["Bhomra", "Billing", "Bill Completed"];
 const PAGE_SIZE = 50;

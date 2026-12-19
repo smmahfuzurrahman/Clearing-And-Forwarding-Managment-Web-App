@@ -1,15 +1,9 @@
-import React, {
-  useState,
-  useEffect,
-  useRef,
-  useMemo,
-  useCallback,
-} from "react";
+import React, { useState, useEffect, useRef, useMemo, useCallback } from "react";
+import { getModuleEndpoints } from "../services/api";
 import "./ShortPositionComponent.css";
 
-const API_URL = "http://192.168.0.158:5000/api/shortposition";
-const STREAM_URL = "http://192.168.0.158:5000/api/shortposition/stream";
-const API_IMPORT = "http://192.168.0.158:5000/api/imports";
+const { apiUrl: API_URL, streamUrl: STREAM_URL } = getModuleEndpoints("shortposition");
+const { apiUrl: API_IMPORT } = getModuleEndpoints("imports");
 
 const TEXT_FIELDS = [
   "importerName",

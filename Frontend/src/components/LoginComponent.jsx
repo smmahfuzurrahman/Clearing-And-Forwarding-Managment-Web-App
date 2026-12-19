@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { getModuleEndpoints } from "../services/api";
 import axios from 'axios';
 import './LoginComponent.css';
 
-const API_BASE = 'http://192.168.0.158:5000/api';
+const { apiUrl: API_BASE } = getModuleEndpoints("login");
 const STORAGE_KEY = 'jobeda_auth_user';
 
 export const getCurrentUser = () => {

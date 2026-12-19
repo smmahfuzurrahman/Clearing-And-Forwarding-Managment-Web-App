@@ -1,14 +1,8 @@
-import React, {
-  useState,
-  useEffect,
-  useRef,
-  useMemo,
-  useCallback,
-} from "react";
+import React, { useState, useEffect, useRef, useMemo, useCallback } from "react";
+import { getModuleEndpoints } from "../services/api";
 import "./ImportComponent.css";
 
-const API_URL = "http://192.168.0.158:5000/api/imports";
-const STREAM_URL = "http://192.168.0.158:5000/api/imports/stream";
+const { apiUrl: API_URL, streamUrl: STREAM_URL } = getModuleEndpoints("imports");
 const DOC_OPTIONS = ["Port", "Mushok", "Shipping", "Billing", "Bill Completed"];
 const PAGE_SIZE = 50;
 const PAGINATED_TABS = new Set(["all", "billed"]);
