@@ -1,0 +1,186 @@
+.provisional-assessment-wrapper {
+  color: #1e293b;
+}
+
+.provisional-assessment-wrapper .table-responsive-container {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.provisional-assessment-wrapper .pa-uniform-table {
+  width: 100%;
+  table-layout: auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.provisional-assessment-wrapper .pa-uniform-table th,
+.provisional-assessment-wrapper .pa-uniform-table td {
+  border: 1px solid #cbd5e1;
+  padding: 6px 5px;
+  font-size: 11px;
+  line-height: 1.35;
+  vertical-align: middle;
+  color: #1e293b;
+  font-family: "Hind Siliguri", "Inter", sans-serif;
+}
+
+.provisional-assessment-wrapper .pa-uniform-table th {
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #334155;
+  text-align: center;
+  font-size: 9.5px;
+  letter-spacing: 0.02em;
+  padding: 8px 4px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.provisional-assessment-wrapper .col-sl,
+.provisional-assessment-wrapper .col-je,
+.provisional-assessment-wrapper .col-lcpart,
+.provisional-assessment-wrapper .col-lc,
+.provisional-assessment-wrapper .col-bec,
+.provisional-assessment-wrapper .col-bedate,
+.provisional-assessment-wrapper .col-expiry,
+.provisional-assessment-wrapper .col-pi,
+.provisional-assessment-wrapper .col-inv,
+.provisional-assessment-wrapper .col-bal,
+.provisional-assessment-wrapper .col-bg,
+.provisional-assessment-wrapper .col-action {
+  white-space: nowrap;
+}
+
+.provisional-assessment-wrapper .col-sl { width: 1%; text-align: center; font-weight: 700; color: #475569; }
+.provisional-assessment-wrapper .col-je { text-align: center; font-weight: 700; color: #2563eb; }
+.provisional-assessment-wrapper .col-importer { min-width: 90px; max-width: 130px; text-align: left; font-weight: 600; color: #0f172a; }
+.provisional-assessment-wrapper .col-file { min-width: 90px; max-width: 140px; text-align: left; font-weight: 600; color: #0f766e; word-break: break-word; }
+.provisional-assessment-wrapper .col-goods { min-width: 170px; max-width: 260px; text-align: left; font-weight: 600; color: #1e293b; word-break: break-word; }
+.provisional-assessment-wrapper .col-lcpart { text-align: center; font-weight: 800; }
+.provisional-assessment-wrapper .col-lc { text-align: center; font-weight: 700; color: #4338ca; }
+.provisional-assessment-wrapper .col-bec { text-align: center; font-weight: 700; color: #6d28d9; }
+.provisional-assessment-wrapper .col-bedate { text-align: center; font-weight: 600; color: #0369a1; }
+.provisional-assessment-wrapper .col-expiry { text-align: center; font-weight: 700; }
+.provisional-assessment-wrapper .col-pi { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; color: #1d4ed8; }
+.provisional-assessment-wrapper .col-inv { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; color: #312e81; }
+.provisional-assessment-wrapper .col-bal { text-align: right; font-weight: 800; font-variant-numeric: tabular-nums; }
+.provisional-assessment-wrapper .col-bg { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.provisional-assessment-wrapper .col-remark { min-width: 110px; max-width: 170px; text-align: left; font-weight: 500; color: #475569; word-break: break-word; }
+.provisional-assessment-wrapper .col-action { text-align: center; padding: 5px 4px; }
+
+.provisional-assessment-wrapper .action-flex {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+
+/* বড় ও পরিষ্কার LC PART ব্যাজ */
+.provisional-assessment-wrapper .lcpart-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #0f766e;
+  background-color: #ccfbf1;
+  border: 1px solid #5eead4;
+}
+
+/* ডুপ্লিকেট LC গ্রুপের শুধু হালকা ব্যাকগ্রাউন্ড কালার */
+.provisional-assessment-wrapper .lc-group-row td {
+  background-color: var(--lc-group-bg, #f8fafc);
+}
+
+.provisional-assessment-wrapper .pi-balance-zero { color: #047857; }
+.provisional-assessment-wrapper .pi-balance-due { color: #be123c; }
+
+.provisional-assessment-wrapper .status-pill {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 3px 7px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.provisional-assessment-wrapper .status-warning-20 { background-color: #ffe4e6; color: #9f1239; border: 1px solid #fda4af; }
+.provisional-assessment-wrapper .status-soon { background-color: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+.provisional-assessment-wrapper .status-settled { background-color: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+.provisional-assessment-wrapper .status-warn-icon { font-size: 10px; line-height: 1; }
+.provisional-assessment-wrapper .status-date { font-size: 10px; font-weight: 700; }
+.provisional-assessment-wrapper .status-sub { font-size: 9px; font-weight: 700; opacity: 0.92; }
+
+@media screen and (max-width: 1366px) {
+  .provisional-assessment-wrapper .pa-uniform-table { min-width: 1280px; }
+}
+
+@media print {
+  @page { size: A4 landscape; margin: 4mm; }
+
+  html, body, .provisional-assessment-wrapper {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 8.5px !important;
+  }
+
+  header, nav, .no-print, .col-action, .status-warn-icon { display: none !important; }
+
+  .provisional-assessment-wrapper .print-header {
+    display: block !important;
+    text-align: center !important;
+    margin-bottom: 8px !important;
+  }
+
+  .provisional-assessment-wrapper main {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  .provisional-assessment-wrapper .table-responsive-container { overflow: visible !important; }
+  .provisional-assessment-wrapper .pa-uniform-table { min-width: 0 !important; width: 100% !important; }
+
+  .provisional-assessment-wrapper .pa-uniform-table th,
+  .provisional-assessment-wrapper .pa-uniform-table td {
+    padding: 3px 2.5px !important;
+    font-size: 7.5px !important;
+    border: 1px solid #cbd5e1 !important;
+    background-color: transparent !important;
+    color: #0f172a !important;
+  }
+
+  .provisional-assessment-wrapper .pa-uniform-table th {
+    background-color: #f1f5f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .provisional-assessment-wrapper .lcpart-badge,
+  .provisional-assessment-wrapper .status-pill {
+    display: inline !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #0f172a !important;
+    font-weight: 600 !important;
+  }
+
+  .provisional-assessment-wrapper .status-sub {
+    display: block !important;
+    font-size: 6.8px !important;
+    opacity: 1 !important;
+  }
+}

@@ -36,6 +36,7 @@ module.exports = {
   ExportBill: makeModel('ExportBill', 'export_database'),
   ImportBill: makeModel('ImportBill', 'import_database'),
   Payorder: makeModel('Payorder', 'payorder_database'),
+  ProvisionalAssessment: makeModel('ProvisionalAssessment', 'provisionalassessment_database'),
   ShortPosition: makeModel('ShortPosition', 'short_position', { jobNo: { type: String, default: '' } }),
   User: makeModel('User', 'users_database'),
 };

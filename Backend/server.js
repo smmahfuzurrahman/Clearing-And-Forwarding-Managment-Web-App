@@ -11,6 +11,7 @@ const cruds = {
   imports: require('./CRUD/import'),
   payorder: require('./CRUD/payorder'),
   shortposition: require('./CRUD/shortPosition'),
+  provisionalassessment: require('./CRUD/provisionalassessment'),
   users: require('./CRUD/users'),
 };
 
